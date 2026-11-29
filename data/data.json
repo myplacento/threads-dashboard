@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-11-30 03:03 MYT",
+  "generatedAt": "2026-11-30 03:34 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,8 +71,8 @@
   }
  },
  "totals": {
-  "views": 6355478,
-  "likes": 109233,
+  "views": 6355661,
+  "likes": 109236,
   "comments": 7647,
   "shares": 26330,
   "posts": 213
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 175785,
+   "views": 175795,
    "likes": 2684,
    "comments": 143,
    "shares": 664,
@@ -987,7 +987,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31079,
+   "views": 31082,
    "likes": 271,
    "comments": 19,
    "shares": 40,
@@ -1067,7 +1067,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20334,
+   "views": 20335,
    "likes": 219,
    "comments": 10,
    "shares": 79,
@@ -2121,6 +2121,26 @@
    "pillar": "Sunnah/Dalil"
   },
   {
+   "id": "6b0bfce539bb8adfc1b1f381",
+   "zid": "6afdf6009e05aa7c3f3edbd7",
+   "platformPostId": "17976866184071162",
+   "content": "Nabi SAW sebut 6 benda yang menimpa orang beriman jadi penghapus dosa. Hadis Bukhari 5641. Tapi malam ni saya nak cerita satu je dulu.",
+   "date": "2026-11-29",
+   "time": "18:01",
+   "views": 2587,
+   "likes": 46,
+   "comments": 8,
+   "shares": 5,
+   "er": 2.28,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgUkWvniPBy",
+   "topComments": [],
+   "items": 9,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
    "id": "6aee5ded6fdf2f02e22bb248",
    "zid": null,
    "platformPostId": "17919047412533057",
@@ -2159,26 +2179,6 @@
    "format": "Post tunggal",
    "hookClass": "Lain-lain",
    "pillar": "N-Tesis"
-  },
-  {
-   "id": "6b0bfce539bb8adfc1b1f381",
-   "zid": "6afdf6009e05aa7c3f3edbd7",
-   "platformPostId": "17976866184071162",
-   "content": "Nabi SAW sebut 6 benda yang menimpa orang beriman jadi penghapus dosa. Hadis Bukhari 5641. Tapi malam ni saya nak cerita satu je dulu.",
-   "date": "2026-11-29",
-   "time": "18:01",
-   "views": 2427,
-   "likes": 43,
-   "comments": 8,
-   "shares": 5,
-   "er": 2.31,
-   "url": "https://www.threads.com/@ustaz.basri/post/DgUkWvniPBy",
-   "topComments": [],
-   "items": 9,
-   "slot": "18:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
   },
   {
    "id": "6b0617904c5c8cfdb39c1747",
@@ -2309,7 +2309,7 @@
     "median": 13758,
     "best": 701842,
     "worst": 2230,
-    "total": 3421187,
+    "total": 3421188,
     "er": 2.09,
     "below": 21
    },
@@ -2329,7 +2329,7 @@
     "median": 9259,
     "best": 238146,
     "worst": 2299,
-    "total": 1864557,
+    "total": 1864730,
     "er": 1.79,
     "below": 26
    }
@@ -2351,7 +2351,7 @@
     "median": 6754,
     "best": 407762,
     "worst": 2230,
-    "total": 2335205,
+    "total": 2335379,
     "er": 1.69,
     "below": 31
    }
@@ -2373,7 +2373,7 @@
     "median": 13404,
     "best": 391525,
     "worst": 2333,
-    "total": 1049617,
+    "total": 1049618,
     "er": 1.65,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 9807,
     "best": 701842,
     "worst": 2299,
-    "total": 2692532,
+    "total": 2692705,
     "er": 2.04,
     "below": 28
    },
@@ -2435,7 +2435,7 @@
     "median": 9259,
     "best": 701842,
     "worst": 2299,
-    "total": 2500051,
+    "total": 2500224,
     "er": 2.1,
     "below": 29
    },
@@ -2465,7 +2465,7 @@
     "median": 4144,
     "best": 46756,
     "worst": 2333,
-    "total": 109886,
+    "total": 109887,
     "er": 1.31,
     "below": 5
    }
@@ -2509,7 +2509,7 @@
    {
     "level": "good",
     "title": "Nadi 7 hari naik +91%",
-    "body": "306.7K views vs 160.9K minggu sebelumnya."
+    "body": "306.9K views vs 160.9K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3338,8 +3338,8 @@
   },
   {
    "date": "2026-11-29",
-   "views": 4321,
-   "likes": 49,
+   "views": 4504,
+   "likes": 52,
    "comments": 8,
    "shares": 6,
    "posts": 1
@@ -3750,7 +3750,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "306.7K",
+   "value": "306.9K",
    "sub": "+91% vs 7 hari sebelumnya"
   },
   {
@@ -3775,9 +3775,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-11-30 11:04 MYT",
+  "fetchedAt": "2026-11-30 11:35 MYT",
   "totals": {
-   "views": 6286977,
+   "views": 6287019,
    "likes": 108632,
    "replies": 7178,
    "reposts": 25004,
@@ -3789,7 +3789,7 @@
     "id": "17976866184071162",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgUkWvniPBy",
     "timestamp": "2026-11-29",
-    "views": 2569,
+    "views": 2596,
     "likes": 46,
     "replies": 8,
     "reposts": 5,
@@ -3799,7 +3799,7 @@
     "id": "17875278870645960",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgTY00fDqRG",
     "timestamp": "2026-11-28",
-    "views": 491,
+    "views": 492,
     "likes": 7,
     "replies": 7,
     "reposts": 0,
@@ -3829,7 +3829,7 @@
     "id": "18114848840350846",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgPaxAyjqXu",
     "timestamp": "2026-11-27",
-    "views": 31081,
+    "views": 31082,
     "likes": 271,
     "replies": 19,
     "reposts": 39,
@@ -3869,7 +3869,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 175795,
+    "views": 175796,
     "likes": 2684,
     "replies": 143,
     "reposts": 630,
@@ -4359,7 +4359,7 @@
     "id": "18033520277875463",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfUMrDBCKQx",
     "timestamp": "2026-11-04",
-    "views": 168384,
+    "views": 168386,
     "likes": 3722,
     "replies": 101,
     "reposts": 612,
@@ -4639,7 +4639,7 @@
     "id": "18116443634100079",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
     "timestamp": "2026-10-01",
-    "views": 18275,
+    "views": 18277,
     "likes": 260,
     "replies": 9,
     "reposts": 82,
@@ -4759,7 +4759,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113811,
+    "views": 113812,
     "likes": 4539,
     "replies": 56,
     "reposts": 1049,
@@ -4939,7 +4939,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 701889,
+    "views": 701890,
     "likes": 17672,
     "replies": 430,
     "reposts": 5913,
@@ -4959,7 +4959,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 599112,
+    "views": 599116,
     "likes": 9745,
     "replies": 328,
     "reposts": 1741,
@@ -5189,7 +5189,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234310,
+    "views": 234312,
     "likes": 4093,
     "replies": 1102,
     "reposts": 1738,
