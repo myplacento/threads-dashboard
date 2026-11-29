@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-11-29 16:11 MYT",
+  "generatedAt": "2026-11-29 16:42 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6352277,
+  "views": 6352453,
   "likes": 109188,
   "comments": 7639,
   "shares": 26325,
@@ -85,7 +85,7 @@
    "content": "Al-Quran sebut 2 tahun penuh untuk menyusu. Tapi 1 bahagian selepas tu jarang dibaca. Perintah tu bukan pada ibu. Ia pada ayah. 🧵",
    "date": "2026-09-17",
    "time": "07:02",
-   "views": 701745,
+   "views": 701842,
    "likes": 17673,
    "comments": 430,
    "shares": 6077,
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 175695,
+   "views": 175709,
    "likes": 2683,
    "comments": 143,
    "shares": 664,
@@ -847,7 +847,7 @@
    "content": "Nabi SAW kata setiap ayah akan ditanya pasal anaknya. Bukan pasal gaji. Bukan pasal kereta. 1,400 tahun lepas, dan soalan tu masih sama. 🧵",
    "date": "2026-09-15",
    "time": "07:02",
-   "views": 50278,
+   "views": 50280,
    "likes": 1641,
    "comments": 52,
    "shares": 474,
@@ -947,7 +947,7 @@
    "content": "9 tahun urus uri, lebih 5,000 keluarga. Yang paling selalu saya dengar bukan pasal darah, tapi pasal mata yang tak mau tutup.",
    "date": "2026-11-20",
    "time": "18:01",
-   "views": 35402,
+   "views": 35404,
    "likes": 182,
    "comments": 7,
    "shares": 21,
@@ -987,7 +987,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31036,
+   "views": 31047,
    "likes": 271,
    "comments": 19,
    "shares": 40,
@@ -1207,7 +1207,7 @@
    "content": "Mak saya bidan 40 tahun. Dalam 40 tahun itu dia jaga beribu ibu. Tetapi ada 1 jenis pesakit yang dia tak pernah jaga. 🧵",
    "date": "2026-11-27",
    "time": "07:02",
-   "views": 13750,
+   "views": 13751,
    "likes": 35,
    "comments": 8,
    "shares": 5,
@@ -1807,7 +1807,7 @@
    "content": "Anak sulung saya 6 bulan dalam NICU. Bukan sebab madu, tapi 6 bulan tu yang ajar saya satu benda.",
    "date": "2026-11-28",
    "time": "18:02",
-   "views": 3878,
+   "views": 3921,
    "likes": 8,
    "comments": 8,
    "shares": 2,
@@ -1987,7 +1987,7 @@
    "content": "Hadis Abu Dawud 2838 sebut aqiqah pada hari ke-7. Tetapi ada keluarga yang buat 7,000 km dari rumahnya, di Tanah Suci.",
    "date": "2026-11-11",
    "time": "07:01",
-   "views": 2923,
+   "views": 2924,
    "likes": 9,
    "comments": 2,
    "shares": 0,
@@ -2316,10 +2316,10 @@
    {
     "label": "07:01",
     "n": 46,
-    "median": 12121,
-    "best": 701745,
+    "median": 12122,
+    "best": 701842,
     "worst": 2192,
-    "total": 3422935,
+    "total": 3423036,
     "er": 2.06,
     "below": 22
    },
@@ -2329,7 +2329,7 @@
     "median": 9394,
     "best": 238132,
     "worst": 2299,
-    "total": 1861845,
+    "total": 1861915,
     "er": 1.78,
     "below": 25
    }
@@ -2339,9 +2339,9 @@
     "label": "Post tunggal",
     "n": 45,
     "median": 13404,
-    "best": 701745,
+    "best": 701842,
     "worst": 2192,
-    "total": 3206887,
+    "total": 3206987,
     "er": 2.12,
     "below": 19
    },
@@ -2351,7 +2351,7 @@
     "median": 6965,
     "best": 407762,
     "worst": 2230,
-    "total": 2332346,
+    "total": 2332417,
     "er": 1.68,
     "below": 30
    }
@@ -2360,10 +2360,10 @@
    {
     "label": "Kisah diri",
     "n": 14,
-    "median": 23926,
+    "median": 23927,
     "best": 598831,
     "worst": 2192,
-    "total": 1482982,
+    "total": 1483028,
     "er": 1.35,
     "below": 5
    },
@@ -2381,9 +2381,9 @@
     "label": "Dalil / Nabi",
     "n": 55,
     "median": 10493,
-    "best": 701745,
+    "best": 701842,
     "worst": 2299,
-    "total": 2689824,
+    "total": 2689949,
     "er": 2.04,
     "below": 27
    },
@@ -2425,7 +2425,7 @@
     "median": 34103,
     "best": 598831,
     "worst": 6714,
-    "total": 1725789,
+    "total": 1725790,
     "er": 1.34,
     "below": 2
    },
@@ -2433,9 +2433,9 @@
     "label": "Sunnah/Dalil",
     "n": 55,
     "median": 9394,
-    "best": 701745,
+    "best": 701842,
     "worst": 2299,
-    "total": 2497351,
+    "total": 2497476,
     "er": 2.1,
     "below": 28
    },
@@ -2445,7 +2445,7 @@
     "median": 6162,
     "best": 168327,
     "worst": 2230,
-    "total": 581626,
+    "total": 581671,
     "er": 2.11,
     "below": 8
    },
@@ -2509,7 +2509,7 @@
    {
     "level": "good",
     "title": "Nadi 7 hari naik +89%",
-    "body": "303.5K views vs 160.9K minggu sebelumnya."
+    "body": "303.6K views vs 160.9K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3338,7 +3338,7 @@
   },
   {
    "date": "2026-11-29",
-   "views": 1120,
+   "views": 1296,
    "likes": 4,
    "comments": 0,
    "shares": 1,
@@ -3750,12 +3750,12 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "303.5K",
+   "value": "303.6K",
    "sub": "+89% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
-   "value": "701.7K",
+   "value": "701.8K",
    "sub": "Al-Quran sebut 2 tahun penuh untuk menyusu. Tapi 1 bahagian …"
   },
   {
@@ -3775,10 +3775,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-11-30 00:11 MYT",
+  "fetchedAt": "2026-11-30 00:42 MYT",
   "totals": {
-   "views": 6283662,
-   "likes": 108588,
+   "views": 6283685,
+   "likes": 108586,
    "replies": 7169,
    "reposts": 24999,
    "quotes": 976,
@@ -3789,7 +3789,7 @@
     "id": "17875278870645960",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgTY00fDqRG",
     "timestamp": "2026-11-28",
-    "views": 473,
+    "views": 475,
     "likes": 6,
     "replies": 7,
     "reposts": 0,
@@ -3799,7 +3799,7 @@
     "id": "18503329213104860",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgR_lTsihfl",
     "timestamp": "2026-11-28",
-    "views": 3921,
+    "views": 3930,
     "likes": 8,
     "replies": 8,
     "reposts": 2,
@@ -3929,7 +3929,7 @@
     "id": "18400971964166041",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgD8HO3iIHs",
     "timestamp": "2026-11-22",
-    "views": 20325,
+    "views": 20326,
     "likes": 219,
     "replies": 10,
     "reposts": 75,
@@ -4309,7 +4309,7 @@
     "id": "17873537514642386",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dfb61d2E4Dd",
     "timestamp": "2026-11-07",
-    "views": 51214,
+    "views": 51215,
     "likes": 877,
     "replies": 73,
     "reposts": 147,
@@ -4349,7 +4349,7 @@
     "id": "18033520277875463",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfUMrDBCKQx",
     "timestamp": "2026-11-04",
-    "views": 168350,
+    "views": 168351,
     "likes": 3722,
     "replies": 101,
     "reposts": 612,
@@ -4399,7 +4399,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123009,
+    "views": 123010,
     "likes": 1758,
     "replies": 146,
     "reposts": 543,
@@ -4749,7 +4749,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113790,
+    "views": 113791,
     "likes": 4539,
     "replies": 56,
     "reposts": 1049,
@@ -4789,7 +4789,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 407772,
+    "views": 407774,
     "likes": 4467,
     "replies": 253,
     "reposts": 481,
@@ -4929,7 +4929,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 701842,
+    "views": 701844,
     "likes": 17673,
     "replies": 430,
     "reposts": 5913,
@@ -4949,7 +4949,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 598999,
+    "views": 599001,
     "likes": 9745,
     "replies": 328,
     "reposts": 1741,
@@ -5080,7 +5080,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
     "views": 241861,
-    "likes": 3125,
+    "likes": 3124,
     "replies": 95,
     "reposts": 759,
     "quotes": 20
@@ -5160,7 +5160,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc3JnLuDLjp",
     "timestamp": "2026-09-04",
     "views": 62189,
-    "likes": 1390,
+    "likes": 1389,
     "replies": 32,
     "reposts": 226,
     "quotes": 7
@@ -5169,7 +5169,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 174704,
+    "views": 174705,
     "likes": 1493,
     "replies": 446,
     "reposts": 123,
