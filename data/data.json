@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-01 05:30 MYT",
+  "generatedAt": "2026-12-01 06:01 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6361337,
+  "views": 6361351,
   "likes": 109276,
   "comments": 7663,
   "shares": 26333,
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 175961,
+   "views": 175963,
    "likes": 2684,
    "comments": 143,
    "shares": 664,
@@ -2107,7 +2107,7 @@
    "content": "Hajjah Rafeah bidan 40 tahun. Saya ingat satu malam dia balik rumah, letak beg, duduk diam atas lantai. Tak buka lampu.",
    "date": "2026-11-30",
    "time": "18:01",
-   "views": 2631,
+   "views": 2642,
    "likes": 2,
    "comments": 8,
    "shares": 0,
@@ -2329,7 +2329,7 @@
     "median": 8733,
     "best": 238169,
     "worst": 2299,
-    "total": 1820943,
+    "total": 1820956,
     "er": 1.67,
     "below": 27
    }
@@ -2351,7 +2351,7 @@
     "median": 6540,
     "best": 407801,
     "worst": 2230,
-    "total": 2339521,
+    "total": 2339534,
     "er": 1.66,
     "below": 32
    }
@@ -2363,7 +2363,7 @@
     "median": 13771,
     "best": 599258,
     "worst": 2192,
-    "total": 1486347,
+    "total": 1486358,
     "er": 1.29,
     "below": 6
    },
@@ -2383,7 +2383,7 @@
     "median": 9121,
     "best": 701928,
     "worst": 2299,
-    "total": 2646464,
+    "total": 2646466,
     "er": 1.97,
     "below": 28
    },
@@ -2424,8 +2424,8 @@
     "n": 14,
     "median": 28984,
     "best": 599258,
-    "worst": 2631,
-    "total": 1728952,
+    "worst": 2642,
+    "total": 1728963,
     "er": 1.28,
     "below": 3
    },
@@ -2435,7 +2435,7 @@
     "median": 9121,
     "best": 701928,
     "worst": 2299,
-    "total": 2453942,
+    "total": 2453944,
     "er": 2.03,
     "below": 29
    },
@@ -3338,7 +3338,7 @@
   },
   {
    "date": "2026-11-29",
-   "views": 5682,
+   "views": 5683,
    "likes": 80,
    "comments": 15,
    "shares": 8,
@@ -3346,7 +3346,7 @@
   },
   {
    "date": "2026-11-30",
-   "views": 4498,
+   "views": 4511,
    "likes": 12,
    "comments": 9,
    "shares": 1,
@@ -3787,9 +3787,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-01 13:30 MYT",
+  "fetchedAt": "2026-12-01 14:01 MYT",
   "totals": {
-   "views": 6292540,
+   "views": 6292548,
    "likes": 108665,
    "replies": 7192,
    "reposts": 25006,
@@ -3801,7 +3801,7 @@
     "id": "18121951327956822",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgXJJiQER4J",
     "timestamp": "2026-11-30",
-    "views": 2642,
+    "views": 2647,
     "likes": 2,
     "replies": 8,
     "reposts": 0,
@@ -3901,7 +3901,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 175963,
+    "views": 175964,
     "likes": 2684,
     "replies": 143,
     "reposts": 630,
@@ -5211,7 +5211,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 174885,
+    "views": 174887,
     "likes": 1493,
     "replies": 447,
     "reposts": 123,
