@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-11-30 07:43 MYT",
+  "generatedAt": "2026-11-30 08:14 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -879,46 +879,6 @@
    "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6a95689b77555aae013f8fe0",
-   "zid": "6a9459c49c0cea3f98106509",
-   "platformPostId": "18086916884478625",
-   "content": "Ibn Qayyim al-Jawziyyah, ulama besar zaman dulu, tulis buku khas pasal bayi. Tajuk dia Tuhfat al-Maudud. Dalam bab 15 dia cakap: \"Kebanyakan kerosakan anak datang dari kecuaian ayah dan ditinggalkan didikan fardhu dan sunnah.\"",
-   "date": "2026-08-31",
-   "time": "18:17",
-   "views": 47794,
-   "likes": 2106,
-   "comments": 40,
-   "shares": 749,
-   "er": 6.06,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dcs2kXijpA3",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6a96179e77555aae016fcce6",
-   "zid": "6a9459c827e43db41c5be49e",
-   "platformPostId": "18404133565092720",
-   "content": "WHO kata: bayi bawah 1 tahun, skrin = 0. Sifar. Kita? Bagi tablet sebelum anak boleh duduk. 😄",
-   "date": "2026-09-01",
-   "time": "07:32",
-   "views": 46756,
-   "likes": 390,
-   "comments": 103,
-   "shares": 64,
-   "er": 1.19,
-   "url": "https://www.threads.com/@ustaz.basri/post/DcuRhhOCE88",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
-   "pillar": "Human/Lain"
   },
   {
    "id": "6ad1611490583fe85c5252aa",
@@ -2299,20 +2259,50 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Lain-lain",
    "pillar": "N-Tesis"
+  },
+  {
+   "id": "6aa49be42e4907e81599af3c",
+   "zid": "6aa2ca7622368bf78269b29f",
+   "platformPostId": "18110320985278444",
+   "content": "6 bulan pertama hidup anak sulung saya, rumah kami hospital. Jantungnya tak sempurna. Malam-malam awal tu, saya belajar erti sabar yang sebenar. 🧵",
+   "date": "2026-09-12",
+   "time": "07:02",
+   "views": 2192,
+   "likes": 8,
+   "comments": 5,
+   "shares": 2,
+   "er": 0.68,
+   "url": "https://www.threads.com/@ustaz.basri/post/DdKi3j7DuYj",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Kisah diri",
+   "pillar": "Human/Lain"
+  },
+  {
+   "id": "6aff8a2bbda9557bce7cae94",
+   "zid": null,
+   "platformPostId": "18090745160292877",
+   "content": "Al-Quran rekod satu ayat seorang bapa: aku hanya mengadu kesusahan dan dukacitaku kepada Allah. Ayat 12:86. Tetapi ramai ibu berpantang tiada siapa untuk dia adukan.",
+   "date": "2026-11-20",
+   "time": "07:01",
+   "views": 2143,
+   "likes": 42,
+   "comments": 3,
+   "shares": 6,
+   "er": 2.38,
+   "url": "https://www.threads.com/@ustaz.basri/post/Df8Npf1k36o",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
   "slots": [
-   {
-    "label": "07:01",
-    "n": 45,
-    "median": 13761,
-    "best": 701842,
-    "worst": 2230,
-    "total": 3421195,
-    "er": 2.09,
-    "below": 21
-   },
    {
     "label": "12:01",
     "n": 5,
@@ -2325,25 +2315,35 @@
    },
    {
     "label": "18:01",
-    "n": 50,
-    "median": 9259,
+    "n": 49,
+    "median": 9121,
     "best": 238146,
     "worst": 2299,
-    "total": 1864967,
-    "er": 1.79,
+    "total": 1817173,
+    "er": 1.7,
     "below": 26
+   },
+   {
+    "label": "07:01",
+    "n": 46,
+    "median": 8603,
+    "best": 701842,
+    "worst": 2143,
+    "total": 3378774,
+    "er": 2.09,
+    "below": 23
    }
   ],
   "formats": [
    {
     "label": "Post tunggal",
     "n": 44,
-    "median": 13622,
+    "median": 11982,
     "best": 701842,
-    "worst": 2299,
-    "total": 3205022,
-    "er": 2.15,
-    "below": 18
+    "worst": 2143,
+    "total": 3114807,
+    "er": 2.06,
+    "below": 20
    },
    {
     "label": "Bebenang 5-8 mesej",
@@ -2359,13 +2359,13 @@
   "hooks": [
    {
     "label": "Kisah diri",
-    "n": 13,
-    "median": 34103,
+    "n": 14,
+    "median": 23932,
     "best": 599014,
-    "worst": 3992,
-    "total": 1481139,
-    "er": 1.4,
-    "below": 4
+    "worst": 2192,
+    "total": 1483331,
+    "er": 1.35,
+    "below": 5
    },
    {
     "label": "Petikan rakyat",
@@ -2380,22 +2380,12 @@
    {
     "label": "Dalil / Nabi",
     "n": 56,
-    "median": 9807,
+    "median": 8733,
     "best": 701842,
-    "worst": 2299,
-    "total": 2692927,
-    "er": 2.04,
-    "below": 28
-   },
-   {
-    "label": "Lain-lain",
-    "n": 8,
-    "median": 4345,
-    "best": 123041,
-    "worst": 2230,
-    "total": 299290,
-    "er": 1.65,
-    "below": 5
+    "worst": 2143,
+    "total": 2647276,
+    "er": 1.98,
+    "below": 29
    },
    {
     "label": "Nama luar (barat)",
@@ -2406,6 +2396,16 @@
     "total": 17638,
     "er": 3.01,
     "below": 4
+   },
+   {
+    "label": "Lain-lain",
+    "n": 7,
+    "median": 3794,
+    "best": 123041,
+    "worst": 2230,
+    "total": 252534,
+    "er": 1.72,
+    "below": 5
    }
   ],
   "pillars": [
@@ -2432,12 +2432,12 @@
    {
     "label": "Sunnah/Dalil",
     "n": 56,
-    "median": 9259,
+    "median": 8733,
     "best": 701842,
-    "worst": 2299,
-    "total": 2500446,
-    "er": 2.1,
-    "below": 29
+    "worst": 2143,
+    "total": 2454795,
+    "er": 2.04,
+    "below": 30
    },
    {
     "label": "N-Tesis",
@@ -2462,12 +2462,12 @@
    {
     "label": "Human/Lain",
     "n": 8,
-    "median": 4144,
-    "best": 46756,
-    "worst": 2333,
-    "total": 109887,
-    "er": 1.31,
-    "below": 5
+    "median": 3158,
+    "best": 26861,
+    "worst": 2192,
+    "total": 65323,
+    "er": 1.25,
+    "below": 6
    }
   ],
   "actions": [
@@ -2503,8 +2503,8 @@
    },
    {
     "level": "good",
-    "title": "Slot terbaik: 07:01",
-    "body": "Median 13.8K · terbaik 701.8K · 45 post. Letak kandungan paling kuat di sini."
+    "title": "Slot terbaik: 12:01",
+    "body": "Median 13.4K · terbaik 174.7K · 5 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "good",
@@ -3775,10 +3775,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-11-30 15:43 MYT",
+  "fetchedAt": "2026-11-30 16:14 MYT",
   "totals": {
-   "views": 6287894,
-   "likes": 108648,
+   "views": 6288107,
+   "likes": 108651,
    "replies": 7185,
    "reposts": 25006,
    "quotes": 976,
@@ -3789,8 +3789,8 @@
     "id": "18134001955699822",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgV9zVMjGZu",
     "timestamp": "2026-11-29",
-    "views": 499,
-    "likes": 9,
+    "views": 614,
+    "likes": 12,
     "replies": 7,
     "reposts": 0,
     "quotes": 0
@@ -3799,8 +3799,8 @@
     "id": "17976866184071162",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgUkWvniPBy",
     "timestamp": "2026-11-29",
-    "views": 2893,
-    "likes": 56,
+    "views": 2964,
+    "likes": 58,
     "replies": 8,
     "reposts": 7,
     "quotes": 0
@@ -3809,7 +3809,7 @@
     "id": "17875278870645960",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgTY00fDqRG",
     "timestamp": "2026-11-28",
-    "views": 493,
+    "views": 496,
     "likes": 7,
     "replies": 7,
     "reposts": 0,
@@ -3819,7 +3819,7 @@
     "id": "18503329213104860",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgR_lTsihfl",
     "timestamp": "2026-11-28",
-    "views": 3996,
+    "views": 3997,
     "likes": 8,
     "replies": 8,
     "reposts": 2,
@@ -3879,7 +3879,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 175804,
+    "views": 175808,
     "likes": 2684,
     "replies": 143,
     "reposts": 630,
@@ -3889,7 +3889,7 @@
     "id": "17998545411024239",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRFisg-",
     "timestamp": "2026-11-25",
-    "views": 5972,
+    "views": 5973,
     "likes": 67,
     "replies": 7,
     "reposts": 28,
@@ -3989,7 +3989,7 @@
     "id": "18112505492245468",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgBXUNtjOQr",
     "timestamp": "2026-11-21",
-    "views": 1537,
+    "views": 1538,
     "likes": 5,
     "replies": 6,
     "reposts": 0,
@@ -4649,7 +4649,7 @@
     "id": "18116443634100079",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
     "timestamp": "2026-10-01",
-    "views": 18278,
+    "views": 18279,
     "likes": 260,
     "replies": 9,
     "reposts": 82,
@@ -4770,7 +4770,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
     "views": 113818,
-    "likes": 4539,
+    "likes": 4538,
     "replies": 56,
     "reposts": 1049,
     "quotes": 30
@@ -4809,7 +4809,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 407798,
+    "views": 407800,
     "likes": 4467,
     "replies": 253,
     "reposts": 481,
@@ -4829,7 +4829,7 @@
     "id": "18633169309058399",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Ddm3lKggp9O",
     "timestamp": "2026-09-22",
-    "views": 89069,
+    "views": 89071,
     "likes": 571,
     "replies": 114,
     "reposts": 174,
@@ -4899,7 +4899,7 @@
     "id": "18622105213054414",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdbY4hbDJCB",
     "timestamp": "2026-09-18",
-    "views": 13202,
+    "views": 13204,
     "likes": 139,
     "replies": 11,
     "reposts": 10,
@@ -4949,7 +4949,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 701894,
+    "views": 701896,
     "likes": 17671,
     "replies": 430,
     "reposts": 5913,
@@ -4969,7 +4969,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 599125,
+    "views": 599130,
     "likes": 9745,
     "replies": 328,
     "reposts": 1741,
@@ -4980,7 +4980,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdSROhFgojk",
     "timestamp": "2026-09-14",
     "views": 50280,
-    "likes": 1641,
+    "likes": 1640,
     "replies": 52,
     "reposts": 459,
     "quotes": 15
@@ -5189,7 +5189,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 174787,
+    "views": 174789,
     "likes": 1493,
     "replies": 447,
     "reposts": 123,
@@ -5359,7 +5359,7 @@
     "id": "18623495074011911",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcdZ5FPESzR",
     "timestamp": "2026-08-25",
-    "views": 178691,
+    "views": 178692,
     "likes": 3761,
     "replies": 336,
     "reposts": 1195,
