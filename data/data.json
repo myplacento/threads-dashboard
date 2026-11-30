@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-01 03:24 MYT",
+  "generatedAt": "2026-12-01 03:56 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6361293,
+  "views": 6361337,
   "likes": 109276,
   "comments": 7663,
   "shares": 26333,
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 175957,
+   "views": 175961,
    "likes": 2684,
    "comments": 143,
    "shares": 664,
@@ -947,7 +947,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31114,
+   "views": 31115,
    "likes": 271,
    "comments": 19,
    "shares": 40,
@@ -1027,7 +1027,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20335,
+   "views": 20356,
    "likes": 219,
    "comments": 10,
    "shares": 79,
@@ -1427,7 +1427,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6361,
+   "views": 6363,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -1807,7 +1807,7 @@
    "content": "Nabi SAW sebut 6 benda yang menimpa orang beriman jadi penghapus dosa. Hadis Bukhari 5641. Tapi malam ni saya nak cerita satu je dulu.",
    "date": "2026-11-29",
    "time": "18:01",
-   "views": 3550,
+   "views": 3551,
    "likes": 63,
    "comments": 8,
    "shares": 7,
@@ -2067,7 +2067,7 @@
    "content": "Al-Quran, surah al-Isra' ayat 23, sebut ibu tanggung susah 2 kali dalam satu ayat. Kalau nak tahu, angka 40 tahun pun ada dalam ayat itu juga.",
    "date": "2026-11-26",
    "time": "07:02",
-   "views": 2664,
+   "views": 2665,
    "likes": 44,
    "comments": 6,
    "shares": 6,
@@ -2107,7 +2107,7 @@
    "content": "Hajjah Rafeah bidan 40 tahun. Saya ingat satu malam dia balik rumah, letak beg, duduk diam atas lantai. Tak buka lampu.",
    "date": "2026-11-30",
    "time": "18:01",
-   "views": 2623,
+   "views": 2631,
    "likes": 2,
    "comments": 8,
    "shares": 0,
@@ -2319,7 +2319,7 @@
     "median": 10493,
     "best": 701928,
     "worst": 2192,
-    "total": 3377150,
+    "total": 3377174,
     "er": 2.08,
     "below": 22
    },
@@ -2329,7 +2329,7 @@
     "median": 8733,
     "best": 238169,
     "worst": 2299,
-    "total": 1820929,
+    "total": 1820943,
     "er": 1.67,
     "below": 27
    }
@@ -2351,7 +2351,7 @@
     "median": 6540,
     "best": 407801,
     "worst": 2230,
-    "total": 2339483,
+    "total": 2339521,
     "er": 1.66,
     "below": 32
    }
@@ -2363,7 +2363,7 @@
     "median": 13771,
     "best": 599258,
     "worst": 2192,
-    "total": 1486339,
+    "total": 1486347,
     "er": 1.29,
     "below": 6
    },
@@ -2373,7 +2373,7 @@
     "median": 13404,
     "best": 391530,
     "worst": 2333,
-    "total": 1049644,
+    "total": 1049665,
     "er": 1.65,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 9121,
     "best": 701928,
     "worst": 2299,
-    "total": 2646455,
+    "total": 2646464,
     "er": 1.97,
     "below": 28
    },
@@ -2424,8 +2424,8 @@
     "n": 14,
     "median": 28984,
     "best": 599258,
-    "worst": 2623,
-    "total": 1728944,
+    "worst": 2631,
+    "total": 1728952,
     "er": 1.28,
     "below": 3
    },
@@ -2435,7 +2435,7 @@
     "median": 9121,
     "best": 701928,
     "worst": 2299,
-    "total": 2453933,
+    "total": 2453942,
     "er": 2.03,
     "below": 29
    },
@@ -2465,7 +2465,7 @@
     "median": 3158,
     "best": 26864,
     "worst": 2192,
-    "total": 65328,
+    "total": 65349,
     "er": 1.25,
     "below": 6
    }
@@ -3338,7 +3338,7 @@
   },
   {
    "date": "2026-11-29",
-   "views": 5678,
+   "views": 5682,
    "likes": 80,
    "comments": 15,
    "shares": 8,
@@ -3346,7 +3346,7 @@
   },
   {
    "date": "2026-11-30",
-   "views": 4458,
+   "views": 4498,
    "likes": 12,
    "comments": 9,
    "shares": 1,
@@ -3787,10 +3787,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-01 11:25 MYT",
+  "fetchedAt": "2026-12-01 11:57 MYT",
   "totals": {
-   "views": 6292507,
-   "likes": 108666,
+   "views": 6292512,
+   "likes": 108665,
    "replies": 7192,
    "reposts": 25007,
    "quotes": 976,
@@ -3901,7 +3901,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 175960,
+    "views": 175962,
     "likes": 2684,
     "replies": 143,
     "reposts": 630,
@@ -4441,7 +4441,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123079,
+    "views": 123080,
     "likes": 1758,
     "replies": 146,
     "reposts": 543,
@@ -4971,7 +4971,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 701943,
+    "views": 701944,
     "likes": 17672,
     "replies": 430,
     "reposts": 5913,
@@ -4991,7 +4991,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 599358,
+    "views": 599359,
     "likes": 9747,
     "replies": 328,
     "reposts": 1741,
@@ -5162,7 +5162,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
     "views": 391530,
-    "likes": 13107,
+    "likes": 13106,
     "replies": 178,
     "reposts": 2598,
     "quotes": 49
