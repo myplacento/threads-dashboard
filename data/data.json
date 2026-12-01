@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-02 06:22 MYT",
+  "generatedAt": "2026-12-02 06:53 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,10 +71,10 @@
   }
  },
  "totals": {
-  "views": 6364139,
+  "views": 6364169,
   "likes": 109313,
   "comments": 7679,
-  "shares": 26340,
+  "shares": 26341,
   "posts": 217
  },
  "posts": [
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 176123,
+   "views": 176124,
    "likes": 2684,
    "comments": 143,
    "shares": 665,
@@ -2319,7 +2319,7 @@
     "median": 9121,
     "best": 238179,
     "worst": 2299,
-    "total": 1813050,
+    "total": 1813051,
     "er": 1.69,
     "below": 26
    },
@@ -2351,7 +2351,7 @@
     "median": 6540,
     "best": 407827,
     "worst": 2230,
-    "total": 2340158,
+    "total": 2340159,
     "er": 1.66,
     "below": 32
    }
@@ -2383,7 +2383,7 @@
     "median": 9121,
     "best": 701970,
     "worst": 2143,
-    "total": 2640700,
+    "total": 2640701,
     "er": 1.99,
     "below": 28
    },
@@ -2435,7 +2435,7 @@
     "median": 9121,
     "best": 701970,
     "worst": 2143,
-    "total": 2448124,
+    "total": 2448125,
     "er": 2.05,
     "below": 29
    },
@@ -3354,10 +3354,10 @@
   },
   {
    "date": "2026-12-01",
-   "views": 2743,
+   "views": 2773,
    "likes": 36,
    "comments": 10,
-   "shares": 6,
+   "shares": 7,
    "posts": 1
   }
  ],
@@ -3799,11 +3799,11 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-02 14:23 MYT",
+  "fetchedAt": "2026-12-02 14:53 MYT",
   "totals": {
-   "views": 6295445,
+   "views": 6295475,
    "likes": 108699,
-   "replies": 7207,
+   "replies": 7208,
    "reposts": 25006,
    "quotes": 973,
    "posts": 166
@@ -3813,7 +3813,7 @@
     "id": "18144588496627575",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgZuH--gFRE",
     "timestamp": "2026-12-01",
-    "views": 1158,
+    "views": 1178,
     "likes": 20,
     "replies": 7,
     "reposts": 6,
@@ -3823,7 +3823,7 @@
     "id": "18160524448517196",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgYic2KjBLq",
     "timestamp": "2026-11-30",
-    "views": 516,
+    "views": 519,
     "likes": 16,
     "replies": 6,
     "reposts": 1,
@@ -3853,7 +3853,7 @@
     "id": "17976866184071162",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgUkWvniPBy",
     "timestamp": "2026-11-29",
-    "views": 3563,
+    "views": 3564,
     "likes": 63,
     "replies": 8,
     "reposts": 7,
@@ -3933,7 +3933,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176124,
+    "views": 176125,
     "likes": 2684,
     "replies": 143,
     "reposts": 631,
@@ -4823,7 +4823,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113866,
+    "views": 113867,
     "likes": 4538,
     "replies": 56,
     "reposts": 1049,
@@ -5023,7 +5023,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 599630,
+    "views": 599633,
     "likes": 9747,
     "replies": 328,
     "reposts": 1741,
@@ -5245,7 +5245,7 @@
     "timestamp": "2026-09-04",
     "views": 174997,
     "likes": 1493,
-    "replies": 448,
+    "replies": 449,
     "reposts": 123,
     "quotes": 4
    },
@@ -5253,7 +5253,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234408,
+    "views": 234409,
     "likes": 4092,
     "replies": 1101,
     "reposts": 1738,
