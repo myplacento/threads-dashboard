@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-02 04:18 MYT",
+  "generatedAt": "2026-12-02 04:49 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,10 +71,10 @@
   }
  },
  "totals": {
-  "views": 6364103,
-  "likes": 109312,
+  "views": 6364139,
+  "likes": 109313,
   "comments": 7679,
-  "shares": 26339,
+  "shares": 26340,
   "posts": 217
  },
  "posts": [
@@ -447,7 +447,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 176122,
+   "views": 176123,
    "likes": 2684,
    "comments": 143,
    "shares": 665,
@@ -947,7 +947,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31132,
+   "views": 31133,
    "likes": 271,
    "comments": 22,
    "shares": 40,
@@ -1027,7 +1027,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20356,
+   "views": 20374,
    "likes": 219,
    "comments": 10,
    "shares": 79,
@@ -1407,7 +1407,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6363,
+   "views": 6364,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -2319,7 +2319,7 @@
     "median": 9121,
     "best": 238179,
     "worst": 2299,
-    "total": 1813048,
+    "total": 1813050,
     "er": 1.69,
     "below": 26
    },
@@ -2329,7 +2329,7 @@
     "median": 8603,
     "best": 701970,
     "worst": 2143,
-    "total": 3379875,
+    "total": 3379894,
     "er": 2.09,
     "below": 23
    }
@@ -2351,7 +2351,7 @@
     "median": 6540,
     "best": 407827,
     "worst": 2230,
-    "total": 2340137,
+    "total": 2340158,
     "er": 1.66,
     "below": 32
    }
@@ -2373,7 +2373,7 @@
     "median": 13404,
     "best": 391547,
     "worst": 2333,
-    "total": 1049713,
+    "total": 1049731,
     "er": 1.65,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 9121,
     "best": 701970,
     "worst": 2143,
-    "total": 2640697,
+    "total": 2640700,
     "er": 1.99,
     "below": 28
    },
@@ -2435,7 +2435,7 @@
     "median": 9121,
     "best": 701970,
     "worst": 2143,
-    "total": 2448121,
+    "total": 2448124,
     "er": 2.05,
     "below": 29
    },
@@ -2465,7 +2465,7 @@
     "median": 3158,
     "best": 26871,
     "worst": 2192,
-    "total": 65358,
+    "total": 65376,
     "er": 1.25,
     "below": 6
    }
@@ -3354,10 +3354,10 @@
   },
   {
    "date": "2026-12-01",
-   "views": 2707,
-   "likes": 35,
+   "views": 2743,
+   "likes": 36,
    "comments": 10,
-   "shares": 5,
+   "shares": 6,
    "posts": 1
   }
  ],
@@ -3799,9 +3799,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-02 12:19 MYT",
+  "fetchedAt": "2026-12-02 12:50 MYT",
   "totals": {
-   "views": 6295402,
+   "views": 6295408,
    "likes": 108700,
    "replies": 7207,
    "reposts": 25005,
@@ -3813,7 +3813,7 @@
     "id": "18144588496627575",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgZuH--gFRE",
     "timestamp": "2026-12-01",
-    "views": 1141,
+    "views": 1145,
     "likes": 20,
     "replies": 7,
     "reposts": 5,
@@ -4003,7 +4003,7 @@
     "id": "18400971964166041",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgD8HO3iIHs",
     "timestamp": "2026-11-22",
-    "views": 20374,
+    "views": 20375,
     "likes": 219,
     "replies": 10,
     "reposts": 75,
@@ -5023,7 +5023,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 599619,
+    "views": 599620,
     "likes": 9747,
     "replies": 328,
     "reposts": 1741,
