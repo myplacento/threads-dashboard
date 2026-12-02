@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-03 02:36 MYT",
+  "generatedAt": "2026-12-03 03:06 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6365283,
+  "views": 6365302,
   "likes": 109315,
   "comments": 7682,
   "shares": 26341,
@@ -313,8 +313,8 @@
    "content": "\"Jangan dukung, nanti manja.\" \"Jangan layan, nanti membuang masa.\" Mitos ni dah lama, tapi sains dah jawab. 🧵",
    "date": "2026-09-08",
    "time": "07:02",
-   "views": 241876,
-   "likes": 3124,
+   "views": 241877,
+   "likes": 3123,
    "comments": 95,
    "shares": 779,
    "er": 1.65,
@@ -370,10 +370,10 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-10-18",
    "time": "18:02",
-   "views": 238179,
+   "views": 238186,
    "likes": 3851,
    "comments": 183,
-   "shares": 911,
+   "shares": 909,
    "er": 2.08,
    "url": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
    "topComments": [
@@ -1747,11 +1747,11 @@
    "content": "Seorang suami fikir rumah dia tenang 5 tahun. Yang buat isteri terasa bukan kerja banyak, tapi kerja yang dia tak nampak.",
    "date": "2026-11-03",
    "time": "07:02",
-   "views": 3795,
+   "views": 3796,
    "likes": 56,
    "comments": 6,
    "shares": 16,
-   "er": 2.06,
+   "er": 2.05,
    "url": "https://www.threads.com/@ustaz.basri/post/DfQcKrOCNQL",
    "topComments": [],
    "items": 7,
@@ -2127,11 +2127,11 @@
    "content": "Nabi SAW cerita 1 lelaki yang turun ke perigi 2 kali. Kali kedua bukan untuk dirinya. Dosanya diampun sebab itu. 🧵",
    "date": "2026-11-25",
    "time": "07:02",
-   "views": 2400,
+   "views": 2404,
    "likes": 30,
    "comments": 6,
    "shares": 4,
-   "er": 1.67,
+   "er": 1.66,
    "url": "https://www.threads.com/@ustaz.basri/post/DgJFrVRiID8",
    "topComments": [],
    "items": 7,
@@ -2319,7 +2319,7 @@
     "median": 10493,
     "best": 702015,
     "worst": 2143,
-    "total": 3373667,
+    "total": 3373673,
     "er": 2.05,
     "below": 22
    },
@@ -2327,9 +2327,9 @@
     "label": "18:01",
     "n": 50,
     "median": 8045,
-    "best": 238179,
+    "best": 238186,
     "worst": 2127,
-    "total": 1815484,
+    "total": 1815491,
     "er": 1.67,
     "below": 27
    }
@@ -2341,7 +2341,7 @@
     "median": 13312,
     "best": 702015,
     "worst": 2143,
-    "total": 3101368,
+    "total": 3101369,
     "er": 2.04,
     "below": 18
    },
@@ -2351,7 +2351,7 @@
     "median": 6452,
     "best": 407868,
     "worst": 2127,
-    "total": 2342593,
+    "total": 2342605,
     "er": 1.65,
     "below": 33
    }
@@ -2373,7 +2373,7 @@
     "median": 13404,
     "best": 391547,
     "worst": 2333,
-    "total": 1049763,
+    "total": 1049764,
     "er": 1.65,
     "below": 8
    },
@@ -2383,17 +2383,17 @@
     "median": 9121,
     "best": 702015,
     "worst": 2143,
-    "total": 2641121,
+    "total": 2641132,
     "er": 1.99,
     "below": 28
    },
    {
     "label": "Lain-lain",
     "n": 7,
-    "median": 3795,
+    "median": 3796,
     "best": 123224,
     "worst": 2230,
-    "total": 252832,
+    "total": 252833,
     "er": 1.72,
     "below": 5
    },
@@ -2435,7 +2435,7 @@
     "median": 9121,
     "best": 702015,
     "worst": 2143,
-    "total": 2448459,
+    "total": 2448470,
     "er": 2.05,
     "below": 29
    },
@@ -2443,9 +2443,9 @@
     "label": "Myth-busting",
     "n": 7,
     "median": 5650,
-    "best": 241876,
+    "best": 241877,
     "worst": 2689,
-    "total": 384068,
+    "total": 384069,
     "er": 1.44,
     "below": 4
    },
@@ -2455,7 +2455,7 @@
     "median": 4986,
     "best": 168417,
     "worst": 2127,
-    "total": 577759,
+    "total": 577760,
     "er": 1.89,
     "below": 8
    },
@@ -2509,7 +2509,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -64%",
-    "body": "115.7K views vs 324.7K minggu sebelumnya."
+    "body": "115.8K views vs 324.7K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3362,7 +3362,7 @@
   },
   {
    "date": "2026-12-02",
-   "views": 1023,
+   "views": 1042,
    "likes": 1,
    "comments": 2,
    "shares": 0,
@@ -3786,7 +3786,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "115.7K",
+   "value": "115.8K",
    "sub": "-64% vs 7 hari sebelumnya"
   },
   {
@@ -3811,9 +3811,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-03 10:36 MYT",
+  "fetchedAt": "2026-12-03 11:07 MYT",
   "totals": {
-   "views": 6296740,
+   "views": 6296751,
    "likes": 108685,
    "replies": 7203,
    "reposts": 25002,
@@ -4495,7 +4495,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113445,
+    "views": 113450,
     "likes": 1785,
     "replies": 297,
     "reposts": 531,
@@ -5015,7 +5015,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702028,
+    "views": 702030,
     "likes": 17671,
     "replies": 430,
     "reposts": 5910,
@@ -5205,7 +5205,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391562,
+    "views": 391563,
     "likes": 13103,
     "replies": 178,
     "reposts": 2596,
@@ -5255,7 +5255,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175107,
+    "views": 175108,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
@@ -5265,7 +5265,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234556,
+    "views": 234558,
     "likes": 4092,
     "replies": 1100,
     "reposts": 1738,
