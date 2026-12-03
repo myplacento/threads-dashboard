@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04 06:04 MYT",
+  "generatedAt": "2026-12-04 06:36 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6366501,
+  "views": 6366626,
   "likes": 109316,
   "comments": 7682,
   "shares": 26341,
@@ -256,8 +256,8 @@
    "content": "Mak saya bidan, Hajjah Rafeah. 40 tahun lebih sambut bayi. Satu pesanan dia untuk semua suami: jangan tinggalkan isteri bersendirian.",
    "date": "2026-09-06",
    "time": "07:31",
-   "views": 391563,
-   "likes": 13103,
+   "views": 391576,
+   "likes": 13102,
    "comments": 178,
    "shares": 2645,
    "er": 4.07,
@@ -487,10 +487,10 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 123300,
+   "views": 123374,
    "likes": 1758,
    "comments": 144,
-   "shares": 588,
+   "shares": 587,
    "er": 2.02,
    "url": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
    "topComments": [],
@@ -727,7 +727,7 @@
    "content": "Nabi SAW kata: setiap anak tergadai dengan aqiqahnya. 1400 tahun. Tapi sambutan anak sekarang? Deko RM5,000, cake bertingkat. Aqiqah? Kedai makan pun tak sampai. 😄",
    "date": "2026-09-05",
    "time": "12:15",
-   "views": 60533,
+   "views": 60536,
    "likes": 694,
    "comments": 100,
    "shares": 92,
@@ -1007,7 +1007,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20390,
+   "views": 20400,
    "likes": 219,
    "comments": 10,
    "shares": 79,
@@ -1067,7 +1067,7 @@
    "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
    "date": "2026-10-02",
    "time": "07:02",
-   "views": 18292,
+   "views": 18296,
    "likes": 260,
    "comments": 9,
    "shares": 82,
@@ -1267,7 +1267,7 @@
    "content": "9 tahun saya urus uri. Lebih 5,000 keluarga. \"Bagusnya suami awak, dia masak untuk awak.\" Ayat tu orang cakap pada ibu yang tak lalu makan 9 bulan.",
    "date": "2026-10-13",
    "time": "18:02",
-   "views": 9398,
+   "views": 9399,
    "likes": 183,
    "comments": 45,
    "shares": 33,
@@ -1367,7 +1367,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6368,
+   "views": 6370,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -1487,7 +1487,7 @@
    "content": "Bila kita balik kampung 2 kali setahun, ada 1 perkara berubah tanpa kita sedar. Kita jadi tetamu dalam rumah sendiri. 🧵",
    "date": "2026-11-24",
    "time": "07:02",
-   "views": 4905,
+   "views": 4910,
    "likes": 42,
    "comments": 8,
    "shares": 7,
@@ -1967,7 +1967,7 @@
    "content": "Bayi 6 bulan menangis, dan seseorang kata dia manjakan ibu bapanya. Tapi menangis itu bukan taktik, ia bahasa.",
    "date": "2026-10-31",
    "time": "07:01",
-   "views": 2805,
+   "views": 2806,
    "likes": 52,
    "comments": 8,
    "shares": 14,
@@ -2247,7 +2247,7 @@
    "content": "Al-Quran rekod satu ayat seorang bapa: aku hanya mengadu kesusahan dan dukacitaku kepada Allah. Ayat 12:86. Tetapi ramai ibu berpantang tiada siapa untuk dia adukan.",
    "date": "2026-11-20",
    "time": "07:01",
-   "views": 2145,
+   "views": 2146,
    "likes": 42,
    "comments": 3,
    "shares": 6,
@@ -2309,7 +2309,7 @@
     "median": 13404,
     "best": 175143,
     "worst": 2467,
-    "total": 254939,
+    "total": 254942,
     "er": 1.14,
     "below": 2
    },
@@ -2319,7 +2319,7 @@
     "median": 8604,
     "best": 702076,
     "worst": 2091,
-    "total": 3376309,
+    "total": 3376419,
     "er": 2.05,
     "below": 23
    },
@@ -2329,7 +2329,7 @@
     "median": 6974,
     "best": 238216,
     "worst": 2127,
-    "total": 1581357,
+    "total": 1581358,
     "er": 1.64,
     "below": 27
    }
@@ -2341,17 +2341,17 @@
     "median": 11993,
     "best": 702076,
     "worst": 2091,
-    "total": 2869501,
+    "total": 2869518,
     "er": 2.02,
     "below": 19
    },
    {
     "label": "Bebenang 5-8 mesej",
     "n": 58,
-    "median": 6454,
+    "median": 6455,
     "best": 407897,
     "worst": 2127,
-    "total": 2343104,
+    "total": 2343201,
     "er": 1.65,
     "below": 33
    }
@@ -2371,9 +2371,9 @@
     "label": "Petikan rakyat",
     "n": 19,
     "median": 13404,
-    "best": 391563,
+    "best": 391576,
     "worst": 2333,
-    "total": 1049821,
+    "total": 1049845,
     "er": 1.65,
     "below": 8
    },
@@ -2382,8 +2382,8 @@
     "n": 54,
     "median": 7831,
     "best": 702076,
-    "worst": 2145,
-    "total": 2407132,
+    "worst": 2146,
+    "total": 2407142,
     "er": 1.97,
     "below": 28
    },
@@ -2391,9 +2391,9 @@
     "label": "Lain-lain",
     "n": 8,
     "median": 3302,
-    "best": 123300,
+    "best": 123374,
     "worst": 2091,
-    "total": 255063,
+    "total": 255143,
     "er": 1.79,
     "below": 6
    },
@@ -2415,7 +2415,7 @@
     "median": 28984,
     "best": 600068,
     "worst": 2754,
-    "total": 1730089,
+    "total": 1730106,
     "er": 1.28,
     "below": 3
    },
@@ -2424,8 +2424,8 @@
     "n": 55,
     "median": 9122,
     "best": 702076,
-    "worst": 2145,
-    "total": 2448924,
+    "worst": 2146,
+    "total": 2448931,
     "er": 2.05,
     "below": 29
    },
@@ -2445,7 +2445,7 @@
     "median": 4986,
     "best": 168449,
     "worst": 2127,
-    "total": 577943,
+    "total": 578018,
     "er": 1.88,
     "below": 8
    },
@@ -2465,7 +2465,7 @@
     "median": 2924,
     "best": 26878,
     "worst": 2091,
-    "total": 67494,
+    "total": 67509,
     "er": 1.36,
     "below": 7
    }
@@ -2509,7 +2509,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -82%",
-    "body": "67.8K views vs 370.8K minggu sebelumnya."
+    "body": "67.9K views vs 370.8K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3370,7 +3370,7 @@
   },
   {
    "date": "2026-12-03",
-   "views": 1054,
+   "views": 1179,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -3798,7 +3798,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "67.8K",
+   "value": "67.9K",
    "sub": "-82% vs 7 hari sebelumnya"
   },
   {
@@ -3823,9 +3823,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-04 14:05 MYT",
+  "fetchedAt": "2026-12-04 14:36 MYT",
   "totals": {
-   "views": 6297844,
+   "views": 6297847,
    "likes": 108684,
    "replies": 7202,
    "reposts": 25000,
@@ -4497,7 +4497,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123374,
+    "views": 123375,
     "likes": 1758,
     "replies": 144,
     "reposts": 542,
@@ -4847,7 +4847,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113923,
+    "views": 113924,
     "likes": 4541,
     "replies": 56,
     "reposts": 1050,
@@ -5377,7 +5377,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436181,
+    "views": 436182,
     "likes": 4767,
     "replies": 1086,
     "reposts": 150,
