@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04 23:11 MYT",
+  "generatedAt": "2026-12-04 23:42 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,8 +71,8 @@
   }
  },
  "totals": {
-  "views": 6367158,
-  "likes": 109316,
+  "views": 6367391,
+  "likes": 109317,
   "comments": 7682,
   "shares": 26341,
   "posts": 217
@@ -142,10 +142,10 @@
    "content": "Mak saya bidan, 40 tahun sambut bayi. Dia cakap yang paling dia takut bukan masa bersalin. Tapi 40 hari lepas tu. 🧵",
    "date": "2026-09-16",
    "time": "07:01",
-   "views": 600068,
-   "likes": 9746,
+   "views": 600288,
+   "likes": 9748,
    "comments": 328,
-   "shares": 1795,
+   "shares": 1796,
    "er": 1.98,
    "url": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
    "topComments": [
@@ -647,7 +647,7 @@
    "content": "Mak saya 40 tahun jadi bidan. \"Jangan selalu dukung. Nanti dia clingy, nanti dia manja.\" Ayat ni 1 ibu ikut selama 8 tahun.",
    "date": "2026-11-21",
    "time": "18:02",
-   "views": 73122,
+   "views": 73128,
    "likes": 453,
    "comments": 38,
    "shares": 75,
@@ -2309,7 +2309,7 @@
     "median": 10493,
     "best": 702138,
     "worst": 2091,
-    "total": 3370927,
+    "total": 3371147,
     "er": 1.98,
     "below": 22
    },
@@ -2319,7 +2319,7 @@
     "median": 6385,
     "best": 238216,
     "worst": 1985,
-    "total": 1523425,
+    "total": 1523431,
     "er": 1.59,
     "below": 29
    },
@@ -2341,7 +2341,7 @@
     "median": 10493,
     "best": 702138,
     "worst": 1985,
-    "total": 2630735,
+    "total": 2630955,
     "er": 1.91,
     "below": 20
    },
@@ -2351,7 +2351,7 @@
     "median": 6370,
     "best": 407924,
     "worst": 2099,
-    "total": 2345522,
+    "total": 2345528,
     "er": 1.63,
     "below": 34
    }
@@ -2361,9 +2361,9 @@
     "label": "Kisah diri",
     "n": 17,
     "median": 13229,
-    "best": 600068,
+    "best": 600288,
     "worst": 1985,
-    "total": 1491696,
+    "total": 1491916,
     "er": 1.26,
     "below": 8
    },
@@ -2373,7 +2373,7 @@
     "median": 12263,
     "best": 391576,
     "worst": 2099,
-    "total": 1051955,
+    "total": 1051961,
     "er": 1.6,
     "below": 9
    },
@@ -2413,9 +2413,9 @@
     "label": "Story",
     "n": 15,
     "median": 23866,
-    "best": 600068,
+    "best": 600288,
     "worst": 2099,
-    "total": 1732234,
+    "total": 1732460,
     "er": 1.23,
     "below": 4
    },
@@ -2524,7 +2524,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -93%",
-    "body": "28.4K views vs 391.3K minggu sebelumnya."
+    "body": "28.7K views vs 391.3K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3393,8 +3393,8 @@
   },
   {
    "date": "2026-12-04",
-   "views": 529,
-   "likes": 0,
+   "views": 762,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "posts": 0
@@ -3825,7 +3825,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "28.4K",
+   "value": "28.7K",
    "sub": "-93% vs 7 hari sebelumnya"
   },
   {
@@ -3850,12 +3850,12 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-05 07:11 MYT",
+  "fetchedAt": "2026-12-05 07:42 MYT",
   "totals": {
-   "views": 6298509,
+   "views": 6298540,
    "likes": 108685,
    "replies": 7201,
-   "reposts": 25003,
+   "reposts": 25002,
    "quotes": 971,
    "posts": 166
   },
@@ -3984,7 +3984,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176474,
+    "views": 176481,
     "likes": 2684,
     "replies": 143,
     "reposts": 631,
@@ -4264,7 +4264,7 @@
     "id": "18091588091271300",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dfx6e2Wk7kZ",
     "timestamp": "2026-11-15",
-    "views": 13851,
+    "views": 13852,
     "likes": 422,
     "replies": 2,
     "reposts": 90,
@@ -4524,7 +4524,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123426,
+    "views": 123428,
     "likes": 1758,
     "replies": 143,
     "reposts": 543,
@@ -4754,7 +4754,7 @@
     "id": "18116443634100079",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
     "timestamp": "2026-10-01",
-    "views": 18298,
+    "views": 18299,
     "likes": 260,
     "replies": 9,
     "reposts": 82,
@@ -4834,7 +4834,7 @@
     "id": "17975074632132976",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Ddzvjk9DrP3",
     "timestamp": "2026-09-27",
-    "views": 115685,
+    "views": 115686,
     "likes": 698,
     "replies": 48,
     "reposts": 148,
@@ -4874,7 +4874,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113951,
+    "views": 113953,
     "likes": 4542,
     "replies": 56,
     "reposts": 1051,
@@ -5057,7 +5057,7 @@
     "views": 702143,
     "likes": 17669,
     "replies": 430,
-    "reposts": 5909,
+    "reposts": 5908,
     "quotes": 164
    },
    {
@@ -5074,7 +5074,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600288,
+    "views": 600295,
     "likes": 9748,
     "replies": 328,
     "reposts": 1741,
@@ -5294,7 +5294,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175356,
+    "views": 175362,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
@@ -5304,7 +5304,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234645,
+    "views": 234649,
     "likes": 4092,
     "replies": 1100,
     "reposts": 1738,
