@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-05 18:53 MYT",
+  "generatedAt": "2026-12-05 19:24 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -3867,16 +3867,26 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-06 02:53 MYT",
+  "fetchedAt": "2026-12-06 03:24 MYT",
   "totals": {
-   "views": 6299049,
-   "likes": 108684,
-   "replies": 7201,
+   "views": 6299062,
+   "likes": 108685,
+   "replies": 7207,
    "reposts": 24999,
    "quotes": 970,
-   "posts": 166
+   "posts": 167
   },
   "posts": [
+   {
+    "id": "18660432751051254",
+    "permalink": "https://www.threads.com/@ustaz.basri/post/DgkH52IHTbw",
+    "timestamp": "2026-12-05",
+    "views": 0,
+    "likes": 1,
+    "replies": 6,
+    "reposts": 0,
+    "quotes": 0
+   },
    {
     "id": "18144588496627575",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgZuH--gFRE",
@@ -4001,7 +4011,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176537,
+    "views": 176538,
     "likes": 2683,
     "replies": 143,
     "reposts": 631,
@@ -4541,7 +4551,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123470,
+    "views": 123471,
     "likes": 1758,
     "replies": 143,
     "reposts": 543,
@@ -4611,7 +4621,7 @@
     "id": "18163538266497054",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dekq7yljdFE",
     "timestamp": "2026-10-16",
-    "views": 26893,
+    "views": 26894,
     "likes": 283,
     "replies": 19,
     "reposts": 129,
@@ -4891,7 +4901,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 113966,
+    "views": 113968,
     "likes": 4542,
     "replies": 56,
     "reposts": 1051,
@@ -4931,7 +4941,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 407945,
+    "views": 407946,
     "likes": 4467,
     "replies": 253,
     "reposts": 481,
@@ -5071,7 +5081,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702175,
+    "views": 702178,
     "likes": 17670,
     "replies": 430,
     "reposts": 5907,
@@ -5311,7 +5321,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175425,
+    "views": 175428,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
@@ -5321,7 +5331,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234684,
+    "views": 234685,
     "likes": 4092,
     "replies": 1100,
     "reposts": 1738,
