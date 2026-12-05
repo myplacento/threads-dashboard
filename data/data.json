@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-05 23:01 MYT",
+  "generatedAt": "2026-12-05 23:32 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6368385,
+  "views": 6368447,
   "likes": 109319,
   "comments": 7688,
   "shares": 26341,
@@ -85,10 +85,10 @@
    "content": "Al-Quran sebut 2 tahun penuh untuk menyusu. Tapi 1 bahagian selepas tu jarang dibaca. Perintah tu bukan pada ibu. Ia pada ayah. 🧵",
    "date": "2026-09-17",
    "time": "07:02",
-   "views": 702138,
+   "views": 702191,
    "likes": 17670,
    "comments": 430,
-   "shares": 6073,
+   "shares": 6071,
    "er": 3.44,
    "url": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
    "topComments": [
@@ -747,7 +747,7 @@
    "content": "Nabi SAW kata setiap ayah akan ditanya pasal anaknya. Bukan pasal gaji. Bukan pasal kereta. 1,400 tahun lepas, dan soalan tu masih sama. 🧵",
    "date": "2026-09-15",
    "time": "07:02",
-   "views": 50281,
+   "views": 50282,
    "likes": 1639,
    "comments": 52,
    "shares": 474,
@@ -2307,9 +2307,9 @@
     "label": "07:01",
     "n": 46,
     "median": 6543,
-    "best": 702138,
+    "best": 702191,
     "worst": 1709,
-    "total": 2983309,
+    "total": 2983363,
     "er": 2.0,
     "below": 24
    },
@@ -2339,9 +2339,9 @@
     "label": "Post tunggal",
     "n": 40,
     "median": 6473,
-    "best": 702138,
+    "best": 702191,
     "worst": 1709,
-    "total": 2180467,
+    "total": 2180521,
     "er": 1.96,
     "below": 21
    },
@@ -2381,9 +2381,9 @@
     "label": "Dalil / Nabi",
     "n": 54,
     "median": 6108,
-    "best": 702138,
+    "best": 702191,
     "worst": 1709,
-    "total": 2115112,
+    "total": 2115166,
     "er": 2.03,
     "below": 31
    },
@@ -2423,9 +2423,9 @@
     "label": "Sunnah/Dalil",
     "n": 55,
     "median": 6230,
-    "best": 702138,
+    "best": 702191,
     "worst": 1709,
-    "total": 2156898,
+    "total": 2156952,
     "er": 2.11,
     "below": 32
    },
@@ -2524,12 +2524,12 @@
    {
     "level": "good",
     "title": "Slot terbaik: 07:01",
-    "body": "Median 6.5K · terbaik 702.1K · 46 post. Letak kandungan paling kuat di sini."
+    "body": "Median 6.5K · terbaik 702.2K · 46 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -95%",
-    "body": "17.2K views vs 348.0K minggu sebelumnya."
+    "body": "17.3K views vs 348.0K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3406,7 +3406,7 @@
   },
   {
    "date": "2026-12-05",
-   "views": 858,
+   "views": 920,
    "likes": 2,
    "comments": 6,
    "shares": 0,
@@ -3842,12 +3842,12 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "17.2K",
+   "value": "17.3K",
    "sub": "-95% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
-   "value": "702.1K",
+   "value": "702.2K",
    "sub": "Al-Quran sebut 2 tahun penuh untuk menyusu. Tapi 1 bahagian …"
   },
   {
@@ -3867,9 +3867,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-06 07:01 MYT",
+  "fetchedAt": "2026-12-06 07:32 MYT",
   "totals": {
-   "views": 6299665,
+   "views": 6299704,
    "likes": 108684,
    "replies": 7203,
    "reposts": 24999,
@@ -3881,7 +3881,7 @@
     "id": "18660432751051254",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgkH52IHTbw",
     "timestamp": "2026-12-05",
-    "views": 442,
+    "views": 450,
     "likes": 1,
     "replies": 6,
     "reposts": 0,
@@ -4081,7 +4081,7 @@
     "id": "18400971964166041",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgD8HO3iIHs",
     "timestamp": "2026-11-22",
-    "views": 20406,
+    "views": 20407,
     "likes": 219,
     "replies": 10,
     "reposts": 75,
@@ -4141,7 +4141,7 @@
     "id": "18390556276229072",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Df_-AiVCBTq",
     "timestamp": "2026-11-21",
-    "views": 73133,
+    "views": 73137,
     "likes": 453,
     "replies": 38,
     "reposts": 66,
@@ -4551,7 +4551,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123473,
+    "views": 123474,
     "likes": 1758,
     "replies": 143,
     "reposts": 543,
@@ -4961,7 +4961,7 @@
     "id": "18633169309058399",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Ddm3lKggp9O",
     "timestamp": "2026-09-22",
-    "views": 89084,
+    "views": 89085,
     "likes": 571,
     "replies": 114,
     "reposts": 174,
@@ -5081,7 +5081,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702191,
+    "views": 702193,
     "likes": 17670,
     "replies": 430,
     "reposts": 5907,
@@ -5101,7 +5101,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600474,
+    "views": 600490,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5271,7 +5271,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391589,
+    "views": 391590,
     "likes": 13102,
     "replies": 178,
     "reposts": 2596,
@@ -5311,7 +5311,7 @@
     "id": "17990977086002249",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc3JnLuDLjp",
     "timestamp": "2026-09-04",
-    "views": 62194,
+    "views": 62195,
     "likes": 1389,
     "replies": 32,
     "reposts": 226,
@@ -5321,7 +5321,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175452,
+    "views": 175453,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
@@ -5331,7 +5331,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234691,
+    "views": 234694,
     "likes": 4092,
     "replies": 1100,
     "reposts": 1738,
