@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-06 10:25 MYT",
+  "generatedAt": "2026-12-06 10:56 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6371071,
+  "views": 6371122,
   "likes": 109327,
   "comments": 7694,
   "shares": 26342,
@@ -547,7 +547,7 @@
    "content": "Mak saya, Hajjah Rafeah, 40 tahun sambut bayi. Dia kata yang paling dia takut bukan ibu yang menjerit. Dia takut ibu yang duduk elok, senyum elok, tapi mata kosong.",
    "date": "2026-10-12",
    "time": "18:03",
-   "views": 90916,
+   "views": 90918,
    "likes": 1304,
    "comments": 17,
    "shares": 101,
@@ -2021,6 +2021,26 @@
    "pillar": "Human/Lain"
   },
   {
+   "id": "6b149c4d427521b7bebbce95",
+   "zid": null,
+   "platformPostId": "18056709980810751",
+   "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
+   "date": "2026-12-06",
+   "time": "07:01",
+   "views": 2318,
+   "likes": 6,
+   "comments": 6,
+   "shares": 1,
+   "er": 0.56,
+   "url": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Lain-lain",
+   "pillar": "Human/Lain"
+  },
+  {
    "id": "6b02c900a2b431b7131625ae",
    "zid": "6afdf5f1dd65619930b37c45",
    "platformPostId": "18143106937535135",
@@ -2059,26 +2079,6 @@
    "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6b149c4d427521b7bebbce95",
-   "zid": null,
-   "platformPostId": "18056709980810751",
-   "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
-   "date": "2026-12-06",
-   "time": "07:01",
-   "views": 2269,
-   "likes": 6,
-   "comments": 6,
-   "shares": 1,
-   "er": 0.57,
-   "url": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
-   "pillar": "Human/Lain"
   },
   {
    "id": "6aebcd5f59edbc0d66da2699",
@@ -2309,7 +2309,7 @@
     "median": 6541,
     "best": 238254,
     "worst": 1866,
-    "total": 1518407,
+    "total": 1518409,
     "er": 1.58,
     "below": 28
    },
@@ -2319,7 +2319,7 @@
     "median": 5655,
     "best": 702191,
     "worst": 1643,
-    "total": 2980833,
+    "total": 2980882,
     "er": 1.99,
     "below": 25
    },
@@ -2341,7 +2341,7 @@
     "median": 6179,
     "best": 407940,
     "worst": 1857,
-    "total": 2347817,
+    "total": 2347819,
     "er": 1.63,
     "below": 35
    },
@@ -2351,7 +2351,7 @@
     "median": 5307,
     "best": 702191,
     "worst": 1643,
-    "total": 2172792,
+    "total": 2172841,
     "er": 1.94,
     "below": 21
    }
@@ -2363,7 +2363,7 @@
     "median": 13782,
     "best": 600496,
     "worst": 2128,
-    "total": 1483473,
+    "total": 1483475,
     "er": 1.26,
     "below": 6
    },
@@ -2403,7 +2403,7 @@
     "median": 2638,
     "best": 123492,
     "worst": 2091,
-    "total": 259687,
+    "total": 259736,
     "er": 1.59,
     "below": 8
    }
@@ -2415,7 +2415,7 @@
     "median": 23866,
     "best": 600496,
     "worst": 2100,
-    "total": 1334419,
+    "total": 1334421,
     "er": 1.01,
     "below": 3
    },
@@ -2465,7 +2465,7 @@
     "median": 2656,
     "best": 26893,
     "worst": 2091,
-    "total": 69814,
+    "total": 69863,
     "er": 1.28,
     "below": 8
    },
@@ -2529,7 +2529,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -95%",
-    "body": "14.2K views vs 308.0K minggu sebelumnya."
+    "body": "14.3K views vs 308.0K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3414,7 +3414,7 @@
   },
   {
    "date": "2026-12-06",
-   "views": 2358,
+   "views": 2409,
    "likes": 4,
    "comments": 0,
    "shares": 1,
@@ -3850,7 +3850,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "14.2K",
+   "value": "14.3K",
    "sub": "-95% vs 7 hari sebelumnya"
   },
   {
@@ -3875,9 +3875,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-06 18:26 MYT",
+  "fetchedAt": "2026-12-06 18:57 MYT",
   "totals": {
-   "views": 6302280,
+   "views": 6302309,
    "likes": 108691,
    "replies": 7206,
    "reposts": 24998,
@@ -3889,7 +3889,7 @@
     "id": "18056709980810751",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
     "timestamp": "2026-12-05",
-    "views": 2309,
+    "views": 2325,
     "likes": 6,
     "replies": 6,
     "reposts": 1,
@@ -4569,7 +4569,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123493,
+    "views": 123494,
     "likes": 1759,
     "replies": 143,
     "reposts": 543,
@@ -4889,7 +4889,7 @@
     "id": "18382087723224560",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdyWU82keI-",
     "timestamp": "2026-09-27",
-    "views": 84404,
+    "views": 84405,
     "likes": 502,
     "replies": 21,
     "reposts": 101,
@@ -5119,7 +5119,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600557,
+    "views": 600559,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5289,7 +5289,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391591,
+    "views": 391592,
     "likes": 13102,
     "replies": 178,
     "reposts": 2596,
@@ -5339,7 +5339,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175476,
+    "views": 175483,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
@@ -5449,7 +5449,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436207,
+    "views": 436208,
     "likes": 4767,
     "replies": 1085,
     "reposts": 150,
