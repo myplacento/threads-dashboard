@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-06 15:05 MYT",
+  "generatedAt": "2026-12-06 15:37 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,8 +71,8 @@
   }
  },
  "totals": {
-  "views": 6371188,
-  "likes": 109327,
+  "views": 6371220,
+  "likes": 109328,
   "comments": 7694,
   "shares": 26342,
   "posts": 219
@@ -1981,6 +1981,26 @@
    "pillar": "Sunnah/Dalil"
   },
   {
+   "id": "6b149c4d427521b7bebbce95",
+   "zid": null,
+   "platformPostId": "18056709980810751",
+   "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
+   "date": "2026-12-06",
+   "time": "07:01",
+   "views": 2394,
+   "likes": 7,
+   "comments": 6,
+   "shares": 1,
+   "er": 0.58,
+   "url": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Lain-lain",
+   "pillar": "Human/Lain"
+  },
+  {
    "id": "6aa28f4ed10d5e860aee48db",
    "zid": "6a9d94fbdbc5428c7211f2bd",
    "platformPostId": "18111093386119890",
@@ -1998,26 +2018,6 @@
    "slot": "18:01",
    "format": "Post tunggal",
    "hookClass": "Nama luar (barat)",
-   "pillar": "Human/Lain"
-  },
-  {
-   "id": "6b149c4d427521b7bebbce95",
-   "zid": null,
-   "platformPostId": "18056709980810751",
-   "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
-   "date": "2026-12-06",
-   "time": "07:01",
-   "views": 2365,
-   "likes": 6,
-   "comments": 6,
-   "shares": 1,
-   "er": 0.55,
-   "url": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
    "pillar": "Human/Lain"
   },
   {
@@ -2319,7 +2319,7 @@
     "median": 5656,
     "best": 702191,
     "worst": 1643,
-    "total": 2980933,
+    "total": 2980962,
     "er": 1.99,
     "below": 25
    },
@@ -2351,7 +2351,7 @@
     "median": 5307,
     "best": 702191,
     "worst": 1643,
-    "total": 2172897,
+    "total": 2172926,
     "er": 1.94,
     "below": 21
    }
@@ -2403,7 +2403,7 @@
     "median": 2638,
     "best": 123492,
     "worst": 2091,
-    "total": 259783,
+    "total": 259812,
     "er": 1.59,
     "below": 8
    }
@@ -2462,11 +2462,11 @@
    {
     "label": "Human/Lain",
     "n": 10,
-    "median": 2656,
+    "median": 2659,
     "best": 26893,
     "worst": 2091,
-    "total": 69910,
-    "er": 1.28,
+    "total": 69939,
+    "er": 1.29,
     "below": 8
    },
    {
@@ -2529,7 +2529,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -95%",
-    "body": "14.3K views vs 308.0K minggu sebelumnya."
+    "body": "14.4K views vs 308.0K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3414,8 +3414,8 @@
   },
   {
    "date": "2026-12-06",
-   "views": 2475,
-   "likes": 4,
+   "views": 2507,
+   "likes": 5,
    "comments": 0,
    "shares": 1,
    "posts": 0
@@ -3854,7 +3854,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "14.3K",
+   "value": "14.4K",
    "sub": "-95% vs 7 hari sebelumnya"
   },
   {
@@ -3879,12 +3879,12 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-06 23:06 MYT",
+  "fetchedAt": "2026-12-06 23:37 MYT",
   "totals": {
-   "views": 6302542,
+   "views": 6302590,
    "likes": 108686,
    "replies": 7206,
-   "reposts": 24998,
+   "reposts": 24997,
    "quotes": 970,
    "posts": 168
   },
@@ -3893,7 +3893,7 @@
     "id": "18056709980810751",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DglaZv9gTy7",
     "timestamp": "2026-12-05",
-    "views": 2394,
+    "views": 2406,
     "likes": 7,
     "replies": 6,
     "reposts": 1,
@@ -3993,7 +3993,7 @@
     "id": "18114848840350846",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgPaxAyjqXu",
     "timestamp": "2026-11-27",
-    "views": 31172,
+    "views": 31173,
     "likes": 271,
     "replies": 22,
     "reposts": 39,
@@ -4033,7 +4033,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176585,
+    "views": 176586,
     "likes": 2683,
     "replies": 143,
     "reposts": 631,
@@ -4083,7 +4083,7 @@
     "id": "18114505271337478",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgGg7s-COcV",
     "timestamp": "2026-11-23",
-    "views": 4923,
+    "views": 4924,
     "likes": 42,
     "replies": 8,
     "reposts": 5,
@@ -4526,7 +4526,7 @@
     "views": 168522,
     "likes": 3721,
     "replies": 97,
-    "reposts": 610,
+    "reposts": 609,
     "quotes": 21
    },
    {
@@ -4633,7 +4633,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238259,
+    "views": 238260,
     "likes": 3851,
     "replies": 183,
     "reposts": 869,
@@ -5103,7 +5103,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702226,
+    "views": 702228,
     "likes": 17669,
     "replies": 430,
     "reposts": 5907,
@@ -5123,7 +5123,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600593,
+    "views": 600602,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5253,7 +5253,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 241932,
+    "views": 241952,
     "likes": 3123,
     "replies": 95,
     "reposts": 759,
@@ -5343,7 +5343,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175503,
+    "views": 175504,
     "likes": 1493,
     "replies": 449,
     "reposts": 123,
