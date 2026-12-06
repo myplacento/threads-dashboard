@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-07 06:38 MYT",
+  "generatedAt": "2026-12-07 07:09 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -3879,21 +3879,31 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-07 14:38 MYT",
+  "fetchedAt": "2026-12-07 15:09 MYT",
   "totals": {
-   "views": 6304712,
-   "likes": 108705,
-   "replies": 7211,
-   "reposts": 25000,
+   "views": 6304734,
+   "likes": 108706,
+   "replies": 7213,
+   "reposts": 25001,
    "quotes": 968,
-   "posts": 169
+   "posts": 170
   },
   "posts": [
+   {
+    "id": "17919035019511195",
+    "permalink": "https://www.threads.com/@ustaz.basri/post/Dgn_Hg6gV2d",
+    "timestamp": "2026-12-06",
+    "views": 0,
+    "likes": 1,
+    "replies": 2,
+    "reposts": 1,
+    "quotes": 0
+   },
    {
     "id": "18418418197088401",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgml2avHRjK",
     "timestamp": "2026-12-06",
-    "views": 1284,
+    "views": 1288,
     "likes": 21,
     "replies": 6,
     "reposts": 2,
@@ -4583,7 +4593,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123534,
+    "views": 123536,
     "likes": 1759,
     "replies": 143,
     "reposts": 543,
@@ -5113,7 +5123,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702293,
+    "views": 702300,
     "likes": 17668,
     "replies": 430,
     "reposts": 5908,
@@ -5133,7 +5143,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600741,
+    "views": 600748,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5263,7 +5273,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242169,
+    "views": 242171,
     "likes": 3123,
     "replies": 95,
     "reposts": 759,
