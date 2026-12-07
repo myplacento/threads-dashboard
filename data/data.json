@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-08 07:01 MYT",
+  "generatedAt": "2026-12-08 07:32 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,11 +71,11 @@
   }
  },
  "totals": {
-  "views": 6379650,
+  "views": 6379658,
   "likes": 109446,
-  "comments": 7707,
+  "comments": 7709,
   "shares": 26356,
-  "posts": 222
+  "posts": 223
  },
  "posts": [
   {
@@ -1327,11 +1327,11 @@
    "content": "Al-Quran sebut setiap makhluk yang bergerak di bumi, Allah yang tanggung rezekinya. Ayat 11:6. Malam suami hilang kerja, isteri tetap tak boleh tidur.",
    "date": "2026-12-07",
    "time": "07:01",
-   "views": 4868,
+   "views": 4871,
    "likes": 90,
    "comments": 4,
    "shares": 9,
-   "er": 2.12,
+   "er": 2.11,
    "url": "https://www.threads.com/@ustaz.basri/post/Dgn_Hg6gV2d",
    "topComments": [],
    "items": 1,
@@ -2067,7 +2067,7 @@
    "content": "Seorang ayah ada 3 anak, dan dia campur nama semua anak supaya senada. Tetapi nama itu bukan sekadar panggilan.",
    "date": "2026-11-05",
    "time": "07:02",
-   "views": 2230,
+   "views": 2231,
    "likes": 9,
    "comments": 5,
    "shares": 1,
@@ -2319,7 +2319,7 @@
     "median": 4926,
     "best": 702518,
     "worst": 1643,
-    "total": 2745038,
+    "total": 2745042,
     "er": 2.0,
     "below": 26
    },
@@ -2341,7 +2341,7 @@
     "median": 5987,
     "best": 407972,
     "worst": 1566,
-    "total": 2349841,
+    "total": 2349842,
     "er": 1.61,
     "below": 36
    },
@@ -2351,7 +2351,7 @@
     "median": 4385,
     "best": 702518,
     "worst": 1643,
-    "total": 1849798,
+    "total": 1849801,
     "er": 1.98,
     "below": 22
    }
@@ -2380,10 +2380,10 @@
    {
     "label": "Dalil / Nabi",
     "n": 54,
-    "median": 5427,
+    "median": 5429,
     "best": 702518,
     "worst": 1643,
-    "total": 2030114,
+    "total": 2030117,
     "er": 2.05,
     "below": 32
    },
@@ -2393,7 +2393,7 @@
     "median": 2676,
     "best": 123543,
     "worst": 2091,
-    "total": 260048,
+    "total": 260049,
     "er": 1.59,
     "below": 8
    },
@@ -2425,7 +2425,7 @@
     "median": 5987,
     "best": 702518,
     "worst": 1643,
-    "total": 2071905,
+    "total": 2071908,
     "er": 2.13,
     "below": 33
    },
@@ -2445,7 +2445,7 @@
     "median": 4176,
     "best": 168535,
     "worst": 1566,
-    "total": 574319,
+    "total": 574320,
     "er": 1.57,
     "below": 8
    },
@@ -3422,11 +3422,11 @@
   },
   {
    "date": "2026-12-07",
-   "views": 6087,
+   "views": 6095,
    "likes": 78,
-   "comments": 5,
+   "comments": 7,
    "shares": 9,
-   "posts": 1
+   "posts": 2
   }
  ],
  "followers": [
@@ -3891,11 +3891,11 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-08 15:01 MYT",
+  "fetchedAt": "2026-12-08 15:32 MYT",
   "totals": {
-   "views": 6310975,
-   "likes": 108801,
-   "replies": 7215,
+   "views": 6311200,
+   "likes": 108802,
+   "replies": 7216,
    "reposts": 25010,
    "quotes": 968,
    "posts": 172
@@ -3905,9 +3905,9 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 0,
-    "likes": 0,
-    "replies": 1,
+    "views": 218,
+    "likes": 1,
+    "replies": 2,
     "reposts": 0,
     "quotes": 0
    },
@@ -5155,7 +5155,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702550,
+    "views": 702554,
     "likes": 17669,
     "replies": 430,
     "reposts": 5908,
@@ -5345,7 +5345,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391605,
+    "views": 391606,
     "likes": 13098,
     "replies": 178,
     "reposts": 2596,
@@ -5505,7 +5505,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436232,
+    "views": 436234,
     "likes": 4766,
     "replies": 1084,
     "reposts": 150,
