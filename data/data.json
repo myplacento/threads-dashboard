@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-08 15:19 MYT",
+  "generatedAt": "2026-12-08 15:50 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,10 +71,10 @@
   }
  },
  "totals": {
-  "views": 6380348,
-  "likes": 109453,
+  "views": 6380383,
+  "likes": 109455,
   "comments": 7709,
-  "shares": 26357,
+  "shares": 26358,
   "posts": 223
  },
  "posts": [
@@ -1307,7 +1307,7 @@
    "content": "Al-Quran sebut setiap makhluk yang bergerak di bumi, Allah yang tanggung rezekinya. Ayat 11:6. Malam suami hilang kerja, isteri tetap tak boleh tidur.",
    "date": "2026-12-07",
    "time": "07:01",
-   "views": 4879,
+   "views": 4881,
    "likes": 90,
    "comments": 4,
    "shares": 9,
@@ -1787,7 +1787,7 @@
    "content": "Hajjah Rafeah bidan 40 tahun. Saya ingat satu malam dia balik rumah, letak beg, duduk diam atas lantai. Tak buka lampu.",
    "date": "2026-11-30",
    "time": "18:01",
-   "views": 2756,
+   "views": 2757,
    "likes": 3,
    "comments": 8,
    "shares": 0,
@@ -2309,17 +2309,17 @@
     "median": 6385,
     "best": 238294,
     "worst": 1566,
-    "total": 1430348,
+    "total": 1430349,
     "er": 1.58,
     "below": 28
    },
    {
     "label": "07:01",
     "n": 48,
-    "median": 4701,
+    "median": 4702,
     "best": 702518,
     "worst": 1468,
-    "total": 2737660,
+    "total": 2737662,
     "er": 1.99,
     "below": 28
    },
@@ -2341,7 +2341,7 @@
     "median": 5822,
     "best": 407972,
     "worst": 1541,
-    "total": 2351499,
+    "total": 2351500,
     "er": 1.6,
     "below": 37
    },
@@ -2351,7 +2351,7 @@
     "median": 4362,
     "best": 702518,
     "worst": 1468,
-    "total": 1837878,
+    "total": 1837880,
     "er": 2.01,
     "below": 22
    }
@@ -2363,7 +2363,7 @@
     "median": 13516,
     "best": 600932,
     "worst": 1566,
-    "total": 1485578,
+    "total": 1485579,
     "er": 1.22,
     "below": 7
    },
@@ -2380,10 +2380,10 @@
    {
     "label": "Dalil / Nabi",
     "n": 54,
-    "median": 4701,
+    "median": 4702,
     "best": 702518,
     "worst": 1468,
-    "total": 2021139,
+    "total": 2021141,
     "er": 2.07,
     "below": 33
    },
@@ -2415,17 +2415,17 @@
     "median": 23866,
     "best": 600932,
     "worst": 2103,
-    "total": 1334915,
+    "total": 1334916,
     "er": 1.01,
     "below": 3
    },
    {
     "label": "Sunnah/Dalil",
     "n": 55,
-    "median": 4879,
+    "median": 4881,
     "best": 702518,
     "worst": 1468,
-    "total": 2062928,
+    "total": 2062930,
     "er": 2.14,
     "below": 34
    },
@@ -3430,10 +3430,10 @@
   },
   {
    "date": "2026-12-08",
-   "views": 690,
-   "likes": 7,
+   "views": 725,
+   "likes": 9,
    "comments": 0,
-   "shares": 1,
+   "shares": 2,
    "posts": 0
   }
  ],
@@ -3903,9 +3903,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-08 23:19 MYT",
+  "fetchedAt": "2026-12-08 23:50 MYT",
   "totals": {
-   "views": 6311741,
+   "views": 6311768,
    "likes": 108811,
    "replies": 7216,
    "reposts": 25012,
@@ -3917,7 +3917,7 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 424,
+    "views": 428,
     "likes": 9,
     "replies": 2,
     "reposts": 1,
@@ -4227,7 +4227,7 @@
     "id": "18390556276229072",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Df_-AiVCBTq",
     "timestamp": "2026-11-21",
-    "views": 73152,
+    "views": 73154,
     "likes": 453,
     "replies": 39,
     "reposts": 66,
@@ -4707,7 +4707,7 @@
     "id": "18163538266497054",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dekq7yljdFE",
     "timestamp": "2026-10-16",
-    "views": 26906,
+    "views": 26907,
     "likes": 283,
     "replies": 19,
     "reposts": 129,
@@ -4857,7 +4857,7 @@
     "id": "18130202758688181",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd_Oa90Dcc3",
     "timestamp": "2026-10-02",
-    "views": 11124,
+    "views": 11125,
     "likes": 154,
     "replies": 5,
     "reposts": 41,
@@ -5097,7 +5097,7 @@
     "id": "18225630358334097",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdfJMguDcds",
     "timestamp": "2026-09-19",
-    "views": 57365,
+    "views": 57370,
     "likes": 465,
     "replies": 60,
     "reposts": 94,
@@ -5167,7 +5167,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702621,
+    "views": 702626,
     "likes": 17669,
     "replies": 430,
     "reposts": 5908,
@@ -5187,7 +5187,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601001,
+    "views": 601003,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5277,7 +5277,7 @@
     "id": "18124044424859590",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdDWxSNgmNr",
     "timestamp": "2026-09-09",
-    "views": 2106,
+    "views": 2108,
     "likes": 6,
     "replies": 16,
     "reposts": 0,
@@ -5407,7 +5407,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175755,
+    "views": 175758,
     "likes": 1493,
     "replies": 451,
     "reposts": 123,
@@ -5417,7 +5417,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234764,
+    "views": 234766,
     "likes": 4092,
     "replies": 1097,
     "reposts": 1738,
