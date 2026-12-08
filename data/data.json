@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-08 17:23 MYT",
+  "generatedAt": "2026-12-08 17:54 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6380383,
+  "views": 6380414,
   "likes": 109455,
   "comments": 7709,
   "shares": 26358,
@@ -1307,7 +1307,7 @@
    "content": "Al-Quran sebut setiap makhluk yang bergerak di bumi, Allah yang tanggung rezekinya. Ayat 11:6. Malam suami hilang kerja, isteri tetap tak boleh tidur.",
    "date": "2026-12-07",
    "time": "07:01",
-   "views": 4881,
+   "views": 4884,
    "likes": 90,
    "comments": 4,
    "shares": 9,
@@ -2316,10 +2316,10 @@
    {
     "label": "07:01",
     "n": 48,
-    "median": 4702,
+    "median": 4704,
     "best": 702518,
     "worst": 1468,
-    "total": 2737662,
+    "total": 2737665,
     "er": 1.99,
     "below": 28
    },
@@ -2351,7 +2351,7 @@
     "median": 4362,
     "best": 702518,
     "worst": 1468,
-    "total": 1837880,
+    "total": 1837883,
     "er": 2.01,
     "below": 22
    }
@@ -2380,10 +2380,10 @@
    {
     "label": "Dalil / Nabi",
     "n": 54,
-    "median": 4702,
+    "median": 4704,
     "best": 702518,
     "worst": 1468,
-    "total": 2021141,
+    "total": 2021144,
     "er": 2.07,
     "below": 33
    },
@@ -2422,10 +2422,10 @@
    {
     "label": "Sunnah/Dalil",
     "n": 55,
-    "median": 4881,
+    "median": 4884,
     "best": 702518,
     "worst": 1468,
-    "total": 2062930,
+    "total": 2062933,
     "er": 2.14,
     "below": 34
    },
@@ -2529,7 +2529,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -94%",
-    "body": "16.1K views vs 254.7K minggu sebelumnya."
+    "body": "16.2K views vs 254.7K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3430,7 +3430,7 @@
   },
   {
    "date": "2026-12-08",
-   "views": 725,
+   "views": 756,
    "likes": 9,
    "comments": 0,
    "shares": 2,
@@ -3878,7 +3878,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "16.1K",
+   "value": "16.2K",
    "sub": "-94% vs 7 hari sebelumnya"
   },
   {
@@ -3903,9 +3903,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-09 01:23 MYT",
+  "fetchedAt": "2026-12-09 01:54 MYT",
   "totals": {
-   "views": 6311877,
+   "views": 6311897,
    "likes": 108811,
    "replies": 7216,
    "reposts": 25012,
@@ -3917,7 +3917,7 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 446,
+    "views": 449,
     "likes": 9,
     "replies": 2,
     "reposts": 1,
@@ -3937,7 +3937,7 @@
     "id": "17919035019511195",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgn_Hg6gV2d",
     "timestamp": "2026-12-06",
-    "views": 4884,
+    "views": 4886,
     "likes": 90,
     "replies": 4,
     "reposts": 9,
@@ -4637,7 +4637,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123644,
+    "views": 123645,
     "likes": 1760,
     "replies": 143,
     "reposts": 543,
@@ -4697,7 +4697,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238304,
+    "views": 238306,
     "likes": 3851,
     "replies": 183,
     "reposts": 869,
@@ -5167,7 +5167,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702642,
+    "views": 702647,
     "likes": 17669,
     "replies": 430,
     "reposts": 5908,
@@ -5187,7 +5187,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601020,
+    "views": 601023,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5317,7 +5317,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242291,
+    "views": 242293,
     "likes": 3123,
     "replies": 95,
     "reposts": 759,
@@ -5407,7 +5407,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175779,
+    "views": 175781,
     "likes": 1493,
     "replies": 451,
     "reposts": 123,
