@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-08 07:32 MYT",
+  "generatedAt": "2026-12-08 08:03 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -1121,26 +1121,6 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6aa0985c2c81a0c3c8843698",
-   "zid": "6a9d94f6dbc5428c7211f107",
-   "platformPostId": "18102861623193107",
-   "content": "Anak lelaki Nabi SAW, Ibrahim, wafat masa kecil. Baginda dukung, peluk, dan air mata baginda jatuh. 🧵",
-   "date": "2026-09-09",
-   "time": "07:02",
-   "views": 10493,
-   "likes": 170,
-   "comments": 11,
-   "shares": 8,
-   "er": 1.8,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdC0c4igvuM",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
    "id": "6ace04da5ece3c4471e8a242",
    "zid": "6ac9f2d9fcdba5dc4f4f4241",
    "platformPostId": "17872538982649551",
@@ -1721,26 +1701,6 @@
    "pillar": "Myth-busting"
   },
   {
-   "id": "6a9fe973a6a29d470accf029",
-   "zid": "6a9d94f5dbc5428c7211f080",
-   "platformPostId": "18138618454610773",
-   "content": "American Academy of Pediatrics garis panduan media untuk anak kecil. Bawah 18 bulan: elak skrin, kecuali video call. Dua ke lima tahun: maksimum 1 jam sehari. 🧵",
-   "date": "2026-09-08",
-   "time": "18:02",
-   "views": 2924,
-   "likes": 34,
-   "comments": 8,
-   "shares": 10,
-   "er": 1.78,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdBbMIqDoBY",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Nama luar (barat)",
-   "pillar": "Human/Lain"
-  },
-  {
    "id": "6af3aadbe8e3e170b17c7a01",
    "zid": null,
    "platformPostId": "17930831112182263",
@@ -2299,29 +2259,69 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Kisah diri",
    "pillar": "N-Tesis"
+  },
+  {
+   "id": "6b022fea90c022a7fed68342",
+   "zid": "6afde0f1b8feeafe0a1ffe23",
+   "platformPostId": "18112505492245468",
+   "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
+   "date": "2026-11-22",
+   "time": "07:02",
+   "views": 1541,
+   "likes": 5,
+   "comments": 6,
+   "shares": 0,
+   "er": 0.71,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgBXUNtjOQr",
+   "topComments": [],
+   "items": 7,
+   "slot": "07:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Lain-lain",
+   "pillar": "Human/Lain"
+  },
+  {
+   "id": "6af6513377585562de354348",
+   "zid": null,
+   "platformPostId": "18135214300759386",
+   "content": "Al-Quran sebut Allah letak 2 benda antara suami isteri: mawaddah, dan rahmat. Ayat 30:21. Dua-dua bukan upah, ia kerja harian.",
+   "date": "2026-11-13",
+   "time": "07:01",
+   "views": 1468,
+   "likes": 32,
+   "comments": 2,
+   "shares": 4,
+   "er": 2.59,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfqMBwsk2Ut",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
   "slots": [
    {
     "label": "18:01",
-    "n": 49,
-    "median": 6230,
+    "n": 48,
+    "median": 6385,
     "best": 238273,
     "worst": 1566,
-    "total": 1433232,
+    "total": 1430308,
     "er": 1.58,
-    "below": 29
+    "below": 28
    },
    {
     "label": "07:01",
-    "n": 47,
-    "median": 4926,
+    "n": 48,
+    "median": 4697,
     "best": 702518,
-    "worst": 1643,
-    "total": 2745042,
-    "er": 2.0,
-    "below": 26
+    "worst": 1468,
+    "total": 2737558,
+    "er": 1.99,
+    "below": 28
    },
    {
     "label": "12:01",
@@ -2337,22 +2337,22 @@
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 61,
-    "median": 5987,
+    "n": 62,
+    "median": 5822,
     "best": 407972,
-    "worst": 1566,
-    "total": 2349842,
-    "er": 1.61,
-    "below": 36
+    "worst": 1541,
+    "total": 2351383,
+    "er": 1.6,
+    "below": 37
    },
    {
     "label": "Post tunggal",
-    "n": 39,
-    "median": 4385,
+    "n": 38,
+    "median": 4362,
     "best": 702518,
-    "worst": 1643,
-    "total": 1849801,
-    "er": 1.98,
+    "worst": 1468,
+    "total": 1837852,
+    "er": 2.01,
     "below": 22
    }
   ],
@@ -2380,32 +2380,32 @@
    {
     "label": "Dalil / Nabi",
     "n": 54,
-    "median": 5429,
+    "median": 4697,
     "best": 702518,
-    "worst": 1643,
-    "total": 2030117,
-    "er": 2.05,
-    "below": 32
+    "worst": 1468,
+    "total": 2021092,
+    "er": 2.07,
+    "below": 33
    },
    {
     "label": "Lain-lain",
-    "n": 10,
-    "median": 2676,
+    "n": 11,
+    "median": 2538,
     "best": 123543,
-    "worst": 2091,
-    "total": 260049,
-    "er": 1.59,
-    "below": 8
+    "worst": 1541,
+    "total": 261590,
+    "er": 1.51,
+    "below": 9
    },
    {
     "label": "Nama luar (barat)",
-    "n": 2,
-    "median": 2656,
-    "best": 2924,
+    "n": 1,
+    "median": 2389,
+    "best": 2389,
     "worst": 2389,
-    "total": 5313,
-    "er": 1.56,
-    "below": 2
+    "total": 2389,
+    "er": 1.34,
+    "below": 1
    }
   ],
   "pillars": [
@@ -2422,12 +2422,12 @@
    {
     "label": "Sunnah/Dalil",
     "n": 55,
-    "median": 5987,
+    "median": 4871,
     "best": 702518,
-    "worst": 1643,
-    "total": 2071908,
-    "er": 2.13,
-    "below": 33
+    "worst": 1468,
+    "total": 2062883,
+    "er": 2.14,
+    "below": 34
    },
    {
     "label": "Myth-busting",
@@ -2462,11 +2462,11 @@
    {
     "label": "Human/Lain",
     "n": 10,
-    "median": 2731,
+    "median": 2463,
     "best": 26904,
-    "worst": 2091,
-    "total": 70107,
-    "er": 1.29,
+    "worst": 1541,
+    "total": 68724,
+    "er": 1.18,
     "below": 8
    },
    {
@@ -2514,17 +2514,17 @@
    {
     "level": "bad",
     "title": "Hook nama luar barat MATI",
-    "body": "Median 2.7K (2 post). Nama universiti/penyelidik asing bukan R untuk audience Malaysia. Turunkan ke mesej 2."
+    "body": "Median 2.4K (1 post). Nama universiti/penyelidik asing bukan R untuk audience Malaysia. Turunkan ke mesej 2."
    },
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 4.4K (39 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 4.4K (38 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 6.2K · terbaik 238.3K · 49 post. Letak kandungan paling kuat di sini."
+    "body": "Median 6.4K · terbaik 238.3K · 48 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
@@ -3891,10 +3891,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-08 15:32 MYT",
+  "fetchedAt": "2026-12-08 16:04 MYT",
   "totals": {
-   "views": 6311200,
-   "likes": 108802,
+   "views": 6311282,
+   "likes": 108803,
    "replies": 7216,
    "reposts": 25010,
    "quotes": 968,
@@ -3905,8 +3905,8 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 218,
-    "likes": 1,
+    "views": 279,
+    "likes": 2,
     "replies": 2,
     "reposts": 0,
     "quotes": 0
@@ -3925,7 +3925,7 @@
     "id": "17919035019511195",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgn_Hg6gV2d",
     "timestamp": "2026-12-06",
-    "views": 4871,
+    "views": 4872,
     "likes": 90,
     "replies": 4,
     "reposts": 9,
@@ -3935,7 +3935,7 @@
     "id": "18418418197088401",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgml2avHRjK",
     "timestamp": "2026-12-06",
-    "views": 1367,
+    "views": 1370,
     "likes": 23,
     "replies": 6,
     "reposts": 2,
@@ -4145,7 +4145,7 @@
     "id": "18124647802961495",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgFHr2xDB--",
     "timestamp": "2026-11-23",
-    "views": 18943,
+    "views": 18945,
     "likes": 235,
     "replies": 8,
     "reposts": 44,
@@ -4975,7 +4975,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114021,
+    "views": 114023,
     "likes": 4545,
     "replies": 56,
     "reposts": 1052,
@@ -5085,7 +5085,7 @@
     "id": "18225630358334097",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdfJMguDcds",
     "timestamp": "2026-09-19",
-    "views": 57362,
+    "views": 57364,
     "likes": 465,
     "replies": 60,
     "reposts": 94,
@@ -5155,7 +5155,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702554,
+    "views": 702557,
     "likes": 17669,
     "replies": 430,
     "reposts": 5908,
@@ -5175,7 +5175,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 600955,
+    "views": 600956,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5305,7 +5305,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242274,
+    "views": 242276,
     "likes": 3123,
     "replies": 95,
     "reposts": 759,
@@ -5395,7 +5395,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175695,
+    "views": 175697,
     "likes": 1493,
     "replies": 451,
     "reposts": 123,
@@ -5505,7 +5505,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436234,
+    "views": 436237,
     "likes": 4766,
     "replies": 1084,
     "reposts": 150,
