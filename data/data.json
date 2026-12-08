@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-09 01:40 MYT",
+  "generatedAt": "2026-12-09 02:11 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -3903,13 +3903,13 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-09 09:40 MYT",
+  "fetchedAt": "2026-12-09 10:12 MYT",
   "totals": {
-   "views": 6320229,
-   "likes": 109334,
+   "views": 6320874,
+   "likes": 109378,
    "replies": 7220,
-   "reposts": 25144,
-   "quotes": 972,
+   "reposts": 25154,
+   "quotes": 973,
    "posts": 173
   },
   "posts": [
@@ -3917,17 +3917,17 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 7867,
-    "likes": 519,
+    "views": 8504,
+    "likes": 563,
     "replies": 2,
-    "reposts": 136,
-    "quotes": 5
+    "reposts": 146,
+    "quotes": 6
    },
    {
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 493,
+    "views": 494,
     "likes": 11,
     "replies": 2,
     "reposts": 1,
@@ -4647,7 +4647,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123658,
+    "views": 123660,
     "likes": 1761,
     "replies": 143,
     "reposts": 543,
@@ -4657,7 +4657,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113549,
+    "views": 113550,
     "likes": 1784,
     "replies": 297,
     "reposts": 531,
@@ -5127,7 +5127,7 @@
     "id": "18622105213054414",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdbY4hbDJCB",
     "timestamp": "2026-09-18",
-    "views": 13256,
+    "views": 13257,
     "likes": 139,
     "replies": 11,
     "reposts": 10,
@@ -5197,7 +5197,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601109,
+    "views": 601112,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
