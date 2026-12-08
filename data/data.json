@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-08 18:56 MYT",
+  "generatedAt": "2026-12-08 19:27 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,11 +71,11 @@
   }
  },
  "totals": {
-  "views": 6380414,
-  "likes": 109455,
-  "comments": 7709,
-  "shares": 26358,
-  "posts": 223
+  "views": 6381397,
+  "likes": 109476,
+  "comments": 7713,
+  "shares": 26366,
+  "posts": 224
  },
  "posts": [
   {
@@ -199,7 +199,7 @@
    "content": "Mak saya bidan 40 tahun. Dia cakap 1 benda yang dia paling tak sanggup tengok selesai bersalin: uri. Bahagian badan anak kita yang pertama keluar, dan yang pertama orang lupa. 🧵",
    "date": "2026-09-24",
    "time": "07:02",
-   "views": 407972,
+   "views": 407988,
    "likes": 4466,
    "comments": 252,
    "shares": 488,
@@ -370,8 +370,8 @@
    "content": "Saya urus uri 9 tahun, lebih 5,000 keluarga. Bila saya tanya ibu menyusu apa dia perlu, jawapannya sama. Tidur, bukan susu.",
    "date": "2026-11-04",
    "time": "18:03",
-   "views": 168535,
-   "likes": 3721,
+   "views": 168548,
+   "likes": 3720,
    "comments": 96,
    "shares": 628,
    "er": 2.64,
@@ -467,8 +467,8 @@
    "content": "Al-Quran sebut ibu mengandung dengan \"lemah bertambah lemah\". Bukan 1 kali lemah. Lemah yang berulang. Ayat 31:14. 🧵",
    "date": "2026-09-26",
    "time": "07:02",
-   "views": 114011,
-   "likes": 4544,
+   "views": 114035,
+   "likes": 4545,
    "comments": 56,
    "shares": 1082,
    "er": 4.98,
@@ -807,7 +807,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31180,
+   "views": 31182,
    "likes": 271,
    "comments": 22,
    "shares": 40,
@@ -1007,8 +1007,8 @@
    "content": "Al-Quran sebut Allah ilhamkan kepada ibu Musa satu arahan: susukanlah dia. Ayat 28:7. Menyusu disebut sebagai arahan langit, bukan kerja kecil.",
    "date": "2026-11-16",
    "time": "07:01",
-   "views": 13852,
-   "likes": 422,
+   "views": 13853,
+   "likes": 423,
    "comments": 2,
    "shares": 91,
    "er": 3.72,
@@ -1307,7 +1307,7 @@
    "content": "Al-Quran sebut setiap makhluk yang bergerak di bumi, Allah yang tanggung rezekinya. Ayat 11:6. Malam suami hilang kerja, isteri tetap tak boleh tidur.",
    "date": "2026-12-07",
    "time": "07:01",
-   "views": 4884,
+   "views": 4886,
    "likes": 90,
    "comments": 4,
    "shares": 9,
@@ -2309,17 +2309,17 @@
     "median": 6385,
     "best": 238294,
     "worst": 1566,
-    "total": 1430349,
+    "total": 1430364,
     "er": 1.58,
     "below": 28
    },
    {
     "label": "07:01",
     "n": 48,
-    "median": 4704,
+    "median": 4705,
     "best": 702518,
     "worst": 1468,
-    "total": 2737665,
+    "total": 2737708,
     "er": 1.99,
     "below": 28
    },
@@ -2339,9 +2339,9 @@
     "label": "Bebenang 5-8 mesej",
     "n": 62,
     "median": 5822,
-    "best": 407972,
+    "best": 407988,
     "worst": 1541,
-    "total": 2351500,
+    "total": 2351555,
     "er": 1.6,
     "below": 37
    },
@@ -2351,7 +2351,7 @@
     "median": 4362,
     "best": 702518,
     "worst": 1468,
-    "total": 1837883,
+    "total": 1837886,
     "er": 2.01,
     "below": 22
    }
@@ -2363,7 +2363,7 @@
     "median": 13516,
     "best": 600932,
     "worst": 1566,
-    "total": 1485579,
+    "total": 1485608,
     "er": 1.22,
     "below": 7
    },
@@ -2380,10 +2380,10 @@
    {
     "label": "Dalil / Nabi",
     "n": 54,
-    "median": 4704,
+    "median": 4705,
     "best": 702518,
     "worst": 1468,
-    "total": 2021144,
+    "total": 2021173,
     "er": 2.07,
     "below": 33
    },
@@ -2415,17 +2415,17 @@
     "median": 23866,
     "best": 600932,
     "worst": 2103,
-    "total": 1334916,
+    "total": 1334932,
     "er": 1.01,
     "below": 3
    },
    {
     "label": "Sunnah/Dalil",
     "n": 55,
-    "median": 4884,
+    "median": 4886,
     "best": 702518,
     "worst": 1468,
-    "total": 2062933,
+    "total": 2062962,
     "er": 2.14,
     "below": 34
    },
@@ -2443,9 +2443,9 @@
     "label": "N-Tesis",
     "n": 14,
     "median": 4176,
-    "best": 168535,
+    "best": 168548,
     "worst": 1566,
-    "total": 574401,
+    "total": 574414,
     "er": 1.57,
     "below": 8
    },
@@ -2528,8 +2528,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -94%",
-    "body": "16.2K views vs 254.7K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -93%",
+    "body": "17.1K views vs 254.7K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3430,11 +3430,11 @@
   },
   {
    "date": "2026-12-08",
-   "views": 756,
-   "likes": 9,
-   "comments": 0,
-   "shares": 2,
-   "posts": 0
+   "views": 1739,
+   "likes": 30,
+   "comments": 4,
+   "shares": 10,
+   "posts": 1
   }
  ],
  "followers": [
@@ -3878,8 +3878,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "16.2K",
-   "sub": "-94% vs 7 hari sebelumnya"
+   "value": "17.1K",
+   "sub": "-93% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -3903,10 +3903,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-09 02:56 MYT",
+  "fetchedAt": "2026-12-09 03:27 MYT",
   "totals": {
-   "views": 6312672,
-   "likes": 108830,
+   "views": 6312799,
+   "likes": 108834,
    "replies": 7218,
    "reposts": 25020,
    "quotes": 967,
@@ -3917,8 +3917,8 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 728,
-    "likes": 19,
+    "views": 827,
+    "likes": 22,
     "replies": 2,
     "reposts": 8,
     "quotes": 0
@@ -3927,7 +3927,7 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 452,
+    "views": 456,
     "likes": 9,
     "replies": 2,
     "reposts": 1,
@@ -3937,7 +3937,7 @@
     "id": "18163433623506473",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgpKrtDnUYO",
     "timestamp": "2026-12-07",
-    "views": 215,
+    "views": 217,
     "likes": 2,
     "replies": 2,
     "reposts": 3,
@@ -4107,7 +4107,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176721,
+    "views": 176726,
     "likes": 2683,
     "replies": 143,
     "reposts": 631,
@@ -4177,7 +4177,7 @@
     "id": "18400971964166041",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgD8HO3iIHs",
     "timestamp": "2026-11-22",
-    "views": 20425,
+    "views": 20426,
     "likes": 219,
     "replies": 10,
     "reposts": 75,
@@ -4557,7 +4557,7 @@
     "id": "17873537514642386",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dfb61d2E4Dd",
     "timestamp": "2026-11-07",
-    "views": 51275,
+    "views": 51276,
     "likes": 877,
     "replies": 72,
     "reposts": 147,
@@ -4647,8 +4647,8 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123645,
-    "likes": 1760,
+    "views": 123648,
+    "likes": 1761,
     "replies": 143,
     "reposts": 543,
     "quotes": 45
@@ -5177,7 +5177,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702658,
+    "views": 702660,
     "likes": 17669,
     "replies": 430,
     "reposts": 5908,
@@ -5197,7 +5197,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601030,
+    "views": 601037,
     "likes": 9747,
     "replies": 327,
     "reposts": 1741,
@@ -5417,7 +5417,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 175789,
+    "views": 175792,
     "likes": 1493,
     "replies": 451,
     "reposts": 123,
