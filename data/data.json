@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-10 02:02 MYT",
+  "generatedAt": "2026-12-10 02:33 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -3905,13 +3905,13 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-10 10:03 MYT",
+  "fetchedAt": "2026-12-10 10:33 MYT",
   "totals": {
-   "views": 6332776,
+   "views": 6332803,
    "likes": 109984,
    "replies": 7235,
    "reposts": 25273,
-   "quotes": 978,
+   "quotes": 979,
    "posts": 175
   },
   "posts": [
@@ -3919,7 +3919,7 @@
     "id": "18108928205636664",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DguUTrUnT8z",
     "timestamp": "2026-12-09",
-    "views": 930,
+    "views": 934,
     "likes": 10,
     "replies": 2,
     "reposts": 1,
@@ -3939,11 +3939,11 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 17216,
+    "views": 17226,
     "likes": 1158,
     "replies": 14,
     "reposts": 264,
-    "quotes": 12
+    "quotes": 13
    },
    {
     "id": "18124473850951257",
@@ -5199,7 +5199,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702793,
+    "views": 702798,
     "likes": 17665,
     "replies": 430,
     "reposts": 5907,
@@ -5219,7 +5219,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601331,
+    "views": 601334,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5439,7 +5439,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176032,
+    "views": 176035,
     "likes": 1493,
     "replies": 452,
     "reposts": 123,
@@ -5449,7 +5449,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234826,
+    "views": 234828,
     "likes": 4091,
     "replies": 1097,
     "reposts": 1738,
