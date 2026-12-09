@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-09 07:53 MYT",
+  "generatedAt": "2026-12-09 08:24 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -2121,26 +2121,6 @@
    "pillar": "N-Tesis"
   },
   {
-   "id": "6aa0efd2d67e304d2e6c1b57",
-   "zid": "6a9d94f7dbc5428c7211f16e",
-   "platformPostId": "18124044424859590",
-   "content": "Pernah tak awak menangis depan anak? Ayah atau ibu, dua-dua boleh jawab. Apa reaksi anak awak masa tu? Cerita sini. 👇",
-   "date": "2026-09-09",
-   "time": "12:01",
-   "views": 2106,
-   "likes": 6,
-   "comments": 16,
-   "shares": 1,
-   "er": 1.09,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdDWxSNgmNr",
-   "topComments": [],
-   "items": 1,
-   "slot": "12:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
-   "pillar": "Interaktif"
-  },
-  {
    "id": "6b02c900a2b431b7131625ad",
    "zid": "6afde594f78c31bb536ec60b",
    "platformPostId": "18142958401623184",
@@ -2299,6 +2279,26 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Lain-lain",
    "pillar": "Human/Lain"
+  },
+  {
+   "id": "6af6513377585562de354348",
+   "zid": null,
+   "platformPostId": "18135214300759386",
+   "content": "Al-Quran sebut Allah letak 2 benda antara suami isteri: mawaddah, dan rahmat. Ayat 30:21. Dua-dua bukan upah, ia kerja harian.",
+   "date": "2026-11-13",
+   "time": "07:01",
+   "views": 1469,
+   "likes": 32,
+   "comments": 2,
+   "shares": 4,
+   "er": 2.59,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfqMBwsk2Ut",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2315,23 +2315,23 @@
    },
    {
     "label": "07:01",
-    "n": 47,
-    "median": 4908,
+    "n": 48,
+    "median": 4716,
     "best": 702706,
-    "worst": 1541,
-    "total": 2736657,
-    "er": 1.98,
-    "below": 27
+    "worst": 1469,
+    "total": 2738126,
+    "er": 1.99,
+    "below": 28
    },
    {
     "label": "12:01",
-    "n": 4,
-    "median": 2929,
+    "n": 3,
+    "median": 3392,
     "best": 13404,
-    "worst": 2106,
-    "total": 21369,
-    "er": 1.04,
-    "below": 3
+    "worst": 2467,
+    "total": 19263,
+    "er": 1.03,
+    "below": 2
    }
   ],
   "formats": [
@@ -2350,9 +2350,9 @@
     "n": 38,
     "median": 4646,
     "best": 702706,
-    "worst": 1643,
-    "total": 1848285,
-    "er": 2.15,
+    "worst": 1469,
+    "total": 1847648,
+    "er": 2.19,
     "below": 21
    }
   ],
@@ -2379,23 +2379,23 @@
    },
    {
     "label": "Dalil / Nabi",
-    "n": 54,
-    "median": 5447,
+    "n": 55,
+    "median": 4908,
     "best": 702706,
-    "worst": 1643,
-    "total": 2031451,
+    "worst": 1469,
+    "total": 2032920,
     "er": 2.17,
-    "below": 32
+    "below": 33
    },
    {
     "label": "Lain-lain",
-    "n": 11,
-    "median": 2541,
+    "n": 10,
+    "median": 2678,
     "best": 123619,
     "worst": 1541,
-    "total": 261683,
-    "er": 1.51,
-    "below": 9
+    "total": 259577,
+    "er": 1.56,
+    "below": 8
    },
    {
     "label": "Nama luar (barat)",
@@ -2421,13 +2421,13 @@
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 55,
-    "median": 5987,
+    "n": 56,
+    "median": 5447,
     "best": 702706,
-    "worst": 1643,
-    "total": 2073241,
-    "er": 2.24,
-    "below": 33
+    "worst": 1469,
+    "total": 2074710,
+    "er": 2.25,
+    "below": 34
    },
    {
     "label": "Myth-busting",
@@ -2468,16 +2468,6 @@
     "total": 68738,
     "er": 1.18,
     "below": 8
-   },
-   {
-    "label": "Interaktif",
-    "n": 1,
-    "median": 2106,
-    "best": 2106,
-    "worst": 2106,
-    "total": 2106,
-    "er": 1.09,
-    "below": 1
    }
   ],
   "actions": [
@@ -2509,7 +2499,7 @@
    {
     "level": "warn",
     "title": "Slot 12:01 lemah",
-    "body": "Median 2.9K dari 4 post. Kena punch dulu baru tanya, dan mesti mini-bebenang 3 mesej."
+    "body": "Median 3.4K dari 3 post. Kena punch dulu baru tanya, dan mesti mini-bebenang 3 mesej."
    },
    {
     "level": "bad",
@@ -3903,13 +3893,13 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-09 15:54 MYT",
+  "fetchedAt": "2026-12-09 16:25 MYT",
   "totals": {
-   "views": 6326003,
-   "likes": 109627,
+   "views": 6326257,
+   "likes": 109644,
    "replies": 7221,
-   "reposts": 25194,
-   "quotes": 974,
+   "reposts": 25199,
+   "quotes": 975,
    "posts": 174
   },
   "posts": [
@@ -3917,7 +3907,7 @@
     "id": "18381408364244819",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgtItgGAcdb",
     "timestamp": "2026-12-08",
-    "views": 1125,
+    "views": 1142,
     "likes": 7,
     "replies": 2,
     "reposts": 0,
@@ -3927,11 +3917,11 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 12375,
-    "likes": 806,
+    "views": 12600,
+    "likes": 823,
     "replies": 2,
-    "reposts": 186,
-    "quotes": 8
+    "reposts": 191,
+    "quotes": 9
    },
    {
     "id": "18124473850951257",
@@ -4117,7 +4107,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176762,
+    "views": 176763,
     "likes": 2683,
     "replies": 143,
     "reposts": 631,
@@ -4837,7 +4827,7 @@
     "id": "17961435159217940",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeG8txmDN8i",
     "timestamp": "2026-10-05",
-    "views": 50706,
+    "views": 50707,
     "likes": 1523,
     "replies": 9,
     "reposts": 227,
@@ -5007,7 +4997,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114051,
+    "views": 114054,
     "likes": 4545,
     "replies": 56,
     "reposts": 1052,
@@ -5187,7 +5177,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702717,
+    "views": 702719,
     "likes": 17668,
     "replies": 430,
     "reposts": 5907,
@@ -5207,7 +5197,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601130,
+    "views": 601132,
     "likes": 9746,
     "replies": 327,
     "reposts": 1741,
@@ -5337,7 +5327,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242297,
+    "views": 242299,
     "likes": 3123,
     "replies": 95,
     "reposts": 759,
@@ -5597,7 +5587,7 @@
     "id": "18623495074011911",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcdZ5FPESzR",
     "timestamp": "2026-08-25",
-    "views": 178726,
+    "views": 178727,
     "likes": 3757,
     "replies": 336,
     "reposts": 1195,
