@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-12 07:59 MYT",
+  "generatedAt": "2026-12-12 08:31 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -2061,26 +2061,6 @@
    "pillar": "Story"
   },
   {
-   "id": "6aa5e3e7c0490b596f3825b7",
-   "zid": "6aa2ca7ab01555da6098e8c3",
-   "platformPostId": "18072888050485595",
-   "content": "Anak tak minta ayah sempurna. Anak minta ayah yang ada.",
-   "date": "2026-09-13",
-   "time": "07:01",
-   "views": 2091,
-   "likes": 33,
-   "comments": 9,
-   "shares": 6,
-   "er": 2.3,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdNHlfHDeip",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
-   "pillar": "Human/Lain"
-  },
-  {
    "id": "6b1a812791cf3bd68581bdb8",
    "zid": null,
    "platformPostId": "17980777916933504",
@@ -2299,6 +2279,26 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Kisah diri",
    "pillar": "Story"
+  },
+  {
+   "id": "6ab3b7f4d097f01823406993",
+   "zid": "6ab249a232de6774a0bc7abb",
+   "platformPostId": "17882992848622530",
+   "content": "\"Alaa, orang lain pun macamtu. Relax je la.\" 1 ayat ini yang paling ramai ibu sebut dalam 2,188 komen saya. Bukan ayat orang jahat. Ia ayat orang yang tak tahu nak cakap apa. 🧵",
+   "date": "2026-09-23",
+   "time": "18:02",
+   "views": 1437,
+   "likes": 6,
+   "comments": 6,
+   "shares": 3,
+   "er": 1.04,
+   "url": "https://www.threads.com/@ustaz.basri/post/DdoDKC7iN1Q",
+   "topComments": [],
+   "items": 6,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Petikan rakyat",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2315,45 +2315,45 @@
    },
    {
     "label": "18:01",
-    "n": 48,
-    "median": 6765,
+    "n": 49,
+    "median": 6541,
     "best": 238363,
-    "worst": 1566,
-    "total": 1444216,
-    "er": 1.7,
-    "below": 27
+    "worst": 1437,
+    "total": 1445653,
+    "er": 1.69,
+    "below": 28
    },
    {
     "label": "07:01",
-    "n": 50,
-    "median": 4368,
+    "n": 49,
+    "median": 4524,
     "best": 702958,
     "worst": 1447,
-    "total": 2741750,
-    "er": 1.98,
-    "below": 30
+    "total": 2739659,
+    "er": 1.97,
+    "below": 29
    }
   ],
   "formats": [
    {
     "label": "Post tunggal",
-    "n": 36,
-    "median": 5576,
+    "n": 35,
+    "median": 6231,
     "best": 702958,
     "worst": 1470,
-    "total": 1847370,
+    "total": 1845279,
     "er": 2.24,
-    "below": 19
+    "below": 18
    },
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 64,
-    "median": 5299,
+    "n": 65,
+    "median": 4936,
     "best": 408028,
-    "worst": 1447,
-    "total": 2355393,
-    "er": 1.59,
-    "below": 39
+    "worst": 1437,
+    "total": 2356830,
+    "er": 1.58,
+    "below": 40
    }
   ],
   "hooks": [
@@ -2369,13 +2369,13 @@
    },
    {
     "label": "Petikan rakyat",
-    "n": 17,
-    "median": 11127,
+    "n": 18,
+    "median": 10265,
     "best": 115703,
-    "worst": 2108,
-    "total": 414629,
-    "er": 1.41,
-    "below": 8
+    "worst": 1437,
+    "total": 416066,
+    "er": 1.39,
+    "below": 9
    },
    {
     "label": "Dalil / Nabi",
@@ -2389,13 +2389,13 @@
    },
    {
     "label": "Lain-lain",
-    "n": 9,
-    "median": 2815,
+    "n": 8,
+    "median": 3308,
     "best": 123794,
     "worst": 1543,
-    "total": 257410,
-    "er": 1.6,
-    "below": 7
+    "total": 255319,
+    "er": 1.51,
+    "below": 6
    }
   ],
   "pillars": [
@@ -2421,13 +2421,13 @@
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 58,
-    "median": 4722,
+    "n": 59,
+    "median": 4524,
     "best": 702958,
-    "worst": 1470,
-    "total": 2085210,
-    "er": 2.22,
-    "below": 36
+    "worst": 1437,
+    "total": 2086647,
+    "er": 2.2,
+    "below": 37
    },
    {
     "label": "N-Tesis",
@@ -2451,13 +2451,13 @@
    },
    {
     "label": "Human/Lain",
-    "n": 9,
-    "median": 2546,
+    "n": 8,
+    "median": 2969,
     "best": 26916,
     "worst": 1453,
-    "total": 65645,
-    "er": 1.19,
-    "below": 7
+    "total": 63554,
+    "er": 1.05,
+    "below": 6
    }
   ],
   "actions": [
@@ -2489,7 +2489,7 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 5.6K (36 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 6.2K (35 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
@@ -3909,9 +3909,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-12 16:00 MYT",
+  "fetchedAt": "2026-12-12 16:31 MYT",
   "totals": {
-   "views": 6339636,
+   "views": 6339648,
    "likes": 110060,
    "replies": 7237,
    "reposts": 25283,
@@ -3963,7 +3963,7 @@
     "id": "18381408364244819",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgtItgGAcdb",
     "timestamp": "2026-12-08",
-    "views": 1261,
+    "views": 1262,
     "likes": 7,
     "replies": 2,
     "reposts": 0,
@@ -4703,7 +4703,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123824,
+    "views": 123825,
     "likes": 1761,
     "replies": 143,
     "reposts": 543,
@@ -5233,7 +5233,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 702960,
+    "views": 702962,
     "likes": 17660,
     "replies": 430,
     "reposts": 5907,
@@ -5253,7 +5253,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 601779,
+    "views": 601783,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5473,7 +5473,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176358,
+    "views": 176360,
     "likes": 1494,
     "replies": 452,
     "reposts": 123,
@@ -5483,7 +5483,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 234917,
+    "views": 234919,
     "likes": 4090,
     "replies": 1097,
     "reposts": 1737,
