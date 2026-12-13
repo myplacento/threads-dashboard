@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-13 07:54 MYT",
+  "generatedAt": "2026-12-13 08:25 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -1381,26 +1381,6 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6aa67ccfbb96aeffa2e013c7",
-   "zid": "6aa2ca7ce3d90bf223e2cb5d",
-   "platformPostId": "18070567334764345",
-   "content": "1 minggu lepas, Threads ni pecah 1 juta pandangan. Hari ni dah lebih 4.7 juta. Saya tak sangka, tapi saya tahu kenapa ramai baca. 🧵",
-   "date": "2026-09-13",
-   "time": "18:02",
-   "views": 4339,
-   "likes": 86,
-   "comments": 39,
-   "shares": 7,
-   "er": 3.04,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdOTMdhCnBb",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Kisah diri",
-   "pillar": "N-Tesis"
-  },
-  {
    "id": "6abcf067a4f68dc2d622fa9a",
    "zid": "6ab249bbef0deb2121aa2fc6",
    "platformPostId": "17961355152078710",
@@ -2299,6 +2279,26 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Petikan rakyat",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6ac629afe79589f575d86d71",
+   "zid": "6ac2a31cf89d77e95597fc07",
+   "platformPostId": "17892799299438761",
+   "content": "\"Kalau boleh suapkan anak pakai tangan, lagi bagus. Biar dia rasa kita kasih.\" 1 ibu tulis ayat ni. Anak makan 3 kali sehari. Sepanjang 5 tahun pertama, itu lebih 5,000 kali di meja kita. Dan ia bukan sekadar tradisi lama. 🧵",
+   "date": "2026-10-07",
+   "time": "18:02",
+   "views": 1409,
+   "likes": 22,
+   "comments": 5,
+   "shares": 8,
+   "er": 2.48,
+   "url": "https://www.threads.com/@ustaz.basri/post/DeMGRWdDaQv",
+   "topComments": [],
+   "items": 6,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Petikan rakyat",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2318,9 +2318,9 @@
     "n": 49,
     "median": 6541,
     "best": 238372,
-    "worst": 1437,
-    "total": 1445792,
-    "er": 1.68,
+    "worst": 1409,
+    "total": 1442862,
+    "er": 1.67,
     "below": 28
    },
    {
@@ -2337,45 +2337,45 @@
   "formats": [
    {
     "label": "Post tunggal",
-    "n": 35,
-    "median": 6231,
+    "n": 34,
+    "median": 8497,
     "best": 703020,
     "worst": 1470,
-    "total": 1845647,
-    "er": 2.24,
-    "below": 18
+    "total": 1841308,
+    "er": 2.22,
+    "below": 17
    },
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 65,
-    "median": 4940,
+    "n": 66,
+    "median": 4732,
     "best": 408046,
-    "worst": 1437,
-    "total": 2357033,
-    "er": 1.58,
-    "below": 40
+    "worst": 1409,
+    "total": 2358442,
+    "er": 1.6,
+    "below": 41
    }
   ],
   "hooks": [
    {
     "label": "Kisah diri",
-    "n": 17,
-    "median": 13296,
+    "n": 16,
+    "median": 13542,
     "best": 602008,
     "worst": 1447,
-    "total": 1487571,
-    "er": 1.27,
-    "below": 8
+    "total": 1483232,
+    "er": 1.16,
+    "below": 7
    },
    {
     "label": "Petikan rakyat",
-    "n": 18,
-    "median": 10265,
+    "n": 19,
+    "median": 9403,
     "best": 115703,
-    "worst": 1437,
-    "total": 416082,
-    "er": 1.39,
-    "below": 9
+    "worst": 1409,
+    "total": 417491,
+    "er": 1.45,
+    "below": 10
    },
    {
     "label": "Dalil / Nabi",
@@ -2410,6 +2410,16 @@
     "below": 4
    },
    {
+    "label": "N-Tesis",
+    "n": 12,
+    "median": 8656,
+    "best": 168583,
+    "worst": 1567,
+    "total": 568068,
+    "er": 1.48,
+    "below": 6
+   },
+   {
     "label": "Myth-busting",
     "n": 5,
     "median": 5663,
@@ -2421,23 +2431,13 @@
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 59,
-    "median": 4524,
+    "n": 60,
+    "median": 4455,
     "best": 703020,
-    "worst": 1437,
-    "total": 2086860,
-    "er": 2.2,
-    "below": 37
-   },
-   {
-    "label": "N-Tesis",
-    "n": 13,
-    "median": 4339,
-    "best": 168583,
-    "worst": 1567,
-    "total": 572407,
-    "er": 1.6,
-    "below": 7
+    "worst": 1409,
+    "total": 2088269,
+    "er": 2.21,
+    "below": 38
    },
    {
     "label": "Sunnah x Sains",
@@ -2485,11 +2485,6 @@
     "level": "good",
     "title": "🏆 Top 5 seumur: 693K · 589K · 435K · 406K · 390K",
     "body": "4 dari 5 = kisah manusia sebenar (bidan/mak). 1 = Al-Quran+angka. Formula kita disahkan, bukan kebetulan."
-   },
-   {
-    "level": "warn",
-    "title": "Post tunggal lemah",
-    "body": "Median 6.2K (35 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
@@ -3921,9 +3916,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-13 15:54 MYT",
+  "fetchedAt": "2026-12-13 16:25 MYT",
   "totals": {
-   "views": 6340489,
+   "views": 6340499,
    "likes": 110058,
    "replies": 7238,
    "reposts": 25283,
@@ -3935,7 +3930,7 @@
     "id": "18500131054108765",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgySUJdARjU",
     "timestamp": "2026-12-10",
-    "views": 899,
+    "views": 900,
     "likes": 7,
     "replies": 2,
     "reposts": 1,
@@ -4715,7 +4710,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123872,
+    "views": 123873,
     "likes": 1761,
     "replies": 143,
     "reposts": 543,
@@ -5245,7 +5240,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703028,
+    "views": 703030,
     "likes": 17660,
     "replies": 430,
     "reposts": 5907,
@@ -5265,7 +5260,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 602010,
+    "views": 602015,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5485,7 +5480,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176476,
+    "views": 176477,
     "likes": 1495,
     "replies": 453,
     "reposts": 123,
