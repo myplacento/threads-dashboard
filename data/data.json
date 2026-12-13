@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14 02:36 MYT",
+  "generatedAt": "2026-12-14 03:07 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6409850,
+  "views": 6410017,
   "likes": 110725,
   "comments": 7739,
   "shares": 26650,
@@ -313,7 +313,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 176916,
+   "views": 176957,
    "likes": 2683,
    "comments": 143,
    "shares": 665,
@@ -487,7 +487,7 @@
    "content": "Seorang isteri ada ijazah, 3 anak, dan duduk rumah. Orang kata dia malas. Sebenarnya dia mengira.",
    "date": "2026-10-31",
    "time": "18:01",
-   "views": 113660,
+   "views": 113668,
    "likes": 1784,
    "comments": 295,
    "shares": 569,
@@ -547,7 +547,7 @@
    "content": "Al-Quran sebut cara berhenti susu dalam 1 ayat. Umur ayat tu 1,400 tahun, dan ia tak sebut masa. Ia sebut 2 benda, dan 2 benda itu yang jadi punca gaduh di banyak rumah. 🧵",
    "date": "2026-09-23",
    "time": "07:02",
-   "views": 89098,
+   "views": 89100,
    "likes": 571,
    "comments": 114,
    "shares": 183,
@@ -607,7 +607,7 @@
    "content": "Nabi SAW pegang cucu dia 2 orang, dan baca 1 doa pendek. Bukan jampi mahal. 1,400 tahun lepas, dan doa tu masih ada dalam buku kecil kita. 🧵",
    "date": "2026-09-18",
    "time": "07:02",
-   "views": 60825,
+   "views": 60828,
    "likes": 1720,
    "comments": 31,
    "shares": 391,
@@ -647,7 +647,7 @@
    "content": "Ibn Qayyim tulis 700 tahun lalu: kebanyakan kerosakan anak datang dari ibu bapa. Bukan dari telefon. Bukan dari kawan dia. 🧵",
    "date": "2026-09-21",
    "time": "07:02",
-   "views": 54896,
+   "views": 54897,
    "likes": 2271,
    "comments": 90,
    "shares": 584,
@@ -827,7 +827,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-10-17",
    "time": "07:04",
-   "views": 26918,
+   "views": 26919,
    "likes": 283,
    "comments": 19,
    "shares": 129,
@@ -987,7 +987,7 @@
    "content": "Al-Quran suruh kita tempatkan isteri sesuai kemampuan, dan larang kita menyakitinya. Ayat 65:6. Dua arahan itu datang dalam satu ayat.",
    "date": "2026-12-08",
    "time": "18:01",
-   "views": 17903,
+   "views": 17909,
    "likes": 1185,
    "comments": 14,
    "shares": 287,
@@ -1187,7 +1187,7 @@
    "content": "Mak saya 40 tahun sambut bayi. Ada 1 waktu dalam hari yang dia paling takut untuk ibu berpantang. Bukan malam.",
    "date": "2026-11-24",
    "time": "18:03",
-   "views": 6989,
+   "views": 6991,
    "likes": 34,
    "comments": 8,
    "shares": 5,
@@ -1647,7 +1647,7 @@
    "content": "Nabi SAW kata, sesiapa yang tak sayang, dia tak akan disayangi. Hadis Bukhari 5997. Ayat ini pendek je. Tapi ramai bapa kita tak pernah dengar.",
    "date": "2026-11-21",
    "time": "18:02",
-   "views": 3036,
+   "views": 3037,
    "likes": 52,
    "comments": 6,
    "shares": 9,
@@ -1927,7 +1927,7 @@
    "content": "Aisyah RA sebut Nabi SAW bagi talbinah kepada orang sakit. Hadis Bukhari 5417. Bubur barli. Yang baginda tak sebut pun khasiatnya.",
    "date": "2026-11-22",
    "time": "18:01",
-   "views": 2320,
+   "views": 2321,
    "likes": 16,
    "comments": 8,
    "shares": 1,
@@ -2319,7 +2319,7 @@
     "median": 6541,
     "best": 238393,
     "worst": 1409,
-    "total": 1442941,
+    "total": 1443000,
     "er": 1.67,
     "below": 28
    },
@@ -2329,7 +2329,7 @@
     "median": 4524,
     "best": 703020,
     "worst": 1447,
-    "total": 2740196,
+    "total": 2740203,
     "er": 1.97,
     "below": 29
    }
@@ -2341,7 +2341,7 @@
     "median": 8497,
     "best": 703020,
     "worst": 1470,
-    "total": 1841370,
+    "total": 1841380,
     "er": 2.21,
     "below": 17
    },
@@ -2351,7 +2351,7 @@
     "median": 4732,
     "best": 408065,
     "worst": 1409,
-    "total": 2358568,
+    "total": 2358624,
     "er": 1.6,
     "below": 41
    }
@@ -2363,7 +2363,7 @@
     "median": 13545,
     "best": 602008,
     "worst": 1447,
-    "total": 1483265,
+    "total": 1483267,
     "er": 1.16,
     "below": 7
    },
@@ -2373,7 +2373,7 @@
     "median": 9403,
     "best": 115705,
     "worst": 1409,
-    "total": 417501,
+    "total": 417502,
     "er": 1.45,
     "below": 10
    },
@@ -2383,7 +2383,7 @@
     "median": 4524,
     "best": 703020,
     "worst": 1470,
-    "total": 2043746,
+    "total": 2043801,
     "er": 2.15,
     "below": 35
    },
@@ -2393,7 +2393,7 @@
     "median": 3309,
     "best": 123885,
     "worst": 1543,
-    "total": 255426,
+    "total": 255434,
     "er": 1.51,
     "below": 6
    }
@@ -2405,7 +2405,7 @@
     "median": 21099,
     "best": 602008,
     "worst": 1447,
-    "total": 1337634,
+    "total": 1337636,
     "er": 1.06,
     "below": 4
    },
@@ -2415,7 +2415,7 @@
     "median": 8659,
     "best": 168585,
     "worst": 1567,
-    "total": 568125,
+    "total": 568133,
     "er": 1.48,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 4455,
     "best": 703020,
     "worst": 1409,
-    "total": 2088364,
+    "total": 2088419,
     "er": 2.21,
     "below": 38
    },
@@ -2453,9 +2453,9 @@
     "label": "Human/Lain",
     "n": 8,
     "median": 2971,
-    "best": 26918,
+    "best": 26919,
     "worst": 1454,
-    "total": 63573,
+    "total": 63574,
     "er": 1.05,
     "below": 6
    }
@@ -2493,8 +2493,8 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +117%",
-    "body": "36.3K views vs 16.7K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +118%",
+    "body": "36.5K views vs 16.7K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3435,7 +3435,7 @@
   },
   {
    "date": "2026-12-13",
-   "views": 391,
+   "views": 558,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3903,8 +3903,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "36.3K",
-   "sub": "+117% vs 7 hari sebelumnya"
+   "value": "36.5K",
+   "sub": "+118% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -3928,9 +3928,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-14 10:36 MYT",
+  "fetchedAt": "2026-12-14 11:07 MYT",
   "totals": {
-   "views": 6341221,
+   "views": 6341230,
    "likes": 110058,
    "replies": 7237,
    "reposts": 25283,
@@ -4982,7 +4982,7 @@
     "id": "17961355152078710",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd6Er3cCEwD",
     "timestamp": "2026-09-30",
-    "views": 4291,
+    "views": 4292,
     "likes": 65,
     "replies": 5,
     "reposts": 6,
@@ -5072,7 +5072,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114171,
+    "views": 114172,
     "likes": 4545,
     "replies": 56,
     "reposts": 1051,
@@ -5112,7 +5112,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408071,
+    "views": 408074,
     "likes": 4465,
     "replies": 252,
     "reposts": 481,
@@ -5272,7 +5272,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 602232,
+    "views": 602235,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5492,7 +5492,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176636,
+    "views": 176637,
     "likes": 1495,
     "replies": 453,
     "reposts": 123,
