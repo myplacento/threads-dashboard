@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-13 16:11 MYT",
+  "generatedAt": "2026-12-13 16:42 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6409519,
+  "views": 6409595,
   "likes": 110725,
   "comments": 7739,
   "shares": 26650,
@@ -427,7 +427,7 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 123842,
+   "views": 123885,
    "likes": 1761,
    "comments": 143,
    "shares": 588,
@@ -887,7 +887,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20436,
+   "views": 20441,
    "likes": 219,
    "comments": 10,
    "shares": 79,
@@ -947,11 +947,11 @@
    "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
    "date": "2026-10-02",
    "time": "07:02",
-   "views": 18327,
+   "views": 18332,
    "likes": 260,
    "comments": 9,
    "shares": 82,
-   "er": 1.92,
+   "er": 1.91,
    "url": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
    "topComments": [],
    "items": 6,
@@ -987,7 +987,7 @@
    "content": "Al-Quran suruh kita tempatkan isteri sesuai kemampuan, dan larang kita menyakitinya. Ayat 65:6. Dua arahan itu datang dalam satu ayat.",
    "date": "2026-12-08",
    "time": "18:01",
-   "views": 17882,
+   "views": 17890,
    "likes": 1185,
    "comments": 14,
    "shares": 287,
@@ -1307,7 +1307,7 @@
    "content": "Bila kita balik kampung 2 kali setahun, ada 1 perkara berubah tanpa kita sedar. Kita jadi tetamu dalam rumah sendiri. 🧵",
    "date": "2026-11-24",
    "time": "07:02",
-   "views": 4940,
+   "views": 4941,
    "likes": 42,
    "comments": 8,
    "shares": 7,
@@ -1747,7 +1747,7 @@
    "content": "Bayi 6 bulan menangis, dan seseorang kata dia manjakan ibu bapanya. Tapi menangis itu bukan taktik, ia bahasa.",
    "date": "2026-10-31",
    "time": "07:01",
-   "views": 2816,
+   "views": 2817,
    "likes": 52,
    "comments": 8,
    "shares": 14,
@@ -2319,7 +2319,7 @@
     "median": 6541,
     "best": 238393,
     "worst": 1409,
-    "total": 1442909,
+    "total": 1442917,
     "er": 1.67,
     "below": 28
    },
@@ -2329,7 +2329,7 @@
     "median": 4524,
     "best": 703020,
     "worst": 1447,
-    "total": 2740095,
+    "total": 2740150,
     "er": 1.97,
     "below": 29
    }
@@ -2341,7 +2341,7 @@
     "median": 8497,
     "best": 703020,
     "worst": 1470,
-    "total": 1841336,
+    "total": 1841344,
     "er": 2.21,
     "below": 17
    },
@@ -2351,7 +2351,7 @@
     "median": 4732,
     "best": 408046,
     "worst": 1409,
-    "total": 2358469,
+    "total": 2358524,
     "er": 1.6,
     "below": 41
    }
@@ -2373,7 +2373,7 @@
     "median": 9403,
     "best": 115703,
     "worst": 1409,
-    "total": 417493,
+    "total": 417498,
     "er": 1.45,
     "below": 10
    },
@@ -2383,7 +2383,7 @@
     "median": 4524,
     "best": 703020,
     "worst": 1470,
-    "total": 2043693,
+    "total": 2043706,
     "er": 2.15,
     "below": 35
    },
@@ -2391,9 +2391,9 @@
     "label": "Lain-lain",
     "n": 8,
     "median": 3309,
-    "best": 123842,
+    "best": 123885,
     "worst": 1543,
-    "total": 255381,
+    "total": 255426,
     "er": 1.51,
     "below": 6
    }
@@ -2402,11 +2402,11 @@
    {
     "label": "Story",
     "n": 14,
-    "median": 21096,
+    "median": 21099,
     "best": 602008,
     "worst": 1447,
-    "total": 1337610,
-    "er": 1.07,
+    "total": 1337615,
+    "er": 1.06,
     "below": 4
    },
    {
@@ -2415,7 +2415,7 @@
     "median": 8656,
     "best": 168583,
     "worst": 1567,
-    "total": 568073,
+    "total": 568117,
     "er": 1.48,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 4455,
     "best": 703020,
     "worst": 1409,
-    "total": 2088316,
+    "total": 2088324,
     "er": 2.21,
     "below": 38
    },
@@ -2455,7 +2455,7 @@
     "median": 2971,
     "best": 26918,
     "worst": 1454,
-    "total": 63567,
+    "total": 63573,
     "er": 1.05,
     "below": 6
    }
@@ -3435,7 +3435,7 @@
   },
   {
    "date": "2026-12-13",
-   "views": 60,
+   "views": 136,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3928,9 +3928,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-14 00:12 MYT",
+  "fetchedAt": "2026-12-14 00:43 MYT",
   "totals": {
-   "views": 6340767,
+   "views": 6340812,
    "likes": 110058,
    "replies": 7237,
    "reposts": 25283,
@@ -4182,7 +4182,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 176930,
+    "views": 176934,
     "likes": 2683,
     "replies": 143,
     "reposts": 631,
@@ -4722,7 +4722,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123885,
+    "views": 123887,
     "likes": 1761,
     "replies": 143,
     "reposts": 543,
@@ -4732,7 +4732,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113664,
+    "views": 113665,
     "likes": 1784,
     "replies": 295,
     "reposts": 531,
@@ -5272,7 +5272,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 602082,
+    "views": 602103,
     "likes": 9748,
     "replies": 327,
     "reposts": 1741,
@@ -5492,7 +5492,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176521,
+    "views": 176537,
     "likes": 1495,
     "replies": 453,
     "reposts": 123,
@@ -5602,7 +5602,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436295,
+    "views": 436296,
     "likes": 4766,
     "replies": 1084,
     "reposts": 150,
