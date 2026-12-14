@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14 12:27 MYT",
+  "generatedAt": "2026-12-14 12:58 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
-   "profilePicture": "https://scontent-zrh1-1.cdninstagram.com/v/t51.82787-19/805218846_18101177006094220_8599483572105926107_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GB6q-i_M93ax7E5AANtVLi_-gFd3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=VBS4OtLEirsQ7kNvwFEB6Fs&_nc_oc=AdonU0MA2kgPVPwgqM1o1k53m4a_HC9lrTuh0UbSONIPH8lSSZLebOSE8myz2iEVsTE&_nc_zt=24&_nc_ht=scontent-zrh1-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=qBYk5yw_R__zCYoZ_xrvJQ&_nc_tpa=Q5bMBQJBfzJKiZLd-pNRR2rAoR8bBrzepnNLw_3BOPmm_NKGtkW7oYQbFZ24z9q6ASerezEn8ESfHv6dBQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWmpYK522FCHRYzHlt5HrUYGAECQBw9AqxbIWoBXoyixw&oe=6B24070C",
+   "profilePicture": "https://scontent-vie1-1.cdninstagram.com/v/t51.82787-19/805218846_18101177006094220_8599483572105926107_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GB6q-i_M93ax7E5AANtVLi_-gFd3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=5uuM3y9LZs4Q7kNvwFK2NNn&_nc_oc=Ado82RpCAq1I9uDz0plW2PyWtK-bKBjEp0X5byZL0jQ-AY3FRFODQdL2nyQ8nvYzGPI&_nc_zt=24&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Qm2H8PqpC3W7EArkqBqxZw&_nc_tpa=Q5bMBQLPIwpK4dAN28wnIGt4V3iAYUa3jyoiBw_sVu6bJS0dDLVuZ0SNaVC2mZa7qRU9Aw21mDv26MZweA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXPKuVDSVreX019jnRJ8R3WoaMPmoopfeWfXiG2mZHlaQ&oe=6B25588C",
    "followers": 2533
   },
   "targetViews": 15000000,
@@ -3911,6 +3911,10 @@
   {
    "date": "2026-12-13",
    "count": 2533
+  },
+  {
+   "date": "2026-12-14",
+   "count": 2533
   }
  ],
  "insights": [
@@ -3941,7 +3945,7 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-14 20:27 MYT",
+  "fetchedAt": "2026-12-14 20:58 MYT",
   "totals": {
    "views": 0,
    "likes": 110058,
