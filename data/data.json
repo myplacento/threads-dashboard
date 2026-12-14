@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-15 05:37 MYT",
+  "generatedAt": "2026-12-15 06:08 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6411030,
+  "views": 6411033,
   "likes": 110725,
   "comments": 7740,
   "shares": 26650,
@@ -967,7 +967,7 @@
    "content": "Al-Quran suruh kita tempatkan isteri sesuai kemampuan, dan larang kita menyakitinya. Ayat 65:6. Dua arahan itu datang dalam satu ayat.",
    "date": "2026-12-08",
    "time": "18:01",
-   "views": 18045,
+   "views": 18046,
    "likes": 1183,
    "comments": 14,
    "shares": 287,
@@ -1327,7 +1327,7 @@
    "content": "Nabi SAW kata: sebaik-baik kamu yang paling baik kepada KELUARGANYA. Bukan kepada kawan. Bukan kepada bos. 1,400 tahun, masih belum lapuk. 🧵",
    "date": "2026-09-29",
    "time": "07:02",
-   "views": 4525,
+   "views": 4526,
    "likes": 153,
    "comments": 7,
    "shares": 25,
@@ -2319,7 +2319,7 @@
     "median": 6541,
     "best": 238397,
     "worst": 1409,
-    "total": 1443258,
+    "total": 1443259,
     "er": 1.67,
     "below": 28
    },
@@ -2329,7 +2329,7 @@
     "median": 4213,
     "best": 703085,
     "worst": 1424,
-    "total": 2691789,
+    "total": 2691790,
     "er": 1.91,
     "below": 30
    }
@@ -2341,17 +2341,17 @@
     "median": 5576,
     "best": 703085,
     "worst": 1424,
-    "total": 1792999,
+    "total": 1793000,
     "er": 2.12,
     "below": 18
    },
    {
     "label": "Bebenang 5-8 mesej",
     "n": 66,
-    "median": 4733,
+    "median": 4734,
     "best": 408094,
     "worst": 1409,
-    "total": 2358852,
+    "total": 2358853,
     "er": 1.59,
     "below": 41
    }
@@ -2383,7 +2383,7 @@
     "median": 4387,
     "best": 703085,
     "worst": 1424,
-    "total": 1995258,
+    "total": 1995260,
     "er": 2.09,
     "below": 36
    },
@@ -2435,7 +2435,7 @@
     "median": 4339,
     "best": 703085,
     "worst": 1409,
-    "total": 2039874,
+    "total": 2039876,
     "er": 2.15,
     "below": 39
    },
@@ -3448,7 +3448,7 @@
   },
   {
    "date": "2026-12-14",
-   "views": 669,
+   "views": 672,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -3945,9 +3945,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-15 13:37 MYT",
+  "fetchedAt": "2026-12-15 14:08 MYT",
   "totals": {
-   "views": 6342357,
+   "views": 6342358,
    "likes": 109891,
    "replies": 7238,
    "reposts": 25284,
@@ -5129,7 +5129,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408095,
+    "views": 408096,
     "likes": 4456,
     "replies": 252,
     "reposts": 481,
