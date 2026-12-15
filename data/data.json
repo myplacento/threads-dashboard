@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generatedAt": "2026-12-15 11:50 MYT",
+  "generatedAt": "2026-12-15 12:21 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
-   "profilePicture": "https://scontent-vie1-1.cdninstagram.com/v/t51.82787-19/805218846_18101177006094220_8599483572105926107_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GB6q-i_M93ax7E5AANtVLi_-gFd3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=5uuM3y9LZs4Q7kNvwFK2NNn&_nc_oc=Ado82RpCAq1I9uDz0plW2PyWtK-bKBjEp0X5byZL0jQ-AY3FRFODQdL2nyQ8nvYzGPI&_nc_zt=24&_nc_ht=scontent-vie1-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Qm2H8PqpC3W7EArkqBqxZw&_nc_tpa=Q5bMBQLPIwpK4dAN28wnIGt4V3iAYUa3jyoiBw_sVu6bJS0dDLVuZ0SNaVC2mZa7qRU9Aw21mDv26MZweA&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXPKuVDSVreX019jnRJ8R3WoaMPmoopfeWfXiG2mZHlaQ&oe=6B25588C",
-   "followers": 2533
+   "profilePicture": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-19/805218846_18101177006094220_8599483572105926107_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GB6q-i_M93ax7E5AANtVLi_-gFd3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=5uuM3y9LZs4Q7kNvwEPd0QZ&_nc_oc=AdqxARRv_hsaj60YAfMvGRq5NXhIhxmylDPyru80on_oBiasXFfrSLkTd8nsBimRWgs&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=by-_qztdzKavK_bYlPv-Tg&_nc_tpa=Q5bMBQKjSmCiro7V8TUgoX5UEhgjLDlH8fDrk55hpd3ykNtUrKh8efz_2S-LQYbBof45Sq7ejP73mDxCRQ&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX1ldZbZKi5S6_BJo5izRUs3cNXbKHtbGtoajLHxjSMFQ&oe=6B26AA0C",
+   "followers": 2530
   },
   "targetViews": 15000000,
   "targetViewsApi": 8000000,
@@ -3923,6 +3923,10 @@
   {
    "date": "2026-12-14",
    "count": 2533
+  },
+  {
+   "date": "2026-12-15",
+   "count": 2530
   }
  ],
  "insights": [
@@ -3943,8 +3947,8 @@
   },
   {
    "label": "Pertumbuhan follower",
-   "value": "+2515",
-   "sub": "+13972% sepanjang tempoh"
+   "value": "+2512",
+   "sub": "+13956% sepanjang tempoh"
   },
   {
    "label": "Engagement rate (purata)",
@@ -3953,9 +3957,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-15 19:51 MYT",
+  "fetchedAt": "2026-12-15 20:21 MYT",
   "totals": {
-   "views": 6342630,
+   "views": 6342663,
    "likes": 109890,
    "replies": 7238,
    "reposts": 25284,
@@ -4017,7 +4021,7 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 18055,
+    "views": 18056,
     "likes": 1183,
     "replies": 14,
     "reposts": 273,
@@ -4207,7 +4211,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177005,
+    "views": 177007,
     "likes": 2680,
     "replies": 143,
     "reposts": 631,
@@ -4747,7 +4751,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 123964,
+    "views": 123965,
     "likes": 1758,
     "replies": 143,
     "reposts": 543,
@@ -4817,7 +4821,7 @@
     "id": "18163538266497054",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dekq7yljdFE",
     "timestamp": "2026-10-16",
-    "views": 26925,
+    "views": 26926,
     "likes": 282,
     "replies": 19,
     "reposts": 129,
@@ -5297,7 +5301,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 602674,
+    "views": 602695,
     "likes": 9741,
     "replies": 327,
     "reposts": 1741,
@@ -5457,7 +5461,7 @@
     "id": "18095125949226735",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc8TPOYiNZJ",
     "timestamp": "2026-09-06",
-    "views": 5140,
+    "views": 5141,
     "likes": 83,
     "replies": 6,
     "reposts": 23,
@@ -5517,7 +5521,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176847,
+    "views": 176853,
     "likes": 1494,
     "replies": 454,
     "reposts": 123,
