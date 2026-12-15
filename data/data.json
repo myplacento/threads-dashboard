@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16 05:59 MYT",
+  "generatedAt": "2026-12-16 06:30 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6412026,
+  "views": 6412028,
   "likes": 110725,
   "comments": 7740,
   "shares": 26650,
@@ -867,7 +867,7 @@
    "content": "\"Setiap kali gaduh dengan suami, saya terus doa. Ya Allah, aku ada Kau je.\" Ayat 1 ibu ni bukan pasrah. Dan Al-Quran dah jawab benda ni 1,400 tahun lepas. 🧵",
    "date": "2026-10-11",
    "time": "07:02",
-   "views": 19228,
+   "views": 19230,
    "likes": 360,
    "comments": 5,
    "shares": 78,
@@ -2329,7 +2329,7 @@
     "median": 4145,
     "best": 703149,
     "worst": 1424,
-    "total": 2089762,
+    "total": 2089764,
     "er": 1.91,
     "below": 30
    }
@@ -2341,7 +2341,7 @@
     "median": 4734,
     "best": 408105,
     "worst": 1409,
-    "total": 2359142,
+    "total": 2359144,
     "er": 1.59,
     "below": 41
    },
@@ -2383,7 +2383,7 @@
     "median": 4387,
     "best": 703149,
     "worst": 1424,
-    "total": 1995501,
+    "total": 1995503,
     "er": 2.09,
     "below": 36
    },
@@ -2435,7 +2435,7 @@
     "median": 4340,
     "best": 703149,
     "worst": 1409,
-    "total": 2040117,
+    "total": 2040119,
     "er": 2.15,
     "below": 39
    },
@@ -3456,7 +3456,7 @@
   },
   {
    "date": "2026-12-15",
-   "views": 985,
+   "views": 987,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3957,9 +3957,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-16 13:59 MYT",
+  "fetchedAt": "2026-12-16 14:31 MYT",
   "totals": {
-   "views": 6343518,
+   "views": 6343525,
    "likes": 109890,
    "replies": 7238,
    "reposts": 25281,
@@ -5101,7 +5101,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114227,
+    "views": 114228,
     "likes": 4542,
     "replies": 56,
     "reposts": 1050,
@@ -5301,7 +5301,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603039,
+    "views": 603040,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5521,7 +5521,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176967,
+    "views": 176972,
     "likes": 1495,
     "replies": 454,
     "reposts": 123,
