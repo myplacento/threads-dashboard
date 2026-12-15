@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16 01:51 MYT",
+  "generatedAt": "2026-12-16 02:22 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6411648,
+  "views": 6411848,
   "likes": 110725,
   "comments": 7740,
   "shares": 26650,
@@ -142,7 +142,7 @@
    "content": "Mak saya bidan 40 tahun. Dia cakap 1 benda yang dia paling tak sanggup tengok selesai bersalin: uri. Bahagian badan anak kita yang pertama keluar, dan yang pertama orang lupa. 🧵",
    "date": "2026-09-24",
    "time": "07:02",
-   "views": 408094,
+   "views": 408105,
    "likes": 4456,
    "comments": 252,
    "shares": 488,
@@ -313,7 +313,7 @@
    "content": "Saya urus uri 9 tahun, lebih 5,000 keluarga. Bila saya tanya ibu menyusu apa dia perlu, jawapannya sama. Tidur, bukan susu.",
    "date": "2026-11-04",
    "time": "18:03",
-   "views": 168604,
+   "views": 168611,
    "likes": 3716,
    "comments": 95,
    "shares": 628,
@@ -447,10 +447,10 @@
    "content": "Al-Quran sebut ibu mengandung dengan \"lemah bertambah lemah\". Bukan 1 kali lemah. Lemah yang berulang. Ayat 31:14. 🧵",
    "date": "2026-09-26",
    "time": "07:02",
-   "views": 114204,
+   "views": 114224,
    "likes": 4542,
    "comments": 56,
-   "shares": 1081,
+   "shares": 1080,
    "er": 4.97,
    "url": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
    "topComments": [],
@@ -607,7 +607,7 @@
    "content": "Al-Quran bagi 2 tahun untuk menyusu. Tapi ada 1 ayat pasal cara berhenti, dan ia sebut 2 benda yang bukan tentang susu. 🧵",
    "date": "2026-09-20",
    "time": "07:02",
-   "views": 57379,
+   "views": 57381,
    "likes": 465,
    "comments": 59,
    "shares": 97,
@@ -767,7 +767,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31205,
+   "views": 31208,
    "likes": 270,
    "comments": 23,
    "shares": 40,
@@ -1087,7 +1087,7 @@
    "content": "1 lelaki bawa anaknya yang baru lahir kepada Nabi SAW. Baginda buat 3 benda. 1,400 tahun lepas, dan semua 3 tak perlu duit. 🧵",
    "date": "2026-09-21",
    "time": "18:02",
-   "views": 10764,
+   "views": 10765,
    "likes": 136,
    "comments": 15,
    "shares": 22,
@@ -1127,11 +1127,11 @@
    "content": "Nabi SAW solat, cucu baginda naik atas belakang. Baginda sujud lama, tak nak cucu jatuh. 1,400 tahun. Kita pula tolak anak bila dia datang. 🧵",
    "date": "2026-09-29",
    "time": "18:01",
-   "views": 9123,
-   "likes": 236,
+   "views": 9124,
+   "likes": 235,
    "comments": 18,
    "shares": 27,
-   "er": 3.08,
+   "er": 3.07,
    "url": "https://www.threads.com/@ustaz.basri/post/Dd3f4EFjcCn",
    "topComments": [],
    "items": 6,
@@ -2319,7 +2319,7 @@
     "median": 6386,
     "best": 238408,
     "worst": 1406,
-    "total": 1444713,
+    "total": 1444725,
     "er": 1.68,
     "below": 29
    },
@@ -2329,7 +2329,7 @@
     "median": 4145,
     "best": 703149,
     "worst": 1424,
-    "total": 2089711,
+    "total": 2089744,
     "er": 1.91,
     "below": 30
    }
@@ -2339,9 +2339,9 @@
     "label": "Bebenang 5-8 mesej",
     "n": 66,
     "median": 4734,
-    "best": 408094,
+    "best": 408105,
     "worst": 1409,
-    "total": 2358976,
+    "total": 2359018,
     "er": 1.59,
     "below": 41
    },
@@ -2351,7 +2351,7 @@
     "median": 4655,
     "best": 703149,
     "worst": 1406,
-    "total": 1192256,
+    "total": 1192259,
     "er": 2.13,
     "below": 19
    }
@@ -2361,9 +2361,9 @@
     "label": "Kisah diri",
     "n": 15,
     "median": 13314,
-    "best": 408094,
+    "best": 408105,
     "worst": 1448,
-    "total": 881347,
+    "total": 881365,
     "er": 1.1,
     "below": 7
    },
@@ -2383,7 +2383,7 @@
     "median": 4387,
     "best": 703149,
     "worst": 1424,
-    "total": 1995377,
+    "total": 1995404,
     "er": 2.09,
     "below": 36
    },
@@ -2403,9 +2403,9 @@
     "label": "Story",
     "n": 13,
     "median": 18337,
-    "best": 408094,
+    "best": 408105,
     "worst": 1448,
-    "total": 735684,
+    "total": 735695,
     "er": 0.99,
     "below": 4
    },
@@ -2413,9 +2413,9 @@
     "label": "N-Tesis",
     "n": 12,
     "median": 8665,
-    "best": 168604,
+    "best": 168611,
     "worst": 1568,
-    "total": 568298,
+    "total": 568305,
     "er": 1.48,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 4340,
     "best": 703149,
     "worst": 1409,
-    "total": 2039993,
+    "total": 2040020,
     "er": 2.15,
     "below": 39
    },
@@ -2498,8 +2498,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -41%",
-    "body": "17.6K views vs 29.7K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -40%",
+    "body": "17.8K views vs 29.7K minggu sebelumnya."
    },
    {
     "level": "bad",
@@ -3456,7 +3456,7 @@
   },
   {
    "date": "2026-12-15",
-   "views": 607,
+   "views": 807,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3932,8 +3932,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "17.6K",
-   "sub": "-41% vs 7 hari sebelumnya"
+   "value": "17.8K",
+   "sub": "-40% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -3957,9 +3957,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-16 09:51 MYT",
+  "fetchedAt": "2026-12-16 10:22 MYT",
   "totals": {
-   "views": 6343452,
+   "views": 6343459,
    "likes": 109891,
    "replies": 7238,
    "reposts": 25282,
@@ -4021,7 +4021,7 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 18075,
+    "views": 18076,
     "likes": 1183,
     "replies": 14,
     "reposts": 273,
@@ -5301,7 +5301,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603015,
+    "views": 603018,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5521,7 +5521,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 176958,
+    "views": 176961,
     "likes": 1495,
     "replies": 454,
     "reposts": 123,
