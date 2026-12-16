@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16 23:37 MYT",
+  "generatedAt": "2026-12-17 00:08 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6412779,
+  "views": 6412782,
   "likes": 110725,
   "comments": 7740,
   "shares": 26651,
@@ -1707,7 +1707,7 @@
    "content": "\"Biarkan dia nangis, nanti dia kuat.\" 1 ayat ni salah, dan ia buat ramai ibu ayah bertahan dengar anak menangis dengan hati yang pecah. 🧵",
    "date": "2026-09-26",
    "time": "18:02",
-   "views": 2690,
+   "views": 2691,
    "likes": 21,
    "comments": 7,
    "shares": 4,
@@ -2319,7 +2319,7 @@
     "median": 5993,
     "best": 238420,
     "worst": 1392,
-    "total": 1429586,
+    "total": 1429587,
     "er": 1.62,
     "below": 31
    },
@@ -2341,7 +2341,7 @@
     "median": 4526,
     "best": 408105,
     "worst": 1392,
-    "total": 2360644,
+    "total": 2360645,
     "er": 1.6,
     "below": 42
    },
@@ -2373,7 +2373,7 @@
     "median": 9405,
     "best": 115714,
     "worst": 1409,
-    "total": 417575,
+    "total": 417576,
     "er": 1.44,
     "below": 10
    },
@@ -2424,8 +2424,8 @@
     "n": 5,
     "median": 5668,
     "best": 115714,
-    "worst": 2690,
-    "total": 138179,
+    "worst": 2691,
+    "total": 138180,
     "er": 1.23,
     "below": 3
    },
@@ -3464,7 +3464,7 @@
   },
   {
    "date": "2026-12-16",
-   "views": 751,
+   "views": 754,
    "likes": 0,
    "comments": 0,
    "shares": 1,
@@ -3969,9 +3969,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-17 07:37 MYT",
+  "fetchedAt": "2026-12-17 08:09 MYT",
   "totals": {
-   "views": 6344248,
+   "views": 6344270,
    "likes": 109889,
    "replies": 7239,
    "reposts": 25281,
@@ -4223,7 +4223,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177118,
+    "views": 177119,
     "likes": 2680,
     "replies": 143,
     "reposts": 631,
@@ -4773,7 +4773,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113721,
+    "views": 113722,
     "likes": 1779,
     "replies": 295,
     "reposts": 531,
@@ -5113,7 +5113,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114247,
+    "views": 114249,
     "likes": 4541,
     "replies": 56,
     "reposts": 1050,
@@ -5183,7 +5183,7 @@
     "id": "17961842745197169",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdkSyu9DW6O",
     "timestamp": "2026-09-21",
-    "views": 5670,
+    "views": 5671,
     "likes": 56,
     "replies": 22,
     "reposts": 10,
@@ -5293,7 +5293,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703268,
+    "views": 703274,
     "likes": 17645,
     "replies": 430,
     "reposts": 5907,
@@ -5313,7 +5313,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603287,
+    "views": 603293,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5533,7 +5533,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177083,
+    "views": 177088,
     "likes": 1495,
     "replies": 455,
     "reposts": 123,
