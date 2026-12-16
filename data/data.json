@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 07:24 MYT",
+  "generatedAt": "2026-12-17 07:55 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6413154,
+  "views": 6413155,
   "likes": 110725,
   "comments": 7741,
   "shares": 26651,
@@ -1547,11 +1547,11 @@
    "content": "Nabi SAW kata: bukan daripada kami sesiapa yang tak sayang budak kecil dan tak hormat orang tua. 1,400 tahun, dan ayat ni masih keras. 🧵",
    "date": "2026-09-30",
    "time": "07:01",
-   "views": 3129,
+   "views": 3130,
    "likes": 47,
    "comments": 10,
    "shares": 7,
-   "er": 2.05,
+   "er": 2.04,
    "url": "https://www.threads.com/@ustaz.basri/post/Dd45I_0jeZw",
    "topComments": [],
    "items": 6,
@@ -2329,7 +2329,7 @@
     "median": 4078,
     "best": 408129,
     "worst": 1425,
-    "total": 1386789,
+    "total": 1386790,
     "er": 1.87,
     "below": 30
    }
@@ -2341,7 +2341,7 @@
     "median": 4526,
     "best": 408129,
     "worst": 1392,
-    "total": 2360812,
+    "total": 2360813,
     "er": 1.6,
     "below": 42
    },
@@ -2383,7 +2383,7 @@
     "median": 4285,
     "best": 238420,
     "worst": 1392,
-    "total": 1277198,
+    "total": 1277199,
     "er": 2.01,
     "below": 38
    },
@@ -2435,7 +2435,7 @@
     "median": 4249,
     "best": 238420,
     "worst": 1392,
-    "total": 1321812,
+    "total": 1321813,
     "er": 2.07,
     "below": 41
    },
@@ -3464,7 +3464,7 @@
   },
   {
    "date": "2026-12-16",
-   "views": 1126,
+   "views": 1127,
    "likes": 0,
    "comments": 1,
    "shares": 1,
@@ -3969,9 +3969,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-17 15:24 MYT",
+  "fetchedAt": "2026-12-17 15:55 MYT",
   "totals": {
-   "views": 6344481,
+   "views": 6344490,
    "likes": 109886,
    "replies": 7239,
    "reposts": 25281,
@@ -4223,7 +4223,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177134,
+    "views": 177135,
     "likes": 2680,
     "replies": 143,
     "reposts": 631,
@@ -4833,7 +4833,7 @@
     "id": "18163538266497054",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dekq7yljdFE",
     "timestamp": "2026-10-16",
-    "views": 26938,
+    "views": 26939,
     "likes": 282,
     "replies": 19,
     "reposts": 129,
@@ -5293,7 +5293,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703289,
+    "views": 703291,
     "likes": 17644,
     "replies": 430,
     "reposts": 5907,
@@ -5313,7 +5313,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603390,
+    "views": 603393,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5533,7 +5533,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177105,
+    "views": 177107,
     "likes": 1495,
     "replies": 455,
     "reposts": 123,
