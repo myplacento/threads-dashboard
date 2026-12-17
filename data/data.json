@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 07:55 MYT",
+  "generatedAt": "2026-12-17 08:26 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -559,26 +559,6 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Petikan rakyat",
    "pillar": "Story"
-  },
-  {
-   "id": "6aac75e5d6f03f47b7dac309",
-   "zid": "6aa7aed7a1e670b722e6cc81",
-   "platformPostId": "18024606956696387",
-   "content": "Nabi SAW pegang cucu dia 2 orang, dan baca 1 doa pendek. Bukan jampi mahal. 1,400 tahun lepas, dan doa tu masih ada dalam buku kecil kita. 🧵",
-   "date": "2026-09-18",
-   "time": "07:02",
-   "views": 60832,
-   "likes": 1717,
-   "comments": 31,
-   "shares": 391,
-   "er": 3.52,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdZ_otPAn2k",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
   },
   {
    "id": "6aaf1b640e21da233257cc8f",
@@ -1161,26 +1141,6 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6aabc6f2c4b82758de0cd620",
-   "zid": "6aa7a3aa5b3863b4ad6e6eb2",
-   "platformPostId": "17995327781830464",
-   "content": "Luqman ajar anak dia 3 benda dalam 1 ayat. Semua pendek. Bukan harta, bukan pangkat. 1,400 tahun lepas, dan masih boleh guna malam ni. 🧵",
-   "date": "2026-09-17",
-   "time": "18:02",
-   "views": 6231,
-   "likes": 74,
-   "comments": 7,
-   "shares": 26,
-   "er": 1.72,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdYmWYXkRTI",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
    "id": "6b06beef5a26476a76386ca6",
    "zid": "6afdf5f67bf3ad13d56af4d2",
    "platformPostId": "17998545411024239",
@@ -1479,26 +1439,6 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6aab8579deddc71086c7a814",
-   "zid": "6aa7a3a8cc0aacfa96e3bc2e",
-   "platformPostId": "18436307818134733",
-   "content": "\"Dia kecil lagi, cakap pun dia tak faham.\" Kajian jumpa anak dengar lebih 1.4 juta perkataan sebelum umur 5. Dia faham lebih awal dari yang kita sangka.",
-   "date": "2026-09-17",
-   "time": "14:02",
-   "views": 3403,
-   "likes": 28,
-   "comments": 7,
-   "shares": 6,
-   "er": 1.2,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdYK4JAEU-l",
-   "topComments": [],
-   "items": 1,
-   "slot": "12:01",
-   "format": "Post tunggal",
-   "hookClass": "Petikan rakyat",
-   "pillar": "Human/Lain"
   },
   {
    "id": "6acb5fca03cf004be4ffb247",
@@ -2299,60 +2239,120 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6b0ea159d27b4534afdf47b0",
+   "zid": "6afdf6060f425f634d298d1e",
+   "platformPostId": "18144588496627575",
+   "content": "Al-Quran surah al-Isra' ayat 23 sebut satu perkara yang saya terlepas pandang bertahun. Bukan tentang solat. Bukan tentang sedekah. Tentang cara cakap dengan orang tua.",
+   "date": "2026-12-01",
+   "time": "18:03",
+   "views": 1371,
+   "likes": 22,
+   "comments": 8,
+   "shares": 6,
+   "er": 2.63,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgZuH--gFRE",
+   "topComments": [],
+   "items": 8,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6af4441a5b65637183d70d83",
+   "zid": null,
+   "platformPostId": "18139188844644859",
+   "content": "Al-Quran sebut ibu tanggung susah 2 kali dalam 1 ayat. Kemudian Allah letak doa anak untuk dia pada umur 40. Bukan 4, bukan 14.",
+   "date": "2026-11-11",
+   "time": "18:01",
+   "views": 1342,
+   "likes": 12,
+   "comments": 2,
+   "shares": 6,
+   "er": 1.49,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfmODaoExm6",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6b18a03b70ac77bcfd19aa23",
+   "zid": null,
+   "platformPostId": "18381408364244819",
+   "content": "Al-Quran sebut banyak binatang yang tidak membawa rezekinya sendiri, dan Allah yang memberi mereka dan kamu. Ayat 29:60.",
+   "date": "2026-12-09",
+   "time": "07:01",
+   "views": 1267,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "er": 0.71,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgtItgGAcdb",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
   "slots": [
    {
     "label": "12:01",
-    "n": 2,
-    "median": 8404,
+    "n": 1,
+    "median": 13405,
     "best": 13405,
-    "worst": 3403,
-    "total": 16808,
-    "er": 0.97,
-    "below": 1
+    "worst": 13405,
+    "total": 13405,
+    "er": 0.74,
+    "below": 0
    },
    {
     "label": "18:01",
-    "n": 51,
-    "median": 5994,
+    "n": 52,
+    "median": 4340,
     "best": 238420,
-    "worst": 1392,
-    "total": 1429681,
-    "er": 1.62,
-    "below": 31
+    "worst": 1342,
+    "total": 1426163,
+    "er": 1.64,
+    "below": 32
    },
    {
     "label": "07:01",
     "n": 47,
-    "median": 4078,
+    "median": 4065,
     "best": 408129,
-    "worst": 1425,
-    "total": 1386790,
-    "er": 1.87,
-    "below": 30
+    "worst": 1267,
+    "total": 1327225,
+    "er": 1.81,
+    "below": 31
    }
   ],
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 67,
-    "median": 4526,
+    "n": 68,
+    "median": 4409,
     "best": 408129,
-    "worst": 1392,
-    "total": 2360813,
-    "er": 1.6,
-    "below": 42
+    "worst": 1371,
+    "total": 2362184,
+    "er": 1.61,
+    "below": 43
    },
    {
     "label": "Post tunggal",
-    "n": 33,
-    "median": 4285,
-    "best": 60832,
-    "worst": 1406,
-    "total": 472466,
-    "er": 1.99,
+    "n": 32,
+    "median": 2792,
+    "best": 57383,
+    "worst": 1267,
+    "total": 404609,
+    "er": 1.92,
     "below": 20
    }
   ],
@@ -2369,23 +2369,23 @@
    },
    {
     "label": "Petikan rakyat",
-    "n": 19,
-    "median": 9405,
+    "n": 18,
+    "median": 10267,
     "best": 115715,
     "worst": 1409,
-    "total": 417592,
-    "er": 1.44,
-    "below": 10
+    "total": 414189,
+    "er": 1.46,
+    "below": 9
    },
    {
     "label": "Dalil / Nabi",
-    "n": 57,
-    "median": 4285,
+    "n": 58,
+    "median": 4034,
     "best": 238420,
-    "worst": 1392,
-    "total": 1277199,
-    "er": 2.01,
-    "below": 38
+    "worst": 1267,
+    "total": 1214116,
+    "er": 1.97,
+    "below": 40
    },
    {
     "label": "Lain-lain",
@@ -2430,16 +2430,6 @@
     "below": 3
    },
    {
-    "label": "Sunnah/Dalil",
-    "n": 60,
-    "median": 4249,
-    "best": 238420,
-    "worst": 1392,
-    "total": 1321813,
-    "er": 2.07,
-    "below": 41
-   },
-   {
     "label": "Sunnah x Sains",
     "n": 1,
     "median": 4078,
@@ -2450,14 +2440,24 @@
     "below": 1
    },
    {
+    "label": "Sunnah/Dalil",
+    "n": 61,
+    "median": 3991,
+    "best": 238420,
+    "worst": 1267,
+    "total": 1258730,
+    "er": 2.03,
+    "below": 43
+   },
+   {
     "label": "Human/Lain",
-    "n": 9,
-    "median": 2549,
+    "n": 8,
+    "median": 2441,
     "best": 26938,
     "worst": 1407,
-    "total": 65028,
-    "er": 1.18,
-    "below": 7
+    "total": 61625,
+    "er": 1.17,
+    "below": 6
    }
   ],
   "actions": [
@@ -2489,12 +2489,12 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 4.3K (33 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 2.8K (32 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 12:01",
-    "body": "Median 8.4K · terbaik 13.4K · 2 post. Letak kandungan paling kuat di sini."
+    "body": "Median 13.4K · terbaik 13.4K · 1 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
@@ -3969,9 +3969,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-17 15:55 MYT",
+  "fetchedAt": "2026-12-17 16:26 MYT",
   "totals": {
-   "views": 6344490,
+   "views": 6344505,
    "likes": 109886,
    "replies": 7239,
    "reposts": 25281,
@@ -4033,7 +4033,7 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 18107,
+    "views": 18108,
     "likes": 1183,
     "replies": 14,
     "reposts": 273,
@@ -4673,7 +4673,7 @@
     "id": "17873537514642386",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dfb61d2E4Dd",
     "timestamp": "2026-11-07",
-    "views": 51291,
+    "views": 51292,
     "likes": 875,
     "replies": 69,
     "reposts": 142,
@@ -4823,7 +4823,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238427,
+    "views": 238429,
     "likes": 3842,
     "replies": 183,
     "reposts": 869,
@@ -5223,7 +5223,7 @@
     "id": "18225630358334097",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdfJMguDcds",
     "timestamp": "2026-09-19",
-    "views": 57383,
+    "views": 57385,
     "likes": 465,
     "replies": 59,
     "reposts": 94,
@@ -5313,7 +5313,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603393,
+    "views": 603398,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5533,7 +5533,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177107,
+    "views": 177111,
     "likes": 1495,
     "replies": 455,
     "reposts": 123,
