@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-18 08:17 MYT",
+  "generatedAt": "2026-12-18 08:49 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6414201,
+  "views": 6414205,
   "likes": 110725,
   "comments": 7741,
   "shares": 26651,
@@ -827,7 +827,7 @@
    "content": "\"Setiap kali gaduh dengan suami, saya terus doa. Ya Allah, aku ada Kau je.\" Ayat 1 ibu ni bukan pasrah. Dan Al-Quran dah jawab benda ni 1,400 tahun lepas. 🧵",
    "date": "2026-10-11",
    "time": "07:02",
-   "views": 19230,
+   "views": 19231,
    "likes": 360,
    "comments": 5,
    "shares": 78,
@@ -1187,7 +1187,7 @@
    "content": "Nabi SAW kata: sebaik-baik kamu yang paling baik kepada KELUARGANYA. Bukan kepada kawan. Bukan kepada bos. 1,400 tahun, masih belum lapuk. 🧵",
    "date": "2026-09-29",
    "time": "07:02",
-   "views": 4526,
+   "views": 4527,
    "likes": 153,
    "comments": 7,
    "shares": 25,
@@ -1447,7 +1447,7 @@
    "content": "Nabi SAW kata: bukan daripada kami sesiapa yang tak sayang budak kecil dan tak hormat orang tua. 1,400 tahun, dan ayat ni masih keras. 🧵",
    "date": "2026-09-30",
    "time": "07:01",
-   "views": 3130,
+   "views": 3132,
    "likes": 47,
    "comments": 10,
    "shares": 7,
@@ -2319,7 +2319,7 @@
     "median": 3934,
     "best": 408157,
     "worst": 1200,
-    "total": 1328618,
+    "total": 1328622,
     "er": 1.81,
     "below": 32
    }
@@ -2331,7 +2331,7 @@
     "median": 4253,
     "best": 408157,
     "worst": 1192,
-    "total": 2364863,
+    "total": 2364867,
     "er": 1.61,
     "below": 45
    },
@@ -2373,7 +2373,7 @@
     "median": 3991,
     "best": 238432,
     "worst": 1192,
-    "total": 1215464,
+    "total": 1215468,
     "er": 1.96,
     "below": 41
    },
@@ -2435,7 +2435,7 @@
     "median": 3787,
     "best": 238432,
     "worst": 1192,
-    "total": 1260079,
+    "total": 1260083,
     "er": 2.02,
     "below": 44
    },
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -81%",
-    "body": "7.4K views vs 40.1K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -86%",
+    "body": "5.6K views vs 41.1K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3462,6 +3462,14 @@
    "comments": 0,
    "shares": 0,
    "posts": 0
+  },
+  {
+   "date": "2026-12-18",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "posts": 0
   }
  ],
  "followers": [
@@ -3941,8 +3949,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "7.4K",
-   "sub": "-81% vs 7 hari sebelumnya"
+   "value": "5.6K",
+   "sub": "-86% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -3966,9 +3974,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-18 16:18 MYT",
+  "fetchedAt": "2026-12-18 16:49 MYT",
   "totals": {
-   "views": 6345486,
+   "views": 6345503,
    "likes": 109882,
    "replies": 7238,
    "reposts": 25281,
@@ -4760,7 +4768,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124147,
+    "views": 124149,
     "likes": 1758,
     "replies": 143,
     "reposts": 544,
@@ -5290,7 +5298,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703358,
+    "views": 703360,
     "likes": 17642,
     "replies": 430,
     "reposts": 5907,
@@ -5310,7 +5318,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603692,
+    "views": 603700,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5530,7 +5538,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177249,
+    "views": 177252,
     "likes": 1495,
     "replies": 455,
     "reposts": 123,
@@ -5640,7 +5648,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436335,
+    "views": 436337,
     "likes": 4761,
     "replies": 1084,
     "reposts": 150,
