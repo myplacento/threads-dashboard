@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-18 16:04 MYT",
+  "generatedAt": "2026-12-18 16:35 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6414681,
+  "views": 6414694,
   "likes": 110725,
   "comments": 7741,
   "shares": 26651,
@@ -1267,7 +1267,7 @@
    "content": "Nabi SAW angkat 2 jari dan letak rapat. Baginda cakap: saya dan orang yang menjaga anak yatim akan bersama di syurga macam ini. 🧵",
    "date": "2026-09-27",
    "time": "07:02",
-   "views": 4214,
+   "views": 4217,
    "likes": 28,
    "comments": 17,
    "shares": 5,
@@ -1527,11 +1527,11 @@
    "content": "1 lelaki tanya Nabi SAW siapa paling berhak dilayan baik. Baginda jawab \"ibu\" 3 kali. Kali keempat baru \"ayah\". Bukan kerana ayah kurang. 🧵",
    "date": "2026-09-25",
    "time": "07:02",
-   "views": 2900,
+   "views": 2903,
    "likes": 20,
    "comments": 17,
    "shares": 9,
-   "er": 1.59,
+   "er": 1.58,
    "url": "https://www.threads.com/@ustaz.basri/post/DdsBNZijlnS",
    "topComments": [],
    "items": 6,
@@ -1787,7 +1787,7 @@
    "content": "Seorang ayah ada 3 anak, dan dia campur nama semua anak supaya senada. Tetapi nama itu bukan sekadar panggilan.",
    "date": "2026-11-05",
    "time": "07:02",
-   "views": 2232,
+   "views": 2235,
    "likes": 9,
    "comments": 5,
    "shares": 1,
@@ -2319,7 +2319,7 @@
     "median": 3934,
     "best": 408157,
     "worst": 1200,
-    "total": 1328635,
+    "total": 1328644,
     "er": 1.81,
     "below": 32
    }
@@ -2328,10 +2328,10 @@
    {
     "label": "Bebenang 5-8 mesej",
     "n": 70,
-    "median": 4253,
+    "median": 4255,
     "best": 408157,
     "worst": 1192,
-    "total": 2364890,
+    "total": 2364899,
     "er": 1.61,
     "below": 45
    },
@@ -2373,7 +2373,7 @@
     "median": 3991,
     "best": 238432,
     "worst": 1192,
-    "total": 1215483,
+    "total": 1215489,
     "er": 1.96,
     "below": 41
    },
@@ -2383,7 +2383,7 @@
     "median": 2823,
     "best": 124118,
     "worst": 1411,
-    "total": 257188,
+    "total": 257191,
     "er": 1.59,
     "below": 7
    }
@@ -2425,7 +2425,7 @@
     "median": 4018,
     "best": 168630,
     "worst": 1570,
-    "total": 555253,
+    "total": 555256,
     "er": 1.51,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 3787,
     "best": 238432,
     "worst": 1192,
-    "total": 1260100,
+    "total": 1260106,
     "er": 2.02,
     "below": 44
    },
@@ -3465,7 +3465,7 @@
   },
   {
    "date": "2026-12-18",
-   "views": 480,
+   "views": 493,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3978,9 +3978,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-19 00:04 MYT",
+  "fetchedAt": "2026-12-19 00:36 MYT",
   "totals": {
-   "views": 6346048,
+   "views": 6346058,
    "likes": 109879,
    "replies": 7238,
    "reposts": 25282,
@@ -4642,7 +4642,7 @@
     "id": "18126941788905816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfhEc-SE5ru",
     "timestamp": "2026-11-09",
-    "views": 4390,
+    "views": 4391,
     "likes": 43,
     "replies": 5,
     "reposts": 9,
@@ -4722,7 +4722,7 @@
     "id": "18033520277875463",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfUMrDBCKQx",
     "timestamp": "2026-11-04",
-    "views": 168643,
+    "views": 168644,
     "likes": 3716,
     "replies": 95,
     "reposts": 608,
@@ -5122,7 +5122,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114301,
+    "views": 114302,
     "likes": 4540,
     "replies": 56,
     "reposts": 1051,
@@ -5322,7 +5322,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603824,
+    "views": 603830,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5582,7 +5582,7 @@
     "id": "18404133565092720",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcuRhhOCE88",
     "timestamp": "2026-08-31",
-    "views": 46788,
+    "views": 46789,
     "likes": 388,
     "replies": 102,
     "reposts": 63,
