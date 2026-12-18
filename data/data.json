@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-18 21:47 MYT",
+  "generatedAt": "2026-12-18 22:18 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6414798,
+  "views": 6414916,
   "likes": 110725,
   "comments": 7741,
   "shares": 26651,
@@ -313,7 +313,7 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 124118,
+   "views": 124180,
    "likes": 1758,
    "comments": 143,
    "shares": 589,
@@ -787,7 +787,7 @@
    "content": "Mak saya bidan 40 tahun. Dia pesan 1 benda sebelum anak saya lahir: \"Azan dulu, sebelum dunia bercakap dengan dia.\" Saya buat 3 kali. Yang saya ingat bukan bil hospital. 🧵",
    "date": "2026-09-28",
    "time": "18:02",
-   "views": 23868,
+   "views": 23870,
    "likes": 171,
    "comments": 7,
    "shares": 7,
@@ -807,7 +807,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20460,
+   "views": 20463,
    "likes": 218,
    "comments": 10,
    "shares": 79,
@@ -867,7 +867,7 @@
    "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
    "date": "2026-10-02",
    "time": "07:02",
-   "views": 18342,
+   "views": 18353,
    "likes": 259,
    "comments": 9,
    "shares": 82,
@@ -1087,7 +1087,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6380,
+   "views": 6382,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -1147,7 +1147,7 @@
    "content": "Bila kita balik kampung 2 kali setahun, ada 1 perkara berubah tanpa kita sedar. Kita jadi tetamu dalam rumah sendiri. 🧵",
    "date": "2026-11-24",
    "time": "07:02",
-   "views": 4951,
+   "views": 4953,
    "likes": 42,
    "comments": 8,
    "shares": 7,
@@ -1207,7 +1207,7 @@
    "content": "Al-Quran surah ke-2, ayat 233, sebut 1 larangan yang jarang dibaca sampai habis. Allah larang ibu disusahkan kerana anaknya. Bukan larang ibu menyusu.",
    "date": "2026-11-09",
    "time": "18:01",
-   "views": 4388,
+   "views": 4391,
    "likes": 43,
    "comments": 5,
    "shares": 9,
@@ -1567,7 +1567,7 @@
    "content": "Bayi 6 bulan menangis, dan seseorang kata dia manjakan ibu bapanya. Tapi menangis itu bukan taktik, ia bahasa.",
    "date": "2026-10-31",
    "time": "07:01",
-   "views": 2823,
+   "views": 2825,
    "likes": 52,
    "comments": 8,
    "shares": 14,
@@ -1807,7 +1807,7 @@
    "content": "Al-Quran rekod satu ayat seorang bapa: aku hanya mengadu kesusahan dan dukacitaku kepada Allah. Ayat 12:86. Tetapi ramai ibu berpantang tiada siapa untuk dia adukan.",
    "date": "2026-11-20",
    "time": "07:01",
-   "views": 2153,
+   "views": 2156,
    "likes": 42,
    "comments": 3,
    "shares": 6,
@@ -2007,7 +2007,7 @@
    "content": "Dalam 10 tahun, rumah yang kita balik setiap raya itu mungkin kosong. Ibu bapa kita makin perlahan, dan kita nampak tetapi tak sebut. 🧵",
    "date": "2026-11-22",
    "time": "07:02",
-   "views": 1546,
+   "views": 1549,
    "likes": 5,
    "comments": 6,
    "shares": 0,
@@ -2121,6 +2121,26 @@
    "pillar": "Sunnah/Dalil"
   },
   {
+   "id": "6b15358e276ce81500662671",
+   "zid": null,
+   "platformPostId": "18418418197088401",
+   "content": "Bila ibu bapa sudah tua, mereka masuk 1 fasa yang tak ada siapa ajar kita. Selepas 30 tahun mereka jaga kita, sekarang kita yang jaga mereka. 🧵",
+   "date": "2026-12-06",
+   "time": "18:01",
+   "views": 1416,
+   "likes": 23,
+   "comments": 6,
+   "shares": 2,
+   "er": 2.19,
+   "url": "https://www.threads.com/@ustaz.basri/post/Dgml2avHRjK",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Lain-lain",
+   "pillar": "Human/Lain"
+  },
+  {
    "id": "6ac629afe79589f575d86d71",
    "zid": "6ac2a31cf89d77e95597fc07",
    "platformPostId": "17892799299438761",
@@ -2141,33 +2161,13 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6b15358e276ce81500662671",
-   "zid": null,
-   "platformPostId": "18418418197088401",
-   "content": "Bila ibu bapa sudah tua, mereka masuk 1 fasa yang tak ada siapa ajar kita. Selepas 30 tahun mereka jaga kita, sekarang kita yang jaga mereka. 🧵",
-   "date": "2026-12-06",
-   "time": "18:01",
-   "views": 1411,
-   "likes": 23,
-   "comments": 6,
-   "shares": 2,
-   "er": 2.2,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dgml2avHRjK",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Lain-lain",
-   "pillar": "Human/Lain"
-  },
-  {
    "id": "6aedaeff2c5259a51301d537",
    "zid": null,
    "platformPostId": "18402353416207187",
    "content": "Al-Quran sebut arahan kepada anak dalam surah ke-17, ayat 24. Ia tidak suruh kita beri wang kepada ibu bapa. Ia suruh rendahkan sayap.",
    "date": "2026-11-06",
    "time": "18:02",
-   "views": 1407,
+   "views": 1409,
    "likes": 10,
    "comments": 2,
    "shares": 1,
@@ -2227,7 +2227,7 @@
    "content": "Al-Quran sebut ibu tanggung susah 2 kali dalam 1 ayat. Kemudian Allah letak doa anak untuk dia pada umur 40. Bukan 4, bukan 14.",
    "date": "2026-11-11",
    "time": "18:01",
-   "views": 1343,
+   "views": 1345,
    "likes": 12,
    "comments": 2,
    "shares": 6,
@@ -2309,7 +2309,7 @@
     "median": 4290,
     "best": 238446,
     "worst": 1192,
-    "total": 1414287,
+    "total": 1414301,
     "er": 1.64,
     "below": 33
    },
@@ -2319,7 +2319,7 @@
     "median": 3935,
     "best": 408157,
     "worst": 1200,
-    "total": 1328658,
+    "total": 1328746,
     "er": 1.81,
     "below": 32
    }
@@ -2331,7 +2331,7 @@
     "median": 4256,
     "best": 408157,
     "worst": 1192,
-    "total": 2364937,
+    "total": 2365024,
     "er": 1.61,
     "below": 45
    },
@@ -2341,7 +2341,7 @@
     "median": 2606,
     "best": 57387,
     "worst": 1269,
-    "total": 378008,
+    "total": 378023,
     "er": 1.98,
     "below": 20
    }
@@ -2363,7 +2363,7 @@
     "median": 7541,
     "best": 115716,
     "worst": 1200,
-    "total": 402034,
+    "total": 402039,
     "er": 1.5,
     "below": 10
    },
@@ -2373,17 +2373,17 @@
     "median": 3991,
     "best": 238446,
     "worst": 1192,
-    "total": 1215546,
+    "total": 1215569,
     "er": 1.96,
     "below": 41
    },
    {
     "label": "Lain-lain",
     "n": 9,
-    "median": 2823,
-    "best": 124118,
-    "worst": 1411,
-    "total": 257194,
+    "median": 2825,
+    "best": 124180,
+    "worst": 1416,
+    "total": 257268,
     "er": 1.59,
     "below": 7
    }
@@ -2392,10 +2392,10 @@
    {
     "label": "Story",
     "n": 13,
-    "median": 18342,
+    "median": 18353,
     "best": 408157,
     "worst": 1200,
-    "total": 723598,
+    "total": 723611,
     "er": 1.05,
     "below": 5
    },
@@ -2425,7 +2425,7 @@
     "median": 4018,
     "best": 168630,
     "worst": 1570,
-    "total": 555259,
+    "total": 555323,
     "er": 1.51,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 3787,
     "best": 238446,
     "worst": 1192,
-    "total": 1260166,
+    "total": 1260178,
     "er": 2.02,
     "below": 44
    },
@@ -2444,8 +2444,8 @@
     "n": 8,
     "median": 2442,
     "best": 26944,
-    "worst": 1411,
-    "total": 61653,
+    "worst": 1416,
+    "total": 61666,
     "er": 1.17,
     "below": 6
    }
@@ -2489,7 +2489,7 @@
    {
     "level": "bad",
     "title": "Nadi 7 hari turun -85%",
-    "body": "6.2K views vs 41.1K minggu sebelumnya."
+    "body": "6.3K views vs 41.1K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3465,7 +3465,7 @@
   },
   {
    "date": "2026-12-18",
-   "views": 597,
+   "views": 715,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3953,7 +3953,7 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "6.2K",
+   "value": "6.3K",
    "sub": "-85% vs 7 hari sebelumnya"
   },
   {
@@ -3978,9 +3978,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-19 05:47 MYT",
+  "fetchedAt": "2026-12-19 06:18 MYT",
   "totals": {
-   "views": 6346379,
+   "views": 6346400,
    "likes": 109877,
    "replies": 7238,
    "reposts": 25281,
@@ -4772,7 +4772,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124180,
+    "views": 124181,
     "likes": 1758,
     "replies": 143,
     "reposts": 544,
@@ -4782,7 +4782,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113760,
+    "views": 113761,
     "likes": 1779,
     "replies": 295,
     "reposts": 531,
@@ -4832,7 +4832,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238446,
+    "views": 238448,
     "likes": 3842,
     "replies": 183,
     "reposts": 869,
@@ -5162,7 +5162,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408168,
+    "views": 408170,
     "likes": 4456,
     "replies": 252,
     "reposts": 481,
@@ -5322,7 +5322,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 603972,
+    "views": 603986,
     "likes": 9741,
     "replies": 327,
     "reposts": 1742,
@@ -5542,7 +5542,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177342,
+    "views": 177343,
     "likes": 1495,
     "replies": 455,
     "reposts": 123,
