@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-20 05:31 MYT",
+  "generatedAt": "2026-12-20 06:02 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6416076,
+  "views": 6416087,
   "likes": 110725,
   "comments": 7741,
   "shares": 26652,
@@ -587,7 +587,7 @@
    "content": "Al-Quran sebut nafkah ikut kemampuan suami, bukan ikut permintaan isteri. Surah ke-65, ayat 7. Tetapi ada 1 bahagian yang jarang dibaca sampai habis.",
    "date": "2026-11-07",
    "time": "18:01",
-   "views": 51299,
+   "views": 51301,
    "likes": 875,
    "comments": 69,
    "shares": 146,
@@ -627,7 +627,7 @@
    "content": "Aisyah RA sebut, untuk anak lelaki 2 kambing, untuk anak perempuan 1 kambing. Hadis Abu Dawud 2836. Ramai tersalah faham maksud beza itu.",
    "date": "2026-11-10",
    "time": "18:01",
-   "views": 48408,
+   "views": 48411,
    "likes": 299,
    "comments": 13,
    "shares": 42,
@@ -1787,7 +1787,7 @@
    "content": "Saya urus uri 9 tahun, lebih 5,000 keluarga. Satu benda berulang pada bulan ke-8, dan ia bukan pasal bayi.",
    "date": "2026-11-02",
    "time": "18:01",
-   "views": 2134,
+   "views": 2135,
    "likes": 10,
    "comments": 6,
    "shares": 1,
@@ -2167,7 +2167,7 @@
    "content": "Al-Quran surah al-Isra' ayat 23 sebut satu perkara yang saya terlepas pandang bertahun. Bukan tentang solat. Bukan tentang sedekah. Tentang cara cakap dengan orang tua.",
    "date": "2026-12-01",
    "time": "18:03",
-   "views": 1374,
+   "views": 1375,
    "likes": 22,
    "comments": 8,
    "shares": 6,
@@ -2309,7 +2309,7 @@
     "median": 4152,
     "best": 238460,
     "worst": 1169,
-    "total": 1381535,
+    "total": 1381542,
     "er": 1.63,
     "below": 34
    },
@@ -2331,7 +2331,7 @@
     "median": 4149,
     "best": 408173,
     "worst": 1169,
-    "total": 2367637,
+    "total": 2367639,
     "er": 1.59,
     "below": 47
    },
@@ -2341,7 +2341,7 @@
     "median": 2531,
     "best": 54904,
     "worst": 1274,
-    "total": 286612,
+    "total": 286617,
     "er": 2.04,
     "below": 20
    }
@@ -2353,7 +2353,7 @@
     "median": 6998,
     "best": 408173,
     "worst": 1451,
-    "total": 834116,
+    "total": 834117,
     "er": 1.07,
     "below": 7
    },
@@ -2373,7 +2373,7 @@
     "median": 3790,
     "best": 238460,
     "worst": 1194,
-    "total": 1158388,
+    "total": 1158394,
     "er": 1.97,
     "below": 41
    },
@@ -2425,7 +2425,7 @@
     "median": 4020,
     "best": 168645,
     "worst": 1572,
-    "total": 555412,
+    "total": 555413,
     "er": 1.5,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 3475,
     "best": 238460,
     "worst": 1169,
-    "total": 1204166,
+    "total": 1204172,
     "er": 2.02,
     "below": 45
    },
@@ -3473,7 +3473,7 @@
   },
   {
    "date": "2026-12-19",
-   "views": 710,
+   "views": 721,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -3990,9 +3990,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-20 13:31 MYT",
+  "fetchedAt": "2026-12-20 14:02 MYT",
   "totals": {
-   "views": 6347642,
+   "views": 6347654,
    "likes": 109870,
    "replies": 7238,
    "reposts": 25284,
@@ -4784,7 +4784,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124250,
+    "views": 124256,
     "likes": 1758,
     "replies": 143,
     "reposts": 544,
@@ -5134,7 +5134,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114359,
+    "views": 114361,
     "likes": 4540,
     "replies": 56,
     "reposts": 1052,
@@ -5334,7 +5334,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 604527,
+    "views": 604530,
     "likes": 9741,
     "replies": 327,
     "reposts": 1743,
@@ -5724,7 +5724,7 @@
     "id": "18623495074011911",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcdZ5FPESzR",
     "timestamp": "2026-08-25",
-    "views": 178777,
+    "views": 178778,
     "likes": 3746,
     "replies": 336,
     "reposts": 1194,
