@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-20 07:35 MYT",
+  "generatedAt": "2026-12-20 08:06 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -559,26 +559,6 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Petikan rakyat",
    "pillar": "Story"
-  },
-  {
-   "id": "6ab078d690094c83f8c189a0",
-   "zid": "6aae559d7f2a5b1bfa528b2e",
-   "platformPostId": "18114071980816957",
-   "content": "Ibn Qayyim tulis 700 tahun lalu: kebanyakan kerosakan anak datang dari ibu bapa. Bukan dari telefon. Bukan dari kawan dia. 🧵",
-   "date": "2026-09-21",
-   "time": "07:02",
-   "views": 54904,
-   "likes": 2263,
-   "comments": 90,
-   "shares": 584,
-   "er": 5.35,
-   "url": "https://www.threads.com/@ustaz.basri/post/Ddht_omDGWW",
-   "topComments": [],
-   "items": 1,
-   "slot": "07:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
   },
   {
    "id": "6aeef73ba5334af83f1baaf9",
@@ -1197,26 +1177,6 @@
    "items": 6,
    "slot": "18:01",
    "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6aafb45812ff3e030af75b7f",
-   "zid": "6aae559c7f2a5b1bfa528abd",
-   "platformPostId": "18116627740950082",
-   "content": "Al-Quran sebut jaga keluarga dari api. Bukan jaga duit. Bukan jaga nama. Ayat 66:6, 1,400 tahun lepas. 🧵",
-   "date": "2026-09-20",
-   "time": "18:02",
-   "views": 4285,
-   "likes": 71,
-   "comments": 10,
-   "shares": 22,
-   "er": 2.4,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdgUubrEblJ",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
   },
@@ -2299,28 +2259,68 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Petikan rakyat",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6af055446485be83290903f0",
+   "zid": null,
+   "platformPostId": "18193254622404133",
+   "content": "Al-Quran sebut madu dalam surah ke-16, An-Nahl. Saya jual madu, 9 tahun urus uri. Ayat paling penting yang saya beritahu pembeli bukan pasal khasiat.",
+   "date": "2026-11-08",
+   "time": "18:01",
+   "views": 1162,
+   "likes": 10,
+   "comments": 4,
+   "shares": 0,
+   "er": 1.2,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfefkqKkT0B",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6b193a7734ffdadf9b383e83",
+   "zid": null,
+   "platformPostId": "18108928205636664",
+   "content": "Al-Quran sebut Allah sentiasa dekat dan perkenankan doa orang yang berdoa. Ayat 2:186. Tetapi ada malam kita berdoa dan rasa tiada siapa dengar.",
+   "date": "2026-12-09",
+   "time": "18:01",
+   "views": 1148,
+   "likes": 20,
+   "comments": 2,
+   "shares": 2,
+   "er": 2.09,
+   "url": "https://www.threads.com/@ustaz.basri/post/DguUTrUnT8z",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
   "slots": [
    {
     "label": "18:01",
-    "n": 52,
-    "median": 4152,
+    "n": 53,
+    "median": 3994,
     "best": 238460,
-    "worst": 1169,
-    "total": 1381566,
-    "er": 1.63,
-    "below": 34
+    "worst": 1148,
+    "total": 1379591,
+    "er": 1.62,
+    "below": 35
    },
    {
     "label": "07:01",
-    "n": 48,
-    "median": 3484,
+    "n": 47,
+    "median": 3163,
     "best": 408203,
     "worst": 1175,
-    "total": 1272779,
-    "er": 1.81,
+    "total": 1217875,
+    "er": 1.73,
     "below": 33
    }
   ],
@@ -2338,12 +2338,12 @@
    {
     "label": "Post tunggal",
     "n": 28,
-    "median": 2531,
-    "best": 54904,
-    "worst": 1274,
-    "total": 286617,
-    "er": 2.04,
-    "below": 20
+    "median": 2231,
+    "best": 51301,
+    "worst": 1148,
+    "total": 229738,
+    "er": 1.88,
+    "below": 21
    }
   ],
   "hooks": [
@@ -2370,12 +2370,12 @@
    {
     "label": "Dalil / Nabi",
     "n": 58,
-    "median": 3790,
+    "median": 3264,
     "best": 238460,
-    "worst": 1194,
-    "total": 1158433,
-    "er": 1.97,
-    "below": 41
+    "worst": 1148,
+    "total": 1101554,
+    "er": 1.89,
+    "below": 42
    },
    {
     "label": "Lain-lain",
@@ -2432,12 +2432,12 @@
    {
     "label": "Sunnah/Dalil",
     "n": 62,
-    "median": 3476,
+    "median": 3148,
     "best": 238460,
-    "worst": 1169,
-    "total": 1204211,
-    "er": 2.02,
-    "below": 45
+    "worst": 1148,
+    "total": 1147332,
+    "er": 1.95,
+    "below": 46
    },
    {
     "label": "Human/Lain",
@@ -2479,12 +2479,12 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 2.5K (28 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 2.2K (28 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 4.2K · terbaik 238.5K · 52 post. Letak kandungan paling kuat di sini."
+    "body": "Median 4.0K · terbaik 238.5K · 53 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
@@ -3990,9 +3990,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-20 15:35 MYT",
+  "fetchedAt": "2026-12-20 16:06 MYT",
   "totals": {
-   "views": 6347694,
+   "views": 6347706,
    "likes": 109869,
    "replies": 7238,
    "reposts": 25284,
@@ -5134,7 +5134,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114362,
+    "views": 114363,
     "likes": 4540,
     "replies": 56,
     "reposts": 1052,
@@ -5314,7 +5314,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703511,
+    "views": 703512,
     "likes": 17638,
     "replies": 430,
     "reposts": 5905,
@@ -5334,7 +5334,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 604547,
+    "views": 604555,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5564,7 +5564,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 235343,
+    "views": 235345,
     "likes": 4083,
     "replies": 1096,
     "reposts": 1737,
