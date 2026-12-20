@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21 01:14 MYT",
+  "generatedAt": "2026-12-21 01:45 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6417252,
+  "views": 6417253,
   "likes": 110725,
   "comments": 7741,
   "shares": 26654,
@@ -1827,7 +1827,7 @@
    "content": "10 tahun Anas bin Malik khidmat dengan Nabi SAW. Sepanjang 10 tahun itu, baginda tak pernah sekali pun berkata \"ah\" kepadanya (Bukhari 6038). 🧵",
    "date": "2026-10-08",
    "time": "07:02",
-   "views": 1860,
+   "views": 1861,
    "likes": 25,
    "comments": 5,
    "shares": 1,
@@ -2319,7 +2319,7 @@
     "median": 3164,
     "best": 408203,
     "worst": 1175,
-    "total": 1218016,
+    "total": 1218017,
     "er": 1.73,
     "below": 33
    }
@@ -2331,7 +2331,7 @@
     "median": 4149,
     "best": 408203,
     "worst": 1170,
-    "total": 2367945,
+    "total": 2367946,
     "er": 1.59,
     "below": 47
    },
@@ -2373,7 +2373,7 @@
     "median": 3265,
     "best": 238474,
     "worst": 1150,
-    "total": 1101692,
+    "total": 1101693,
     "er": 1.89,
     "below": 42
    },
@@ -2435,7 +2435,7 @@
     "median": 3149,
     "best": 238474,
     "worst": 1150,
-    "total": 1147470,
+    "total": 1147471,
     "er": 1.94,
     "below": 46
    },
@@ -3481,7 +3481,7 @@
   },
   {
    "date": "2026-12-20",
-   "views": 949,
+   "views": 950,
    "likes": 0,
    "comments": 0,
    "shares": 1,
@@ -4002,9 +4002,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-21 09:14 MYT",
+  "fetchedAt": "2026-12-21 09:45 MYT",
   "totals": {
-   "views": 6348970,
+   "views": 6348994,
    "likes": 109865,
    "replies": 7238,
    "reposts": 25282,
@@ -4256,7 +4256,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177273,
+    "views": 177274,
     "likes": 2681,
     "replies": 143,
     "reposts": 631,
@@ -4306,7 +4306,7 @@
     "id": "18114505271337478",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgGg7s-COcV",
     "timestamp": "2026-11-23",
-    "views": 4958,
+    "views": 4959,
     "likes": 42,
     "replies": 8,
     "reposts": 5,
@@ -5146,7 +5146,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114408,
+    "views": 114410,
     "likes": 4540,
     "replies": 56,
     "reposts": 1053,
@@ -5186,7 +5186,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408235,
+    "views": 408237,
     "likes": 4456,
     "replies": 252,
     "reposts": 482,
@@ -5206,7 +5206,7 @@
     "id": "18633169309058399",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Ddm3lKggp9O",
     "timestamp": "2026-09-22",
-    "views": 89133,
+    "views": 89134,
     "likes": 569,
     "replies": 114,
     "reposts": 174,
@@ -5326,7 +5326,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703575,
+    "views": 703576,
     "likes": 17637,
     "replies": 430,
     "reposts": 5904,
@@ -5346,7 +5346,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 605083,
+    "views": 605096,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5576,7 +5576,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 235399,
+    "views": 235401,
     "likes": 4083,
     "replies": 1096,
     "reposts": 1737,
@@ -5646,7 +5646,7 @@
     "id": "18093135551561290",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcijWpPgruo",
     "timestamp": "2026-08-27",
-    "views": 9164,
+    "views": 9165,
     "likes": 62,
     "replies": 6,
     "reposts": 12,
