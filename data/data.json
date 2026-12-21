@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21 07:58 MYT",
+  "generatedAt": "2026-12-21 08:29 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -921,26 +921,6 @@
    "pillar": "Myth-busting"
   },
   {
-   "id": "6ab111ef8dc1542d8a621b7c",
-   "zid": "6aae559f7f2a5b1bfa528b7f",
-   "platformPostId": "17874029841582462",
-   "content": "1 lelaki bawa anaknya yang baru lahir kepada Nabi SAW. Baginda buat 3 benda. 1,400 tahun lepas, dan semua 3 tak perlu duit. 🧵",
-   "date": "2026-09-21",
-   "time": "18:02",
-   "views": 10768,
-   "likes": 135,
-   "comments": 15,
-   "shares": 22,
-   "er": 1.6,
-   "url": "https://www.threads.com/@ustaz.basri/post/Ddi5hx0Djdc",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
    "id": "6ace04da5ece3c4471e8a242",
    "zid": "6ac9f2d9fcdba5dc4f4f4241",
    "platformPostId": "17872538982649551",
@@ -1059,26 +1039,6 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6ab1c0e528b82551a4eb01dd",
-   "zid": "6aae55a17f2a5b1bfa528bf7",
-   "platformPostId": "17961842745197169",
-   "content": "\"Budak kecik, biasalah tu.\" Anak sulung saya tinggal 6 bulan dalam NICU. Lubang jantung, air dalam otak, paru-paru lemah. 6 bulan bukan biasa. 🧵",
-   "date": "2026-09-22",
-   "time": "07:02",
-   "views": 5674,
-   "likes": 56,
-   "comments": 22,
-   "shares": 10,
-   "er": 1.55,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdkSyu9DW6O",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Petikan rakyat",
-   "pillar": "Myth-busting"
   },
   {
    "id": "6b04c7f58cdc6edeee9547a8",
@@ -2299,6 +2259,46 @@
    "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6af5a242fe49b088ecbe031f",
+   "zid": null,
+   "platformPostId": "18126968510472548",
+   "content": "Hadis Muslim 2028 sebut Nabi bernafas 3 kali di luar bekas minum. Di meja makan kita ada 1 gelas yang boleh ajar anak tanpa ceramah.",
+   "date": "2026-11-12",
+   "time": "18:01",
+   "views": 1135,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "er": 0.79,
+   "url": "https://www.threads.com/@ustaz.basri/post/Dfoy0Dbk6wg",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6aff8a2bbda9557bce7cae95",
+   "zid": "6afdf5ec4ec216c333abf26f",
+   "platformPostId": "18111187199342125",
+   "content": "Al-Quran rekod 1 ayat seorang bapa: \"Aku hanya mengadu kesusahan dan dukacitaku kepada Allah.\" Ayat 12:86, surah Yusuf. Bapa pun boleh adu. Tetapi ramai ibu berpantang duduk seorang, tiada siapa untuk dia adukan.",
+   "date": "2026-11-20",
+   "time": "07:02",
+   "views": 1018,
+   "likes": 16,
+   "comments": 6,
+   "shares": 3,
+   "er": 2.46,
+   "url": "https://www.threads.com/@ustaz.basri/post/Df8NvYGAASc",
+   "topComments": [],
+   "items": 7,
+   "slot": "07:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2306,21 +2306,21 @@
    {
     "label": "18:01",
     "n": 53,
-    "median": 3994,
+    "median": 3587,
     "best": 238474,
-    "worst": 1150,
-    "total": 1379733,
-    "er": 1.62,
-    "below": 35
+    "worst": 1135,
+    "total": 1370100,
+    "er": 1.6,
+    "below": 36
    },
    {
     "label": "07:01",
     "n": 47,
-    "median": 3164,
+    "median": 3135,
     "best": 408203,
-    "worst": 1177,
-    "total": 1218027,
-    "er": 1.73,
+    "worst": 1018,
+    "total": 1213371,
+    "er": 1.75,
     "below": 33
    }
   ],
@@ -2328,22 +2328,22 @@
    {
     "label": "Bebenang 5-8 mesej",
     "n": 72,
-    "median": 4149,
+    "median": 4075,
     "best": 408203,
-    "worst": 1170,
-    "total": 2367964,
-    "er": 1.59,
+    "worst": 1018,
+    "total": 2363308,
+    "er": 1.6,
     "below": 47
    },
    {
     "label": "Post tunggal",
     "n": 28,
-    "median": 2233,
+    "median": 2042,
     "best": 51305,
-    "worst": 1150,
-    "total": 229796,
-    "er": 1.88,
-    "below": 21
+    "worst": 1135,
+    "total": 220163,
+    "er": 1.85,
+    "below": 22
    }
   ],
   "hooks": [
@@ -2359,23 +2359,23 @@
    },
    {
     "label": "Petikan rakyat",
-    "n": 19,
-    "median": 5674,
+    "n": 18,
+    "median": 6741,
     "best": 115721,
     "worst": 1170,
-    "total": 403269,
+    "total": 397595,
     "er": 1.46,
-    "below": 11
+    "below": 10
    },
    {
     "label": "Dalil / Nabi",
-    "n": 58,
-    "median": 3265,
+    "n": 59,
+    "median": 3135,
     "best": 238474,
-    "worst": 1150,
-    "total": 1101707,
+    "worst": 1018,
+    "total": 1093092,
     "er": 1.89,
-    "below": 42
+    "below": 44
    },
    {
     "label": "Lain-lain",
@@ -2401,13 +2401,13 @@
    },
    {
     "label": "Myth-busting",
-    "n": 5,
-    "median": 5674,
+    "n": 4,
+    "median": 7056,
     "best": 115721,
     "worst": 2696,
-    "total": 138204,
-    "er": 1.23,
-    "below": 3
+    "total": 132530,
+    "er": 1.15,
+    "below": 2
    },
    {
     "label": "Sunnah x Sains",
@@ -2431,13 +2431,13 @@
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 62,
-    "median": 3149,
+    "n": 63,
+    "median": 3042,
     "best": 238474,
-    "worst": 1150,
-    "total": 1147485,
+    "worst": 1018,
+    "total": 1138870,
     "er": 1.94,
-    "below": 46
+    "below": 48
    },
    {
     "label": "Human/Lain",
@@ -2479,12 +2479,12 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 2.2K (28 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 2.0K (28 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 4.0K · terbaik 238.5K · 53 post. Letak kandungan paling kuat di sini."
+    "body": "Median 3.6K · terbaik 238.5K · 53 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
@@ -4002,9 +4002,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-21 15:58 MYT",
+  "fetchedAt": "2026-12-21 16:29 MYT",
   "totals": {
-   "views": 6349164,
+   "views": 6349191,
    "likes": 109865,
    "replies": 7238,
    "reposts": 25281,
@@ -4256,7 +4256,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177288,
+    "views": 177293,
     "likes": 2681,
     "replies": 143,
     "reposts": 631,
@@ -5146,7 +5146,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114421,
+    "views": 114425,
     "likes": 4540,
     "replies": 56,
     "reposts": 1053,
@@ -5326,7 +5326,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703586,
+    "views": 703590,
     "likes": 17637,
     "replies": 430,
     "reposts": 5904,
@@ -5346,7 +5346,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 605175,
+    "views": 605181,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5566,7 +5566,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177617,
+    "views": 177621,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
@@ -5576,7 +5576,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 235411,
+    "views": 235415,
     "likes": 4083,
     "replies": 1096,
     "reposts": 1737,
