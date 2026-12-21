@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22 07:18 MYT",
+  "generatedAt": "2026-12-22 07:49 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6418699,
+  "views": 6418708,
   "likes": 110725,
   "comments": 7741,
   "shares": 26655,
@@ -370,7 +370,7 @@
    "content": "\"Anak lelaki jangan dipeluk sangat. Nanti lembut.\" Ayat ni campur 2 benda berbeza: lembut dan lemah. 🧵",
    "date": "2026-09-28",
    "time": "07:02",
-   "views": 115721,
+   "views": 115722,
    "likes": 697,
    "comments": 48,
    "shares": 154,
@@ -567,7 +567,7 @@
    "content": "Al-Quran sebut nafkah ikut kemampuan suami, bukan ikut permintaan isteri. Surah ke-65, ayat 7. Tetapi ada 1 bahagian yang jarang dibaca sampai habis.",
    "date": "2026-11-07",
    "time": "18:01",
-   "views": 51305,
+   "views": 51307,
    "likes": 875,
    "comments": 69,
    "shares": 146,
@@ -2309,7 +2309,7 @@
     "median": 3591,
     "best": 238495,
     "worst": 1135,
-    "total": 1370312,
+    "total": 1370314,
     "er": 1.6,
     "below": 36
    },
@@ -2319,7 +2319,7 @@
     "median": 3136,
     "best": 408240,
     "worst": 1018,
-    "total": 1213589,
+    "total": 1213590,
     "er": 1.75,
     "below": 33
    }
@@ -2331,7 +2331,7 @@
     "median": 4076,
     "best": 408240,
     "worst": 1018,
-    "total": 2363692,
+    "total": 2363693,
     "er": 1.6,
     "below": 47
    },
@@ -2339,9 +2339,9 @@
     "label": "Post tunggal",
     "n": 28,
     "median": 2044,
-    "best": 51305,
+    "best": 51307,
     "worst": 1135,
-    "total": 220209,
+    "total": 220211,
     "er": 1.84,
     "below": 22
    }
@@ -2361,9 +2361,9 @@
     "label": "Petikan rakyat",
     "n": 18,
     "median": 6742,
-    "best": 115721,
+    "best": 115722,
     "worst": 1171,
-    "total": 397622,
+    "total": 397623,
     "er": 1.46,
     "below": 10
    },
@@ -2373,7 +2373,7 @@
     "median": 3136,
     "best": 238495,
     "worst": 1018,
-    "total": 1093338,
+    "total": 1093340,
     "er": 1.89,
     "below": 44
    },
@@ -2403,9 +2403,9 @@
     "label": "Myth-busting",
     "n": 4,
     "median": 7057,
-    "best": 115721,
+    "best": 115722,
     "worst": 2696,
-    "total": 132531,
+    "total": 132532,
     "er": 1.15,
     "below": 2
    },
@@ -2435,7 +2435,7 @@
     "median": 3044,
     "best": 238495,
     "worst": 1018,
-    "total": 1139120,
+    "total": 1139122,
     "er": 1.94,
     "below": 48
    },
@@ -3489,7 +3489,7 @@
   },
   {
    "date": "2026-12-21",
-   "views": 1404,
+   "views": 1413,
    "likes": 0,
    "comments": 0,
    "shares": 1,
@@ -4014,9 +4014,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-22 15:18 MYT",
+  "fetchedAt": "2026-12-22 15:49 MYT",
   "totals": {
-   "views": 6350274,
+   "views": 6350286,
    "likes": 109863,
    "replies": 7237,
    "reposts": 25280,
@@ -5358,7 +5358,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 605639,
+    "views": 605645,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5488,7 +5488,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242341,
+    "views": 242342,
     "likes": 3118,
     "replies": 95,
     "reposts": 759,
@@ -5528,7 +5528,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391701,
+    "views": 391702,
     "likes": 13075,
     "replies": 178,
     "reposts": 2596,
@@ -5578,7 +5578,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177786,
+    "views": 177790,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
