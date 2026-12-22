@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22 09:22 MYT",
+  "generatedAt": "2026-12-22 09:53 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6418708,
+  "views": 6418976,
   "likes": 110725,
   "comments": 7741,
   "shares": 26655,
@@ -85,7 +85,7 @@
    "content": "Mak saya bidan 40 tahun. Dia cakap 1 benda yang dia paling tak sanggup tengok selesai bersalin: uri. Bahagian badan anak kita yang pertama keluar, dan yang pertama orang lupa. 🧵",
    "date": "2026-09-24",
    "time": "07:02",
-   "views": 408240,
+   "views": 408261,
    "likes": 4456,
    "comments": 252,
    "shares": 489,
@@ -256,8 +256,8 @@
    "content": "Saya urus uri 9 tahun, lebih 5,000 keluarga. Bila saya tanya ibu menyusu apa dia perlu, jawapannya sama. Tidur, bukan susu.",
    "date": "2026-11-04",
    "time": "18:03",
-   "views": 168682,
-   "likes": 3716,
+   "views": 168686,
+   "likes": 3715,
    "comments": 95,
    "shares": 626,
    "er": 2.63,
@@ -427,7 +427,7 @@
    "content": "Al-Quran sebut ibu mengandung dengan \"lemah bertambah lemah\". Bukan 1 kali lemah. Lemah yang berulang. Ayat 31:14. 🧵",
    "date": "2026-09-26",
    "time": "07:02",
-   "views": 114425,
+   "views": 114461,
    "likes": 4540,
    "comments": 56,
    "shares": 1083,
@@ -647,7 +647,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31222,
+   "views": 31224,
    "likes": 270,
    "comments": 23,
    "shares": 40,
@@ -2309,7 +2309,7 @@
     "median": 3591,
     "best": 238495,
     "worst": 1135,
-    "total": 1370314,
+    "total": 1370320,
     "er": 1.6,
     "below": 36
    },
@@ -2317,9 +2317,9 @@
     "label": "07:01",
     "n": 47,
     "median": 2930,
-    "best": 408240,
+    "best": 408261,
     "worst": 1014,
-    "total": 1125470,
+    "total": 1125527,
     "er": 1.76,
     "below": 34
    }
@@ -2329,9 +2329,9 @@
     "label": "Bebenang 5-8 mesej",
     "n": 71,
     "median": 4070,
-    "best": 408240,
+    "best": 408261,
     "worst": 1018,
-    "total": 2274559,
+    "total": 2274622,
     "er": 1.61,
     "below": 47
    },
@@ -2351,9 +2351,9 @@
     "label": "Kisah diri",
     "n": 13,
     "median": 7001,
-    "best": 408240,
+    "best": 408261,
     "worst": 1452,
-    "total": 834261,
+    "total": 834286,
     "er": 1.07,
     "below": 7
    },
@@ -2373,7 +2373,7 @@
     "median": 3044,
     "best": 238495,
     "worst": 1014,
-    "total": 1005220,
+    "total": 1005258,
     "er": 1.9,
     "below": 45
    },
@@ -2393,9 +2393,9 @@
     "label": "Story",
     "n": 12,
     "median": 16082,
-    "best": 408240,
+    "best": 408261,
     "worst": 1200,
-    "total": 689653,
+    "total": 689674,
     "er": 1.02,
     "below": 5
    },
@@ -2423,9 +2423,9 @@
     "label": "N-Tesis",
     "n": 11,
     "median": 4023,
-    "best": 168682,
+    "best": 168686,
     "worst": 1573,
-    "total": 555622,
+    "total": 555626,
     "er": 1.5,
     "below": 6
    },
@@ -2435,7 +2435,7 @@
     "median": 2930,
     "best": 238495,
     "worst": 1014,
-    "total": 1051002,
+    "total": 1051040,
     "er": 1.95,
     "below": 49
    },
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -76%",
-    "body": "7.7K views vs 31.4K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -61%",
+    "body": "6.9K views vs 18.0K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3494,6 +3494,14 @@
    "comments": 0,
    "shares": 1,
    "posts": 0
+  },
+  {
+   "date": "2026-12-22",
+   "views": 268,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "posts": 0
   }
  ],
  "followers": [
@@ -3989,12 +3997,12 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "7.7K",
-   "sub": "-76% vs 7 hari sebelumnya"
+   "value": "6.9K",
+   "sub": "-61% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
-   "value": "408.2K",
+   "value": "408.3K",
    "sub": "Mak saya bidan 40 tahun. Dia cakap 1 benda yang dia paling t…"
   },
   {
@@ -4014,9 +4022,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-22 17:22 MYT",
+  "fetchedAt": "2026-12-22 17:54 MYT",
   "totals": {
-   "views": 6350338,
+   "views": 6350355,
    "likes": 109863,
    "replies": 7237,
    "reposts": 25280,
@@ -5158,7 +5166,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114461,
+    "views": 114462,
     "likes": 4540,
     "replies": 56,
     "reposts": 1053,
@@ -5198,7 +5206,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408260,
+    "views": 408261,
     "likes": 4456,
     "replies": 252,
     "reposts": 482,
@@ -5358,7 +5366,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 605657,
+    "views": 605666,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5578,7 +5586,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 177801,
+    "views": 177803,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
@@ -5588,7 +5596,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 235443,
+    "views": 235447,
     "likes": 4083,
     "replies": 1096,
     "reposts": 1737,
