@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-24 09:32 MYT",
+  "generatedAt": "2026-12-24 10:04 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6420793,
+  "views": 6420807,
   "likes": 110725,
   "comments": 7741,
   "shares": 26656,
@@ -313,7 +313,7 @@
    "content": "\"Anak lelaki jangan dipeluk sangat. Nanti lembut.\" Ayat ni campur 2 benda berbeza: lembut dan lemah. 🧵",
    "date": "2026-09-28",
    "time": "07:02",
-   "views": 115726,
+   "views": 115730,
    "likes": 697,
    "comments": 48,
    "shares": 154,
@@ -527,7 +527,7 @@
    "content": "Al-Quran sebut nafkah ikut kemampuan suami, bukan ikut permintaan isteri. Surah ke-65, ayat 7. Tetapi ada 1 bahagian yang jarang dibaca sampai habis.",
    "date": "2026-11-07",
    "time": "18:01",
-   "views": 51313,
+   "views": 51314,
    "likes": 875,
    "comments": 69,
    "shares": 146,
@@ -567,7 +567,7 @@
    "content": "Aisyah RA sebut, untuk anak lelaki 2 kambing, untuk anak perempuan 1 kambing. Hadis Abu Dawud 2836. Ramai tersalah faham maksud beza itu.",
    "date": "2026-11-10",
    "time": "18:01",
-   "views": 48416,
+   "views": 48417,
    "likes": 299,
    "comments": 13,
    "shares": 42,
@@ -2309,7 +2309,7 @@
     "median": 3366,
     "best": 238518,
     "worst": 956,
-    "total": 1367060,
+    "total": 1367062,
     "er": 1.62,
     "below": 36
    },
@@ -2319,7 +2319,7 @@
     "median": 2826,
     "best": 124482,
     "worst": 955,
-    "total": 716510,
+    "total": 716514,
     "er": 1.79,
     "below": 35
    }
@@ -2331,7 +2331,7 @@
     "median": 4072,
     "best": 238518,
     "worst": 955,
-    "total": 1860376,
+    "total": 1860380,
     "er": 1.65,
     "below": 46
    },
@@ -2339,9 +2339,9 @@
     "label": "Post tunggal",
     "n": 31,
     "median": 1872,
-    "best": 51313,
+    "best": 51314,
     "worst": 956,
-    "total": 223194,
+    "total": 223196,
     "er": 1.8,
     "below": 25
    }
@@ -2351,9 +2351,9 @@
     "label": "Petikan rakyat",
     "n": 18,
     "median": 6743,
-    "best": 115726,
+    "best": 115730,
     "worst": 979,
-    "total": 397200,
+    "total": 397204,
     "er": 1.48,
     "below": 10
    },
@@ -2373,7 +2373,7 @@
     "median": 2907,
     "best": 238518,
     "worst": 955,
-    "total": 1001460,
+    "total": 1001462,
     "er": 1.92,
     "below": 46
    },
@@ -2423,9 +2423,9 @@
     "label": "Myth-busting",
     "n": 5,
     "median": 2978,
-    "best": 115726,
+    "best": 115730,
     "worst": 979,
-    "total": 133515,
+    "total": 133519,
     "er": 1.19,
     "below": 3
    },
@@ -2435,7 +2435,7 @@
     "median": 2885,
     "best": 238518,
     "worst": 955,
-    "total": 1045804,
+    "total": 1045806,
     "er": 1.98,
     "below": 49
    },
@@ -3513,7 +3513,7 @@
   },
   {
    "date": "2026-12-24",
-   "views": 0,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4046,9 +4046,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-24 17:33 MYT",
+  "fetchedAt": "2026-12-24 18:04 MYT",
   "totals": {
-   "views": 6352249,
+   "views": 6352262,
    "likes": 109851,
    "replies": 7235,
    "reposts": 25280,
@@ -5370,7 +5370,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703827,
+    "views": 703830,
     "likes": 17636,
     "replies": 430,
     "reposts": 5904,
@@ -5390,7 +5390,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 606371,
+    "views": 606376,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5610,7 +5610,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178175,
+    "views": 178180,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
