@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-24 07:59 MYT",
+  "generatedAt": "2026-12-24 08:30 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -1181,26 +1181,6 @@
    "pillar": "N-Tesis"
   },
   {
-   "id": "6ab5000c615c37cd18ccae15",
-   "zid": "6ab249a637b61185f12ab492",
-   "platformPostId": "18124437394806982",
-   "content": "Nabi SAW suruh 1 sahabat minum madu 3 kali untuk perut saudaranya, dan 3 kali itu rasa macam tak jadi. Kali ke-4 baru baik. Tapi kita jarang sebut ia untuk 1 golongan ini: ibu yang tengah berpantang. 🧵",
-   "date": "2026-09-24",
-   "time": "18:01",
-   "views": 3994,
-   "likes": 16,
-   "comments": 8,
-   "shares": 8,
-   "er": 0.8,
-   "url": "https://www.threads.com/@ustaz.basri/post/Ddqn5hYiAGI",
-   "topComments": [],
-   "items": 6,
-   "slot": "18:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
    "id": "6ae926673166079f3fb12505",
    "zid": "6ae31d8f327a8272363fb49c",
    "platformPostId": "18178329181445921",
@@ -1357,26 +1337,6 @@
    "items": 1,
    "slot": "07:01",
    "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6ab5aebf9a217cdec2a498b0",
-   "zid": "6ab249a7bbdbed64ee44e27d",
-   "platformPostId": "18436636288176998",
-   "content": "1 lelaki tanya Nabi SAW siapa paling berhak dilayan baik. Baginda jawab \"ibu\" 3 kali. Kali keempat baru \"ayah\". Bukan kerana ayah kurang. 🧵",
-   "date": "2026-09-25",
-   "time": "07:02",
-   "views": 2903,
-   "likes": 20,
-   "comments": 17,
-   "shares": 9,
-   "er": 1.58,
-   "url": "https://www.threads.com/@ustaz.basri/post/DdsBNZijlnS",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
   },
@@ -2281,6 +2241,46 @@
    "pillar": "Myth-busting"
   },
   {
+   "id": "6af10443d74fe3f2dd2b4a57",
+   "zid": null,
+   "platformPostId": "17974775550197902",
+   "content": "Nabi SAW kata, setiap kamu gembala dan setiap kamu akan ditanya tentang gembalaannya. Bukhari 893. Hadis ini selalu dipakai pada ibu. Jarang pada ayah yang duduk rumah.",
+   "date": "2026-11-09",
+   "time": "07:01",
+   "views": 963,
+   "likes": 10,
+   "comments": 2,
+   "shares": 1,
+   "er": 1.35,
+   "url": "https://www.threads.com/@ustaz.basri/post/Dff4583k6DO",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6afc35cf5c49e1dccb3ef139",
+   "zid": null,
+   "platformPostId": "18122569273965396",
+   "content": "Nabi SAW kata, urusan orang beriman semuanya baik. Kalau senang dia syukur, kalau susah dia sabar. Hadis Muslim 2999. Bunyinya mudah bila dibaca.",
+   "date": "2026-11-17",
+   "time": "18:01",
+   "views": 956,
+   "likes": 13,
+   "comments": 2,
+   "shares": 0,
+   "er": 1.57,
+   "url": "https://www.threads.com/@ustaz.basri/post/Df1qz-ME-ZA",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
    "id": "6b0cc1d0165a170ad75e5b14",
    "zid": "6afdf601b5e4e724de13b5f5",
    "platformPostId": "18134001955699822",
@@ -2306,20 +2306,20 @@
    {
     "label": "18:01",
     "n": 53,
-    "median": 3592,
+    "median": 3366,
     "best": 238518,
-    "worst": 979,
-    "total": 1370098,
-    "er": 1.61,
+    "worst": 956,
+    "total": 1367060,
+    "er": 1.62,
     "below": 36
    },
    {
     "label": "07:01",
     "n": 47,
-    "median": 2903,
+    "median": 2826,
     "best": 124482,
     "worst": 955,
-    "total": 718450,
+    "total": 716510,
     "er": 1.79,
     "below": 35
    }
@@ -2327,23 +2327,23 @@
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 71,
-    "median": 4023,
+    "n": 69,
+    "median": 4072,
     "best": 238518,
     "worst": 955,
-    "total": 1867273,
-    "er": 1.64,
-    "below": 48
+    "total": 1860376,
+    "er": 1.65,
+    "below": 46
    },
    {
     "label": "Post tunggal",
-    "n": 29,
-    "median": 1933,
+    "n": 31,
+    "median": 1872,
     "best": 51313,
-    "worst": 1014,
-    "total": 221275,
-    "er": 1.83,
-    "below": 23
+    "worst": 956,
+    "total": 223194,
+    "er": 1.8,
+    "below": 25
    }
   ],
   "hooks": [
@@ -2370,11 +2370,11 @@
    {
     "label": "Dalil / Nabi",
     "n": 60,
-    "median": 2987,
+    "median": 2907,
     "best": 238518,
     "worst": 955,
-    "total": 1006438,
-    "er": 1.91,
+    "total": 1001460,
+    "er": 1.92,
     "below": 46
    },
    {
@@ -2432,11 +2432,11 @@
    {
     "label": "Sunnah/Dalil",
     "n": 63,
-    "median": 2930,
+    "median": 2885,
     "best": 238518,
     "worst": 955,
-    "total": 1050782,
-    "er": 1.97,
+    "total": 1045804,
+    "er": 1.98,
     "below": 49
    },
    {
@@ -2479,17 +2479,17 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 1.9K (29 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 1.9K (31 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 3.6K · terbaik 238.5K · 53 post. Letak kandungan paling kuat di sini."
+    "body": "Median 3.4K · terbaik 238.5K · 53 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -29%",
-    "body": "7.6K views vs 10.7K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -11%",
+    "body": "6.6K views vs 7.4K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3510,6 +3510,14 @@
    "comments": 0,
    "shares": 1,
    "posts": 0
+  },
+  {
+   "date": "2026-12-24",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "posts": 0
   }
  ],
  "followers": [
@@ -4013,8 +4021,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "7.6K",
-   "sub": "-29% vs 7 hari sebelumnya"
+   "value": "6.6K",
+   "sub": "-11% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4038,9 +4046,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-24 15:59 MYT",
+  "fetchedAt": "2026-12-24 16:31 MYT",
   "totals": {
-   "views": 6352219,
+   "views": 6352231,
    "likes": 109851,
    "replies": 7235,
    "reposts": 25280,
@@ -5362,7 +5370,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703819,
+    "views": 703821,
     "likes": 17636,
     "replies": 430,
     "reposts": 5904,
@@ -5382,7 +5390,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 606362,
+    "views": 606367,
     "likes": 9740,
     "replies": 327,
     "reposts": 1743,
@@ -5602,7 +5610,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178170,
+    "views": 178174,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
@@ -5682,7 +5690,7 @@
     "id": "18093135551561290",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcijWpPgruo",
     "timestamp": "2026-08-27",
-    "views": 9166,
+    "views": 9167,
     "likes": 62,
     "replies": 6,
     "reposts": 12,
