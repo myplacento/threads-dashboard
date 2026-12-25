@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26 04:34 MYT",
+  "generatedAt": "2026-12-26 05:05 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6424158,
+  "views": 6424248,
   "likes": 110725,
   "comments": 7741,
   "shares": 26656,
@@ -256,10 +256,10 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 124552,
+   "views": 124607,
    "likes": 1758,
    "comments": 142,
-   "shares": 588,
+   "shares": 587,
    "er": 2,
    "url": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
    "topComments": [
@@ -687,7 +687,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20489,
+   "views": 20491,
    "likes": 218,
    "comments": 10,
    "shares": 79,
@@ -747,7 +747,7 @@
    "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
    "date": "2026-10-02",
    "time": "07:02",
-   "views": 18377,
+   "views": 18385,
    "likes": 259,
    "comments": 9,
    "shares": 82,
@@ -927,7 +927,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6388,
+   "views": 6389,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -967,7 +967,7 @@
    "content": "Bila kita balik kampung 2 kali setahun, ada 1 perkara berubah tanpa kita sedar. Kita jadi tetamu dalam rumah sendiri. 🧵",
    "date": "2026-11-24",
    "time": "07:02",
-   "views": 4962,
+   "views": 4965,
    "likes": 42,
    "comments": 8,
    "shares": 7,
@@ -1847,7 +1847,7 @@
    "content": "Bila ibu bapa sudah tua, mereka masuk 1 fasa yang tak ada siapa ajar kita. Selepas 30 tahun mereka jaga kita, sekarang kita yang jaga mereka. 🧵",
    "date": "2026-12-06",
    "time": "18:01",
-   "views": 1436,
+   "views": 1437,
    "likes": 23,
    "comments": 6,
    "shares": 2,
@@ -2309,7 +2309,7 @@
     "median": 3206,
     "best": 238542,
     "worst": 957,
-    "total": 1360741,
+    "total": 1360742,
     "er": 1.63,
     "below": 35
    },
@@ -2317,9 +2317,9 @@
     "label": "07:01",
     "n": 48,
     "median": 2623,
-    "best": 124552,
+    "best": 124607,
     "worst": 866,
-    "total": 603966,
+    "total": 604035,
     "er": 1.71,
     "below": 37
    }
@@ -2331,7 +2331,7 @@
     "median": 3916,
     "best": 238542,
     "worst": 866,
-    "total": 1740494,
+    "total": 1740563,
     "er": 1.62,
     "below": 46
    },
@@ -2341,7 +2341,7 @@
     "median": 1797,
     "best": 51316,
     "worst": 954,
-    "total": 224213,
+    "total": 224214,
     "er": 1.78,
     "below": 26
    }
@@ -2363,7 +2363,7 @@
     "median": 4073,
     "best": 115732,
     "worst": 866,
-    "total": 398088,
+    "total": 398090,
     "er": 1.51,
     "below": 11
    },
@@ -2371,9 +2371,9 @@
     "label": "Lain-lain",
     "n": 10,
     "median": 2694,
-    "best": 124552,
+    "best": 124607,
     "worst": 1177,
-    "total": 258978,
+    "total": 259037,
     "er": 1.53,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 2686,
     "best": 238542,
     "worst": 954,
-    "total": 881540,
+    "total": 881549,
     "er": 1.87,
     "below": 46
    }
@@ -2395,7 +2395,7 @@
     "median": 13801,
     "best": 90929,
     "worst": 1200,
-    "total": 281456,
+    "total": 281464,
     "er": 1.0,
     "below": 5
    },
@@ -2415,7 +2415,7 @@
     "median": 3916,
     "best": 168721,
     "worst": 866,
-    "total": 556843,
+    "total": 556898,
     "er": 1.56,
     "below": 7
    },
@@ -2435,7 +2435,7 @@
     "median": 2674,
     "best": 238542,
     "worst": 954,
-    "total": 925881,
+    "total": 925882,
     "er": 1.93,
     "below": 49
    },
@@ -2445,7 +2445,7 @@
     "median": 2333,
     "best": 26954,
     "worst": 1177,
-    "total": 62924,
+    "total": 62930,
     "er": 1.16,
     "below": 7
    }
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +30%",
-    "body": "8.8K views vs 6.8K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +32%",
+    "body": "8.9K views vs 6.8K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3521,7 +3521,7 @@
   },
   {
    "date": "2026-12-25",
-   "views": 2341,
+   "views": 2431,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4037,8 +4037,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "8.8K",
-   "sub": "+30% vs 7 hari sebelumnya"
+   "value": "8.9K",
+   "sub": "+32% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4062,13 +4062,13 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-26 12:35 MYT",
+  "fetchedAt": "2026-12-26 13:05 MYT",
   "totals": {
-   "views": 6355725,
+   "views": 6355733,
    "likes": 109823,
    "replies": 7235,
    "reposts": 25273,
-   "quotes": 973,
+   "quotes": 972,
    "posts": 178
   },
   "posts": [
@@ -4440,7 +4440,7 @@
     "likes": 452,
     "replies": 40,
     "reposts": 66,
-    "quotes": 9
+    "quotes": 8
    },
    {
     "id": "18085050362738001",
@@ -5246,7 +5246,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408367,
+    "views": 408368,
     "likes": 4454,
     "replies": 252,
     "reposts": 482,
@@ -5386,7 +5386,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703962,
+    "views": 703964,
     "likes": 17632,
     "replies": 430,
     "reposts": 5903,
@@ -5406,7 +5406,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 607182,
+    "views": 607185,
     "likes": 9738,
     "replies": 327,
     "reposts": 1743,
@@ -5626,7 +5626,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178528,
+    "views": 178530,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
