@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-25 17:11 MYT",
+  "generatedAt": "2026-12-25 17:42 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6423496,
+  "views": 6423499,
   "likes": 110725,
   "comments": 7741,
   "shares": 26656,
@@ -987,7 +987,7 @@
    "content": "Al-Quran sebut setiap makhluk yang bergerak di bumi, Allah yang tanggung rezekinya. Ayat 11:6. Malam suami hilang kerja, isteri tetap tak boleh tidur.",
    "date": "2026-12-07",
    "time": "07:01",
-   "views": 4946,
+   "views": 4948,
    "likes": 91,
    "comments": 4,
    "shares": 9,
@@ -2319,7 +2319,7 @@
     "median": 2622,
     "best": 124552,
     "worst": 866,
-    "total": 603946,
+    "total": 603948,
     "er": 1.71,
     "below": 37
    }
@@ -2341,7 +2341,7 @@
     "median": 1797,
     "best": 51316,
     "worst": 954,
-    "total": 224177,
+    "total": 224179,
     "er": 1.78,
     "below": 26
    }
@@ -2383,7 +2383,7 @@
     "median": 2685,
     "best": 238535,
     "worst": 954,
-    "total": 881494,
+    "total": 881496,
     "er": 1.87,
     "below": 46
    }
@@ -2435,7 +2435,7 @@
     "median": 2673,
     "best": 238535,
     "worst": 954,
-    "total": 925835,
+    "total": 925837,
     "er": 1.94,
     "below": 49
    },
@@ -3521,7 +3521,7 @@
   },
   {
    "date": "2026-12-25",
-   "views": 1679,
+   "views": 1682,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4062,10 +4062,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-26 01:12 MYT",
+  "fetchedAt": "2026-12-26 01:43 MYT",
   "totals": {
-   "views": 6355059,
-   "likes": 109828,
+   "views": 6355099,
+   "likes": 109826,
    "replies": 7235,
    "reposts": 25277,
    "quotes": 973,
@@ -4856,7 +4856,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124572,
+    "views": 124574,
     "likes": 1758,
     "replies": 142,
     "reposts": 544,
@@ -4866,7 +4866,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113867,
+    "views": 113868,
     "likes": 1778,
     "replies": 295,
     "reposts": 530,
@@ -4926,7 +4926,7 @@
     "id": "18163538266497054",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dekq7yljdFE",
     "timestamp": "2026-10-16",
-    "views": 26954,
+    "views": 26955,
     "likes": 282,
     "replies": 19,
     "reposts": 129,
@@ -4987,7 +4987,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeVN73lAG8r",
     "timestamp": "2026-10-10",
     "views": 19235,
-    "likes": 360,
+    "likes": 359,
     "replies": 5,
     "reposts": 77,
     "quotes": 1
@@ -5246,7 +5246,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408330,
+    "views": 408331,
     "likes": 4455,
     "replies": 252,
     "reposts": 482,
@@ -5386,7 +5386,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 703925,
+    "views": 703928,
     "likes": 17632,
     "replies": 430,
     "reposts": 5904,
@@ -5406,7 +5406,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 606951,
+    "views": 606959,
     "likes": 9739,
     "replies": 327,
     "reposts": 1743,
@@ -5626,7 +5626,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178436,
+    "views": 178438,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
@@ -5636,8 +5636,8 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 236881,
-    "likes": 4082,
+    "views": 236903,
+    "likes": 4081,
     "replies": 1096,
     "reposts": 1737,
     "quotes": 173
