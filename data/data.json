@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26 09:45 MYT",
+  "generatedAt": "2026-12-26 10:16 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6424248,
+  "views": 6424255,
   "likes": 110725,
   "comments": 7741,
   "shares": 26656,
@@ -1647,7 +1647,7 @@
    "content": "Nabi SAW sebut 6 benda yang bila menimpa orang beriman, jadi penghapus dosa: letih, sakit, risau, sedih, gangguan, dan duka. Hadis Bukhari 5641.",
    "date": "2026-11-18",
    "time": "07:01",
-   "views": 1722,
+   "views": 1723,
    "likes": 65,
    "comments": 4,
    "shares": 19,
@@ -1667,7 +1667,7 @@
    "content": "Al-Quran sebut Allah jadikan tidur kita untuk rehat. Ayat 78:9. Tidur bukan kemalasan, ia rekaan Allah untuk badan.",
    "date": "2026-11-19",
    "time": "07:01",
-   "views": 1651,
+   "views": 1652,
    "likes": 32,
    "comments": 2,
    "shares": 2,
@@ -1707,7 +1707,7 @@
    "content": "Saya urus uri 9 tahun. Soalan paling kerap dari suami bukan pasal uri. Saya kena beli apa?",
    "date": "2026-11-03",
    "time": "18:02",
-   "views": 1573,
+   "views": 1574,
    "likes": 4,
    "comments": 6,
    "shares": 0,
@@ -2007,7 +2007,7 @@
    "content": "Bila ibu bapa sudah tua, mereka masuk 1 fasa yang tak ada siapa ajar kita. Selepas 30 tahun mereka jaga kita, sekarang kita yang jaga mereka. 🧵",
    "date": "2026-11-21",
    "time": "07:02",
-   "views": 1177,
+   "views": 1178,
    "likes": 7,
    "comments": 6,
    "shares": 0,
@@ -2267,7 +2267,7 @@
    "content": "Kerja saya urus uri. 5,000 keluarga, 9 tahun. \"Saya tak trauma beranak. Yang trauma 3 bulan pertama dengan bayi.\" Kerja nangis. Kerja bangun malam. Kerja rasa bersalah.",
    "date": "2026-11-19",
    "time": "07:03",
-   "views": 802,
+   "views": 803,
    "likes": 8,
    "comments": 9,
    "shares": 0,
@@ -2309,7 +2309,7 @@
     "median": 3206,
     "best": 238542,
     "worst": 795,
-    "total": 1358841,
+    "total": 1358842,
     "er": 1.64,
     "below": 35
    },
@@ -2318,8 +2318,8 @@
     "n": 48,
     "median": 2534,
     "best": 124607,
-    "worst": 802,
-    "total": 600619,
+    "worst": 803,
+    "total": 600623,
     "er": 1.73,
     "below": 37
    }
@@ -2330,18 +2330,18 @@
     "n": 67,
     "median": 3808,
     "best": 238542,
-    "worst": 802,
-    "total": 1734451,
+    "worst": 803,
+    "total": 1734454,
     "er": 1.64,
     "below": 45
    },
    {
     "label": "Post tunggal",
     "n": 33,
-    "median": 1722,
+    "median": 1723,
     "best": 51316,
     "worst": 795,
-    "total": 225009,
+    "total": 225011,
     "er": 1.77,
     "below": 27
    }
@@ -2353,7 +2353,7 @@
     "median": 5513,
     "best": 168721,
     "worst": 1452,
-    "total": 426101,
+    "total": 426102,
     "er": 1.05,
     "below": 7
    },
@@ -2362,8 +2362,8 @@
     "n": 19,
     "median": 4073,
     "best": 115732,
-    "worst": 802,
-    "total": 396196,
+    "worst": 803,
+    "total": 396197,
     "er": 1.56,
     "below": 11
    },
@@ -2372,8 +2372,8 @@
     "n": 10,
     "median": 2694,
     "best": 124607,
-    "worst": 1177,
-    "total": 259037,
+    "worst": 1178,
+    "total": 259038,
     "er": 1.53,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 2663,
     "best": 238542,
     "worst": 795,
-    "total": 878126,
+    "total": 878128,
     "er": 1.87,
     "below": 46
    }
@@ -2425,7 +2425,7 @@
     "median": 3916,
     "best": 168721,
     "worst": 866,
-    "total": 556898,
+    "total": 556899,
     "er": 1.56,
     "below": 7
    },
@@ -2435,7 +2435,7 @@
     "median": 2586,
     "best": 238542,
     "worst": 795,
-    "total": 922459,
+    "total": 922461,
     "er": 1.94,
     "below": 49
    },
@@ -2444,8 +2444,8 @@
     "n": 10,
     "median": 1943,
     "best": 26954,
-    "worst": 802,
-    "total": 63732,
+    "worst": 803,
+    "total": 63734,
     "er": 1.26,
     "below": 8
    }
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +32%",
-    "body": "8.9K views vs 6.8K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +16%",
+    "body": "8.0K views vs 6.8K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3526,6 +3526,14 @@
    "comments": 0,
    "shares": 0,
    "posts": 0
+  },
+  {
+   "date": "2026-12-26",
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "posts": 0
   }
  ],
  "followers": [
@@ -4037,8 +4045,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "8.9K",
-   "sub": "+32% vs 7 hari sebelumnya"
+   "value": "8.0K",
+   "sub": "+16% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4062,9 +4070,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-26 17:45 MYT",
+  "fetchedAt": "2026-12-26 18:17 MYT",
   "totals": {
-   "views": 6355803,
+   "views": 6355817,
    "likes": 109822,
    "replies": 7235,
    "reposts": 25273,
@@ -5036,7 +5044,7 @@
     "id": "17961435159217940",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeG8txmDN8i",
     "timestamp": "2026-10-05",
-    "views": 50728,
+    "views": 50729,
     "likes": 1523,
     "replies": 9,
     "reposts": 227,
@@ -5086,7 +5094,7 @@
     "id": "18116443634100079",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
     "timestamp": "2026-10-01",
-    "views": 18386,
+    "views": 18387,
     "likes": 259,
     "replies": 9,
     "reposts": 82,
@@ -5316,7 +5324,7 @@
     "id": "18225630358334097",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdfJMguDcds",
     "timestamp": "2026-09-19",
-    "views": 57394,
+    "views": 57395,
     "likes": 465,
     "replies": 59,
     "reposts": 94,
@@ -5406,7 +5414,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 607204,
+    "views": 607211,
     "likes": 9737,
     "replies": 327,
     "reposts": 1743,
@@ -5626,7 +5634,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178541,
+    "views": 178545,
     "likes": 1495,
     "replies": 455,
     "reposts": 124,
