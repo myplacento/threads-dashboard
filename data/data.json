@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28 05:47 MYT",
+  "generatedAt": "2026-12-28 06:18 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6426325,
+  "views": 6426329,
   "likes": 110725,
   "comments": 7742,
   "shares": 26656,
@@ -627,7 +627,7 @@
    "content": "Mak saya bidan 40 tahun. Dia pesan 1 benda sebelum anak saya lahir: \"Azan dulu, sebelum dunia bercakap dengan dia.\" Saya buat 3 kali. Yang saya ingat bukan bil hospital. 🧵",
    "date": "2026-09-28",
    "time": "18:02",
-   "views": 23873,
+   "views": 23874,
    "likes": 171,
    "comments": 7,
    "shares": 7,
@@ -2309,7 +2309,7 @@
     "median": 3046,
     "best": 238654,
     "worst": 797,
-    "total": 1274678,
+    "total": 1274679,
     "er": 1.65,
     "below": 35
    },
@@ -2331,7 +2331,7 @@
     "median": 3481,
     "best": 238654,
     "worst": 645,
-    "total": 1535247,
+    "total": 1535248,
     "er": 1.69,
     "below": 46
    },
@@ -2363,7 +2363,7 @@
     "median": 3525,
     "best": 73277,
     "worst": 803,
-    "total": 280489,
+    "total": 280490,
     "er": 1.61,
     "below": 11
    },
@@ -2395,7 +2395,7 @@
     "median": 13801,
     "best": 90929,
     "worst": 1200,
-    "total": 281485,
+    "total": 281486,
     "er": 1.0,
     "below": 5
    },
@@ -3537,7 +3537,7 @@
   },
   {
    "date": "2026-12-27",
-   "views": 993,
+   "views": 997,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4086,9 +4086,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-28 13:48 MYT",
+  "fetchedAt": "2026-12-28 14:18 MYT",
   "totals": {
-   "views": 6357591,
+   "views": 6357596,
    "likes": 109814,
    "replies": 7231,
    "reposts": 25266,
@@ -5230,7 +5230,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114683,
+    "views": 114685,
     "likes": 4538,
     "replies": 57,
     "reposts": 1054,
@@ -5410,7 +5410,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704124,
+    "views": 704125,
     "likes": 17630,
     "replies": 429,
     "reposts": 5902,
@@ -5430,7 +5430,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 607793,
+    "views": 607794,
     "likes": 9737,
     "replies": 327,
     "reposts": 1743,
@@ -5650,7 +5650,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178851,
+    "views": 178852,
     "likes": 1495,
     "replies": 456,
     "reposts": 124,
