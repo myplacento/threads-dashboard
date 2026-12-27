@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27 17:53 MYT",
+  "generatedAt": "2026-12-27 18:24 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6425630,
+  "views": 6425712,
   "likes": 110725,
   "comments": 7742,
   "shares": 26656,
@@ -142,10 +142,10 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-11-25",
    "time": "18:02",
-   "views": 177491,
+   "views": 177512,
    "likes": 2681,
-   "comments": 142,
-   "shares": 662,
+   "comments": 141,
+   "shares": 660,
    "er": 1.96,
    "url": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
    "topComments": [
@@ -313,7 +313,7 @@
    "content": "Seorang isteri ada ijazah, 3 anak, dan duduk rumah. Orang kata dia malas. Sebenarnya dia mengira.",
    "date": "2026-10-31",
    "time": "18:01",
-   "views": 113885,
+   "views": 113899,
    "likes": 1778,
    "comments": 295,
    "shares": 568,
@@ -527,7 +527,7 @@
    "content": "Mak saya 40 tahun jadi bidan. \"Jangan selalu dukung. Nanti dia clingy, nanti dia manja.\" Ayat ni 1 ibu ikut selama 8 tahun.",
    "date": "2026-10-16",
    "time": "07:03",
-   "views": 46671,
+   "views": 46673,
    "likes": 259,
    "comments": 36,
    "shares": 44,
@@ -587,7 +587,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-10-17",
    "time": "07:04",
-   "views": 26958,
+   "views": 26959,
    "likes": 282,
    "comments": 19,
    "shares": 129,
@@ -2309,7 +2309,7 @@
     "median": 3046,
     "best": 238549,
     "worst": 797,
-    "total": 1274517,
+    "total": 1274552,
     "er": 1.65,
     "below": 35
    },
@@ -2319,7 +2319,7 @@
     "median": 2416,
     "best": 124642,
     "worst": 645,
-    "total": 486333,
+    "total": 486336,
     "er": 1.76,
     "below": 39
    }
@@ -2331,7 +2331,7 @@
     "median": 3481,
     "best": 238549,
     "worst": 645,
-    "total": 1535096,
+    "total": 1535134,
     "er": 1.69,
     "below": 46
    },
@@ -2363,7 +2363,7 @@
     "median": 3525,
     "best": 73271,
     "worst": 803,
-    "total": 280480,
+    "total": 280483,
     "er": 1.61,
     "below": 11
    },
@@ -2373,7 +2373,7 @@
     "median": 2695,
     "best": 124642,
     "worst": 1178,
-    "total": 259096,
+    "total": 259110,
     "er": 1.53,
     "below": 8
    },
@@ -2383,7 +2383,7 @@
     "median": 2462,
     "best": 238549,
     "worst": 645,
-    "total": 795152,
+    "total": 795173,
     "er": 1.89,
     "below": 48
    }
@@ -2395,7 +2395,7 @@
     "median": 13801,
     "best": 90929,
     "worst": 1200,
-    "total": 281477,
+    "total": 281479,
     "er": 1.0,
     "below": 5
    },
@@ -2415,7 +2415,7 @@
     "median": 3916,
     "best": 168730,
     "worst": 866,
-    "total": 556977,
+    "total": 556991,
     "er": 1.56,
     "below": 7
    },
@@ -2435,7 +2435,7 @@
     "median": 2416,
     "best": 238549,
     "worst": 645,
-    "total": 839482,
+    "total": 839503,
     "er": 1.96,
     "below": 51
    },
@@ -2443,9 +2443,9 @@
     "label": "Human/Lain",
     "n": 10,
     "median": 1943,
-    "best": 26958,
+    "best": 26959,
     "worst": 803,
-    "total": 63739,
+    "total": 63740,
     "er": 1.26,
     "below": 8
    }
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +20%",
-    "body": "8.3K views vs 6.9K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +21%",
+    "body": "8.4K views vs 6.9K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3537,7 +3537,7 @@
   },
   {
    "date": "2026-12-27",
-   "views": 298,
+   "views": 380,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4061,8 +4061,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "8.3K",
-   "sub": "+20% vs 7 hari sebelumnya"
+   "value": "8.4K",
+   "sub": "+21% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4086,9 +4086,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-28 01:53 MYT",
+  "fetchedAt": "2026-12-28 02:25 MYT",
   "totals": {
-   "views": 6356968,
+   "views": 6356990,
    "likes": 109817,
    "replies": 7234,
    "reposts": 25265,
@@ -4880,7 +4880,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124664,
+    "views": 124665,
     "likes": 1757,
     "replies": 142,
     "reposts": 543,
@@ -4940,7 +4940,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238574,
+    "views": 238576,
     "likes": 3839,
     "replies": 183,
     "reposts": 867,
@@ -5270,7 +5270,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408465,
+    "views": 408466,
     "likes": 4454,
     "replies": 252,
     "reposts": 482,
@@ -5360,7 +5360,7 @@
     "id": "18622105213054414",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdbY4hbDJCB",
     "timestamp": "2026-09-18",
-    "views": 13363,
+    "views": 13364,
     "likes": 139,
     "replies": 11,
     "reposts": 10,
@@ -5430,7 +5430,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 607587,
+    "views": 607598,
     "likes": 9737,
     "replies": 327,
     "reposts": 1742,
@@ -5560,7 +5560,7 @@
     "id": "18175312390444507",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdAPuFqDXbH",
     "timestamp": "2026-09-07",
-    "views": 242352,
+    "views": 242353,
     "likes": 3117,
     "replies": 95,
     "reposts": 758,
@@ -5650,7 +5650,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178752,
+    "views": 178757,
     "likes": 1495,
     "replies": 456,
     "reposts": 124,
