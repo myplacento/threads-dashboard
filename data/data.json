@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29 06:40 MYT",
+  "generatedAt": "2026-12-29 07:11 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6427298,
+  "views": 6427341,
   "likes": 110725,
   "comments": 7743,
   "shares": 26656,
@@ -85,7 +85,7 @@
    "content": "Al-Quran bagi ibu 2 tahun penuh untuk menyusu. Tapi yang buat 1 ibu bertahan 2 tahun bukan susu. Kaki suaminya.",
    "date": "2026-10-18",
    "time": "18:02",
-   "views": 238654,
+   "views": 238672,
    "likes": 3839,
    "comments": 183,
    "shares": 906,
@@ -707,11 +707,11 @@
    "content": "Al-Quran suruh kita tempatkan isteri sesuai kemampuan, dan larang kita menyakitinya. Ayat 65:6. Dua arahan itu datang dalam satu ayat.",
    "date": "2026-12-08",
    "time": "18:01",
-   "views": 18263,
+   "views": 18277,
    "likes": 1183,
    "comments": 14,
    "shares": 287,
-   "er": 8.13,
+   "er": 8.12,
    "url": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
    "topComments": [],
    "items": 1,
@@ -2247,7 +2247,7 @@
    "content": "Nabi SAW cium cucu baginda depan orang. 1 sahabat ada 10 anak, dan tak pernah cium seorang pun.",
    "date": "2026-11-20",
    "time": "07:02",
-   "views": 645,
+   "views": 646,
    "likes": 10,
    "comments": 7,
    "shares": 3,
@@ -2307,9 +2307,9 @@
     "label": "18:01",
     "n": 51,
     "median": 2978,
-    "best": 238654,
+    "best": 238672,
     "worst": 638,
-    "total": 1251517,
+    "total": 1251549,
     "er": 1.71,
     "below": 36
    },
@@ -2319,7 +2319,7 @@
     "median": 2333,
     "best": 124740,
     "worst": 568,
-    "total": 482492,
+    "total": 482493,
     "er": 1.75,
     "below": 39
    }
@@ -2329,9 +2329,9 @@
     "label": "Bebenang 5-8 mesej",
     "n": 66,
     "median": 3151,
-    "best": 238654,
+    "best": 238672,
     "worst": 568,
-    "total": 1508220,
+    "total": 1508239,
     "er": 1.72,
     "below": 47
    },
@@ -2341,7 +2341,7 @@
     "median": 1687,
     "best": 51321,
     "worst": 716,
-    "total": 225789,
+    "total": 225803,
     "er": 1.74,
     "below": 28
    }
@@ -2381,9 +2381,9 @@
     "label": "Dalil / Nabi",
     "n": 60,
     "median": 2376,
-    "best": 238654,
+    "best": 238672,
     "worst": 568,
-    "total": 791386,
+    "total": 791419,
     "er": 1.89,
     "below": 48
    }
@@ -2433,9 +2433,9 @@
     "label": "Sunnah/Dalil",
     "n": 63,
     "median": 2336,
-    "best": 238654,
+    "best": 238672,
     "worst": 568,
-    "total": 835716,
+    "total": 835749,
     "er": 1.95,
     "below": 51
    },
@@ -2488,7 +2488,7 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +12%",
+    "title": "Nadi 7 hari naik +13%",
     "body": "8.6K views vs 7.7K minggu sebelumnya."
    }
   ],
@@ -3545,7 +3545,7 @@
   },
   {
    "date": "2026-12-28",
-   "views": 852,
+   "views": 895,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -4074,7 +4074,7 @@
   {
    "label": "Views 7 hari terakhir (▲)",
    "value": "8.6K",
-   "sub": "+12% vs 7 hari sebelumnya"
+   "sub": "+13% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4098,9 +4098,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-29 14:40 MYT",
+  "fetchedAt": "2026-12-29 15:11 MYT",
   "totals": {
-   "views": 6358631,
+   "views": 6358637,
    "likes": 109806,
    "replies": 7230,
    "reposts": 25266,
@@ -4952,7 +4952,7 @@
     "id": "18098084477106851",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeobBekkRZL",
     "timestamp": "2026-10-18",
-    "views": 238672,
+    "views": 238674,
     "likes": 3839,
     "replies": 183,
     "reposts": 867,
@@ -5442,7 +5442,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 608120,
+    "views": 608122,
     "likes": 9737,
     "replies": 327,
     "reposts": 1743,
@@ -5672,7 +5672,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 237116,
+    "views": 237118,
     "likes": 4081,
     "replies": 1096,
     "reposts": 1737,
