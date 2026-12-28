@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28 07:51 MYT",
+  "generatedAt": "2026-12-28 08:22 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6426329,
+  "views": 6426446,
   "likes": 110725,
   "comments": 7742,
   "shares": 26656,
@@ -256,11 +256,11 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 124642,
-   "likes": 1758,
+   "views": 124740,
+   "likes": 1757,
    "comments": 142,
    "shares": 587,
-   "er": 2,
+   "er": 1.99,
    "url": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
    "topComments": [
     {
@@ -621,33 +621,13 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6aba4b19354ec5db9dd5fc3a",
-   "zid": "6ab249b4ef0deb2121aa2e39",
-   "platformPostId": "18102733826458393",
-   "content": "Mak saya bidan 40 tahun. Dia pesan 1 benda sebelum anak saya lahir: \"Azan dulu, sebelum dunia bercakap dengan dia.\" Saya buat 3 kali. Yang saya ingat bukan bil hospital. 🧵",
-   "date": "2026-09-28",
-   "time": "18:02",
-   "views": 23874,
-   "likes": 171,
-   "comments": 7,
-   "shares": 7,
-   "er": 0.77,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd07HEviH4J",
-   "topComments": [],
-   "items": 6,
-   "slot": "18:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Petikan rakyat",
-   "pillar": "Story"
-  },
-  {
    "id": "6b0377c0c071ef5f2e18a0f3",
    "zid": "6afde596e0d8d63aa7c65c09",
    "platformPostId": "18400971964166041",
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20492,
+   "views": 20494,
    "likes": 218,
    "comments": 10,
    "shares": 79,
@@ -707,7 +687,7 @@
    "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
    "date": "2026-10-02",
    "time": "07:02",
-   "views": 18392,
+   "views": 18394,
    "likes": 259,
    "comments": 9,
    "shares": 82,
@@ -887,7 +867,7 @@
    "content": "Nabi SAW balik ke rumah satu hari, dan baginda tak terus duduk. Baginda berhenti, tanya isteri dulu apa yang dia perlukan hari tu.",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 6389,
+   "views": 6390,
    "likes": 134,
    "comments": 8,
    "shares": 41,
@@ -957,26 +937,6 @@
    "items": 1,
    "slot": "07:01",
    "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6abaf9e93f0f70f56dcbc807",
-   "zid": "6ab249b6e4493f5f8843b01d",
-   "platformPostId": "18115340483091262",
-   "content": "Nabi SAW kata: sebaik-baik kamu yang paling baik kepada KELUARGANYA. Bukan kepada kawan. Bukan kepada bos. 1,400 tahun, masih belum lapuk. 🧵",
-   "date": "2026-09-29",
-   "time": "07:02",
-   "views": 4531,
-   "likes": 153,
-   "comments": 7,
-   "shares": 25,
-   "er": 4.08,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd2Ua9ejEvq",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
   },
@@ -2299,6 +2259,46 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6afedb07dfd08a3407cbd8f3",
+   "zid": "6afde58d3d2152783cc511b0",
+   "platformPostId": "17903448963387037",
+   "content": "Mak saya, Hajjah Rafeah, 40 tahun sambut bayi. Dia kata yang paling dia takut bukan ibu yang menjerit. Dia takut ibu yang duduk elok, senyum elok, tapi mata kosong.",
+   "date": "2026-11-19",
+   "time": "18:02",
+   "views": 638,
+   "likes": 15,
+   "comments": 5,
+   "shares": 2,
+   "er": 3.45,
+   "url": "https://www.threads.com/@ustaz.basri/post/Df60bN0DNZw",
+   "topComments": [],
+   "items": 6,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Kisah diri",
+   "pillar": "Story"
+  },
+  {
+   "id": "6b0a0c8ad594c98be6d97ed9",
+   "zid": "6afdf5fbdfb9dad119e632eb",
+   "platformPostId": "18104780624385495",
+   "content": "Nabi SAW kata, setiap kamu gembala dan setiap kamu akan ditanya tentang gembalaannya. Bukhari 893.",
+   "date": "2026-11-28",
+   "time": "07:02",
+   "views": 578,
+   "likes": 4,
+   "comments": 8,
+   "shares": 0,
+   "er": 2.08,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgQ0EK2ApHi",
+   "topComments": [],
+   "items": 9,
+   "slot": "07:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2306,21 +2306,21 @@
    {
     "label": "18:01",
     "n": 51,
-    "median": 3046,
+    "median": 2978,
     "best": 238654,
-    "worst": 797,
-    "total": 1274679,
-    "er": 1.65,
-    "below": 35
+    "worst": 638,
+    "total": 1251443,
+    "er": 1.71,
+    "below": 36
    },
    {
     "label": "07:01",
     "n": 49,
-    "median": 2416,
-    "best": 124642,
-    "worst": 645,
-    "total": 486339,
-    "er": 1.76,
+    "median": 2333,
+    "best": 124740,
+    "worst": 578,
+    "total": 482489,
+    "er": 1.72,
     "below": 39
    }
   ],
@@ -2328,12 +2328,12 @@
    {
     "label": "Bebenang 5-8 mesej",
     "n": 66,
-    "median": 3481,
+    "median": 3151,
     "best": 238654,
-    "worst": 645,
-    "total": 1535248,
-    "er": 1.69,
-    "below": 46
+    "worst": 578,
+    "total": 1508162,
+    "er": 1.7,
+    "below": 47
    },
    {
     "label": "Post tunggal",
@@ -2349,42 +2349,42 @@
   "hooks": [
    {
     "label": "Kisah diri",
-    "n": 12,
-    "median": 5513,
+    "n": 13,
+    "median": 4024,
     "best": 168730,
-    "worst": 1452,
-    "total": 426122,
-    "er": 1.05,
-    "below": 7
+    "worst": 638,
+    "total": 426760,
+    "er": 1.24,
+    "below": 8
    },
    {
     "label": "Petikan rakyat",
-    "n": 18,
-    "median": 3525,
+    "n": 17,
+    "median": 2978,
     "best": 73277,
     "worst": 803,
-    "total": 280490,
-    "er": 1.61,
+    "total": 256618,
+    "er": 1.65,
     "below": 11
    },
    {
     "label": "Lain-lain",
     "n": 10,
     "median": 2695,
-    "best": 124642,
+    "best": 124740,
     "worst": 1178,
-    "total": 259112,
+    "total": 259210,
     "er": 1.53,
     "below": 8
    },
    {
     "label": "Dalil / Nabi",
     "n": 60,
-    "median": 2462,
+    "median": 2375,
     "best": 238654,
-    "worst": 645,
-    "total": 795294,
-    "er": 1.89,
+    "worst": 578,
+    "total": 791344,
+    "er": 1.86,
     "below": 48
    }
   ],
@@ -2392,12 +2392,12 @@
    {
     "label": "Story",
     "n": 11,
-    "median": 13801,
+    "median": 7003,
     "best": 90929,
-    "worst": 1200,
-    "total": 281486,
-    "er": 1.0,
-    "below": 5
+    "worst": 638,
+    "total": 258252,
+    "er": 1.24,
+    "below": 6
    },
    {
     "label": "Sunnah x Sains",
@@ -2415,7 +2415,7 @@
     "median": 3917,
     "best": 168730,
     "worst": 866,
-    "total": 556993,
+    "total": 557091,
     "er": 1.56,
     "below": 7
    },
@@ -2432,11 +2432,11 @@
    {
     "label": "Sunnah/Dalil",
     "n": 63,
-    "median": 2416,
+    "median": 2334,
     "best": 238654,
-    "worst": 645,
-    "total": 839624,
-    "er": 1.96,
+    "worst": 578,
+    "total": 835672,
+    "er": 1.92,
     "below": 51
    },
    {
@@ -2445,7 +2445,7 @@
     "median": 1943,
     "best": 26959,
     "worst": 803,
-    "total": 63740,
+    "total": 63742,
     "er": 1.26,
     "below": 8
    }
@@ -2488,8 +2488,8 @@
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +30%",
-    "body": "9.0K views vs 6.9K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +32%",
+    "body": "9.2K views vs 6.9K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3537,7 +3537,7 @@
   },
   {
    "date": "2026-12-27",
-   "views": 997,
+   "views": 1114,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4061,8 +4061,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "9.0K",
-   "sub": "+30% vs 7 hari sebelumnya"
+   "value": "9.2K",
+   "sub": "+32% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4086,9 +4086,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-28 15:51 MYT",
+  "fetchedAt": "2026-12-28 16:23 MYT",
   "totals": {
-   "views": 6357626,
+   "views": 6357642,
    "likes": 109812,
    "replies": 7231,
    "reposts": 25266,
@@ -4150,7 +4150,7 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 18263,
+    "views": 18266,
     "likes": 1183,
     "replies": 14,
     "reposts": 273,
@@ -5060,7 +5060,7 @@
     "id": "17961435159217940",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DeG8txmDN8i",
     "timestamp": "2026-10-05",
-    "views": 50729,
+    "views": 50730,
     "likes": 1523,
     "replies": 9,
     "reposts": 227,
@@ -5270,7 +5270,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408495,
+    "views": 408496,
     "likes": 4454,
     "replies": 252,
     "reposts": 482,
@@ -5410,7 +5410,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704125,
+    "views": 704126,
     "likes": 17629,
     "replies": 429,
     "reposts": 5902,
@@ -5430,7 +5430,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 607800,
+    "views": 607805,
     "likes": 9737,
     "replies": 327,
     "reposts": 1743,
@@ -5600,7 +5600,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391756,
+    "views": 391758,
     "likes": 13065,
     "replies": 178,
     "reposts": 2596,
@@ -5650,7 +5650,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 178862,
+    "views": 178865,
     "likes": 1495,
     "replies": 456,
     "reposts": 124,
