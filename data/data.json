@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29 14:27 MYT",
+  "generatedAt": "2026-12-29 14:58 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -225,12 +225,6 @@
      "likes": 0
     },
     {
-     "name": "jihaaaarose",
-     "message": "Kadang orang tgk baby je kena berjaga lebih. Tapi orang tak fikir ibunya cukup ke jaganya? Hmmm sedih mmg sedih. Waktu pantang dulu sebulan juga struggle utk tambahkan susu badan. Hmm",
-     "time": "2026-11-05",
-     "likes": 0
-    },
-    {
      "name": "mrs_firdaus29",
      "message": "tidur hm 😭 yer tidur",
      "time": "2026-11-05",
@@ -239,6 +233,12 @@
     {
      "name": "_nurulayunibasri2",
      "message": "mak anak 3 yg beranak selang 2 tahun, sedang merindui waktu tido ku yg dulu🥲",
+     "time": "2026-11-05",
+     "likes": 0
+    },
+    {
+     "name": "eykafarzul",
+     "message": "alamak touching 🥹",
      "time": "2026-11-05",
      "likes": 0
     }
@@ -4110,10 +4110,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-29 22:27 MYT",
+  "fetchedAt": "2026-12-29 22:58 MYT",
   "totals": {
-   "views": 6358862,
-   "likes": 109805,
+   "views": 6358894,
+   "likes": 109803,
    "replies": 7230,
    "reposts": 25266,
    "quotes": 969,
@@ -4174,7 +4174,7 @@
     "id": "18186710320426678",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgrvdnoHTTy",
     "timestamp": "2026-12-08",
-    "views": 18280,
+    "views": 18282,
     "likes": 1183,
     "replies": 14,
     "reposts": 273,
@@ -4904,7 +4904,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124903,
+    "views": 124910,
     "likes": 1757,
     "replies": 142,
     "reposts": 543,
@@ -5254,7 +5254,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114728,
+    "views": 114731,
     "likes": 4538,
     "replies": 57,
     "reposts": 1054,
@@ -5444,7 +5444,7 @@
     "id": "17970439326137644",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdWBi4iCBI6",
     "timestamp": "2026-09-16",
-    "views": 18113,
+    "views": 18116,
     "likes": 497,
     "replies": 19,
     "reposts": 194,
@@ -5454,8 +5454,8 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 608193,
-    "likes": 9737,
+    "views": 608198,
+    "likes": 9735,
     "replies": 327,
     "reposts": 1743,
     "quotes": 56
@@ -5624,7 +5624,7 @@
     "id": "17924947371180816",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc7JeOjjf1K",
     "timestamp": "2026-09-05",
-    "views": 391764,
+    "views": 391765,
     "likes": 13063,
     "replies": 178,
     "reposts": 2596,
@@ -5674,7 +5674,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 179048,
+    "views": 179055,
     "likes": 1495,
     "replies": 456,
     "reposts": 124,
@@ -5684,7 +5684,7 @@
     "id": "18034055957834793",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc0ky7yAhcQ",
     "timestamp": "2026-09-03",
-    "views": 237131,
+    "views": 237134,
     "likes": 4081,
     "replies": 1096,
     "reposts": 1737,
@@ -5714,7 +5714,7 @@
     "id": "18404133565092720",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcuRhhOCE88",
     "timestamp": "2026-08-31",
-    "views": 46804,
+    "views": 46805,
     "likes": 386,
     "replies": 102,
     "reposts": 62,
