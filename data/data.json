@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29 07:42 MYT",
+  "generatedAt": "2026-12-29 08:13 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -821,26 +821,6 @@
    "pillar": "Sunnah/Dalil"
   },
   {
-   "id": "6abb92ee94a3c0591415947b",
-   "zid": "6ab249b7e4493f5f8843b067",
-   "platformPostId": "18409834540087061",
-   "content": "Nabi SAW solat, cucu baginda naik atas belakang. Baginda sujud lama, tak nak cucu jatuh. 1,400 tahun. Kita pula tolak anak bila dia datang. 🧵",
-   "date": "2026-09-29",
-   "time": "18:01",
-   "views": 9129,
-   "likes": 235,
-   "comments": 18,
-   "shares": 27,
-   "er": 3.07,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd3f4EFjcCn",
-   "topComments": [],
-   "items": 6,
-   "slot": "18:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
    "id": "6b0562b55046a121489aff59",
    "zid": "6afde597e0d8d63aa7c65c0d",
    "platformPostId": "17960314467276002",
@@ -1113,26 +1093,6 @@
    "shares": 10,
    "er": 1.61,
    "url": "https://www.threads.com/@ustaz.basri/post/Dd7d9bKiDwX",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6abc578cd6c2dc2c0e69d88e",
-   "zid": "6ab249b99921e995efa2b25c",
-   "platformPostId": "17985489561113533",
-   "content": "Nabi SAW kata: bukan daripada kami sesiapa yang tak sayang budak kecil dan tak hormat orang tua. 1,400 tahun, dan ayat ni masih keras. 🧵",
-   "date": "2026-09-30",
-   "time": "07:01",
-   "views": 3136,
-   "likes": 47,
-   "comments": 10,
-   "shares": 7,
-   "er": 2.04,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd45I_0jeZw",
    "topComments": [],
    "items": 6,
    "slot": "07:01",
@@ -2281,6 +2241,26 @@
    "pillar": "Story"
   },
   {
+   "id": "6b0a0c8ad594c98be6d97ed9",
+   "zid": "6afdf5fbdfb9dad119e632eb",
+   "platformPostId": "18104780624385495",
+   "content": "Nabi SAW kata, setiap kamu gembala dan setiap kamu akan ditanya tentang gembalaannya. Bukhari 893.",
+   "date": "2026-11-28",
+   "time": "07:02",
+   "views": 578,
+   "likes": 4,
+   "comments": 8,
+   "shares": 0,
+   "er": 2.08,
+   "url": "https://www.threads.com/@ustaz.basri/post/DgQ0EK2ApHi",
+   "topComments": [],
+   "items": 9,
+   "slot": "07:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
    "id": "6b0e0106c4f72816eae12be0",
    "zid": "6afdf6040f425f634d298d1a",
    "platformPostId": "18160524448517196",
@@ -2299,51 +2279,71 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6b173b0eb5b0a851f37c26bb",
+   "zid": null,
+   "platformPostId": "18124473850951257",
+   "content": "Nabi SAW kata, wang yang kita belanjakan untuk keluarga ialah sedekah. Hadis Bukhari 55. Tetapi ramai suami rasa itu cuma kewajipan berat.",
+   "date": "2026-12-08",
+   "time": "07:01",
+   "views": 548,
+   "likes": 11,
+   "comments": 2,
+   "shares": 1,
+   "er": 2.55,
+   "url": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
   "slots": [
    {
     "label": "18:01",
-    "n": 51,
-    "median": 2978,
+    "n": 50,
+    "median": 2931,
     "best": 238672,
     "worst": 638,
-    "total": 1251549,
-    "er": 1.71,
-    "below": 36
+    "total": 1242420,
+    "er": 1.68,
+    "below": 35
    },
    {
     "label": "07:01",
-    "n": 49,
-    "median": 2333,
+    "n": 50,
+    "median": 2199,
     "best": 124740,
-    "worst": 568,
-    "total": 482493,
-    "er": 1.75,
-    "below": 39
+    "worst": 548,
+    "total": 480483,
+    "er": 1.77,
+    "below": 40
    }
   ],
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 66,
-    "median": 3151,
+    "n": 65,
+    "median": 3046,
     "best": 238672,
     "worst": 568,
-    "total": 1508239,
-    "er": 1.72,
-    "below": 47
+    "total": 1496552,
+    "er": 1.7,
+    "below": 46
    },
    {
     "label": "Post tunggal",
-    "n": 34,
-    "median": 1687,
+    "n": 35,
+    "median": 1652,
     "best": 51321,
-    "worst": 716,
-    "total": 225803,
-    "er": 1.74,
-    "below": 28
+    "worst": 548,
+    "total": 226351,
+    "er": 1.76,
+    "below": 29
    }
   ],
   "hooks": [
@@ -2380,11 +2380,11 @@
    {
     "label": "Dalil / Nabi",
     "n": 60,
-    "median": 2376,
+    "median": 2235,
     "best": 238672,
-    "worst": 568,
-    "total": 791419,
-    "er": 1.89,
+    "worst": 548,
+    "total": 780280,
+    "er": 1.88,
     "below": 48
    }
   ],
@@ -2432,10 +2432,10 @@
    {
     "label": "Sunnah/Dalil",
     "n": 63,
-    "median": 2336,
+    "median": 2161,
     "best": 238672,
-    "worst": 568,
-    "total": 835749,
+    "worst": 548,
+    "total": 824610,
     "er": 1.95,
     "below": 51
    },
@@ -2479,12 +2479,12 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 1.7K (34 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 1.7K (35 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 3.0K · terbaik 238.7K · 51 post. Letak kandungan paling kuat di sini."
+    "body": "Median 2.9K · terbaik 238.7K · 50 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "good",
@@ -4098,9 +4098,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-29 15:42 MYT",
+  "fetchedAt": "2026-12-29 16:13 MYT",
   "totals": {
-   "views": 6358648,
+   "views": 6358660,
    "likes": 109806,
    "replies": 7230,
    "reposts": 25266,
@@ -4172,7 +4172,7 @@
     "id": "18124473850951257",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dgqj6mMk9Bf",
     "timestamp": "2026-12-07",
-    "views": 550,
+    "views": 551,
     "likes": 11,
     "replies": 2,
     "reposts": 1,
@@ -4892,7 +4892,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 124876,
+    "views": 124877,
     "likes": 1757,
     "replies": 142,
     "reposts": 543,
@@ -5422,7 +5422,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704178,
+    "views": 704179,
     "likes": 17628,
     "replies": 429,
     "reposts": 5902,
@@ -5442,7 +5442,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 608128,
+    "views": 608134,
     "likes": 9737,
     "replies": 327,
     "reposts": 1743,
@@ -5662,7 +5662,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 179012,
+    "views": 179015,
     "likes": 1495,
     "replies": 456,
     "reposts": 124,
