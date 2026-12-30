@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31 05:21 MYT",
+  "generatedAt": "2026-12-31 05:52 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -4122,11 +4122,11 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-31 13:21 MYT",
+  "fetchedAt": "2026-12-31 13:52 MYT",
   "totals": {
-   "views": 6360458,
+   "views": 6360461,
    "likes": 106716,
-   "replies": 7227,
+   "replies": 7226,
    "reposts": 25268,
    "quotes": 968,
    "posts": 178
@@ -5446,7 +5446,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704338,
+    "views": 704341,
     "likes": 17434,
     "replies": 429,
     "reposts": 5902,
@@ -5688,7 +5688,7 @@
     "timestamp": "2026-09-04",
     "views": 179316,
     "likes": 1435,
-    "replies": 456,
+    "replies": 455,
     "reposts": 124,
     "quotes": 4
    },
