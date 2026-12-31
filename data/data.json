@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31 07:56 MYT",
+  "generatedAt": "2026-12-31 08:28 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -679,26 +679,6 @@
    "format": "Bebenang 5-8 mesej",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6abee73d670c3f224ceffdda",
-   "zid": "6ab249c0ef0deb2121aa30f0",
-   "platformPostId": "18116443634100079",
-   "content": "Pukul 2 pagi, anak saya demam. Yang tinggal cuma doa yang Nabi SAW ajar. Saya duduk tepi dia sepanjang malam, dan tak boleh buat apa-apa. 🧵",
-   "date": "2026-10-02",
-   "time": "07:02",
-   "views": 18403,
-   "likes": 259,
-   "comments": 9,
-   "shares": 82,
-   "er": 1.9,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd-CzCWiLva",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Story"
   },
   {
    "id": "6b17e2d701e8a2ba2d509c1f",
@@ -2299,6 +2279,26 @@
    "format": "Post tunggal",
    "hookClass": "Lain-lain",
    "pillar": "Human/Lain"
+  },
+  {
+   "id": "6af262ae220d6ccf45e14a49",
+   "zid": null,
+   "platformPostId": "17957511357033273",
+   "content": "Nabi SAW sebut satu hari untuk aqiqah, dan ia bukan hari kenduri. Hari ke-7. Hadis Abu Dawud 2838. Kita pula sibuk pilih tarikh yang ramai tetamu boleh datang.",
+   "date": "2026-11-10",
+   "time": "07:01",
+   "views": 412,
+   "likes": 14,
+   "comments": 2,
+   "shares": 1,
+   "er": 4.13,
+   "url": "https://www.threads.com/@ustaz.basri/post/Dfidtv2AZB1",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
   }
  ],
  "analysis": {
@@ -2316,34 +2316,34 @@
    {
     "label": "07:01",
     "n": 50,
-    "median": 2011,
+    "median": 1792,
     "best": 124975,
-    "worst": 523,
-    "total": 478127,
-    "er": 1.78,
-    "below": 40
+    "worst": 412,
+    "total": 460136,
+    "er": 1.82,
+    "below": 41
    }
   ],
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 64,
-    "median": 2931,
+    "n": 63,
+    "median": 2885,
     "best": 238680,
     "worst": 523,
-    "total": 1490045,
-    "er": 1.71,
+    "total": 1471642,
+    "er": 1.7,
     "below": 45
    },
    {
     "label": "Post tunggal",
-    "n": 36,
-    "median": 1634,
+    "n": 37,
+    "median": 1616,
     "best": 51324,
-    "worst": 488,
-    "total": 226885,
-    "er": 1.74,
-    "below": 30
+    "worst": 412,
+    "total": 227297,
+    "er": 1.8,
+    "below": 31
    }
   ],
   "hooks": [
@@ -2380,23 +2380,23 @@
    {
     "label": "Dalil / Nabi",
     "n": 59,
-    "median": 1943,
+    "median": 1873,
     "best": 238680,
-    "worst": 523,
-    "total": 773507,
-    "er": 1.89,
-    "below": 47
+    "worst": 412,
+    "total": 755516,
+    "er": 1.92,
+    "below": 48
    }
   ],
   "pillars": [
    {
     "label": "Story",
-    "n": 11,
-    "median": 7004,
+    "n": 10,
+    "median": 4887,
     "best": 90929,
     "worst": 638,
-    "total": 258284,
-    "er": 1.24,
+    "total": 239881,
+    "er": 1.17,
     "below": 6
    },
    {
@@ -2431,13 +2431,13 @@
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 62,
-    "median": 1908,
+    "n": 63,
+    "median": 1873,
     "best": 238680,
-    "worst": 523,
-    "total": 817828,
-    "er": 1.95,
-    "below": 50
+    "worst": 412,
+    "total": 818240,
+    "er": 1.99,
+    "below": 51
    },
    {
     "label": "Human/Lain",
@@ -2479,7 +2479,7 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 1.6K (36 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 1.6K (37 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
@@ -4122,10 +4122,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2026-12-31 15:57 MYT",
+  "fetchedAt": "2026-12-31 16:28 MYT",
   "totals": {
-   "views": 6360495,
-   "likes": 106716,
+   "views": 6360514,
+   "likes": 106714,
    "replies": 7226,
    "reposts": 25268,
    "quotes": 968,
@@ -4376,7 +4376,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177657,
+    "views": 177659,
     "likes": 2590,
     "replies": 138,
     "reposts": 628,
@@ -4826,7 +4826,7 @@
     "id": "17873537514642386",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dfb61d2E4Dd",
     "timestamp": "2026-11-07",
-    "views": 51325,
+    "views": 51327,
     "likes": 835,
     "replies": 69,
     "reposts": 142,
@@ -4916,7 +4916,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 125038,
+    "views": 125040,
     "likes": 1727,
     "replies": 142,
     "reposts": 543,
@@ -5266,7 +5266,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114816,
+    "views": 114817,
     "likes": 4508,
     "replies": 57,
     "reposts": 1057,
@@ -5306,7 +5306,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408680,
+    "views": 408682,
     "likes": 4376,
     "replies": 252,
     "reposts": 482,
@@ -5446,7 +5446,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704344,
+    "views": 704350,
     "likes": 17434,
     "replies": 429,
     "reposts": 5901,
@@ -5466,8 +5466,8 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 608700,
-    "likes": 9486,
+    "views": 608704,
+    "likes": 9485,
     "replies": 327,
     "reposts": 1743,
     "quotes": 55
@@ -5857,7 +5857,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/DcdZ5FPESzR",
     "timestamp": "2026-08-25",
     "views": 178845,
-    "likes": 3570,
+    "likes": 3569,
     "replies": 335,
     "reposts": 1193,
     "quotes": 48
