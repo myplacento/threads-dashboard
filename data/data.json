@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2027-01-01 11:24 MYT",
+  "generatedAt": "2027-01-01 11:56 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,10 +71,10 @@
   }
  },
  "totals": {
-  "views": 6430462,
-  "likes": 110729,
+  "views": 6430552,
+  "likes": 110730,
   "comments": 7743,
-  "shares": 26659,
+  "shares": 26660,
   "posts": 229
  },
  "posts": [
@@ -256,7 +256,7 @@
    "content": "Seorang ibu menyusu 2 tahun lalu doa cepat berhenti. Tapi yang dia rindu kemudian bukan susu.",
    "date": "2026-11-01",
    "time": "07:02",
-   "views": 125050,
+   "views": 125127,
    "likes": 1727,
    "comments": 142,
    "shares": 587,
@@ -627,7 +627,7 @@
    "content": "Saya dah urus uri 5,000 keluarga. Kerja saya habis dalam 24 jam. \"Saya sanggup kerat perut 10 kali. Tapi jangan sesekali biar saya seorang diri dalam pantang.\"",
    "date": "2026-11-23",
    "time": "07:02",
-   "views": 20497,
+   "views": 20499,
    "likes": 212,
    "comments": 10,
    "shares": 79,
@@ -1587,11 +1587,11 @@
    "content": "Bila ibu bapa sudah tua, mereka masuk 1 fasa yang tak ada siapa ajar kita. Selepas 30 tahun mereka jaga kita, sekarang kita yang jaga mereka. 🧵",
    "date": "2026-12-06",
    "time": "18:01",
-   "views": 1439,
-   "likes": 23,
+   "views": 1443,
+   "likes": 24,
    "comments": 6,
-   "shares": 2,
-   "er": 2.15,
+   "shares": 3,
+   "er": 2.29,
    "url": "https://www.threads.com/@ustaz.basri/post/Dgml2avHRjK",
    "topComments": [],
    "items": 1,
@@ -2309,17 +2309,17 @@
     "median": 2717,
     "best": 238721,
     "worst": 367,
-    "total": 1228173,
-    "er": 1.67,
+    "total": 1228177,
+    "er": 1.68,
     "below": 36
    },
    {
     "label": "07:01",
     "n": 50,
     "median": 1687,
-    "best": 125050,
+    "best": 125127,
     "worst": 404,
-    "total": 456560,
+    "total": 456639,
     "er": 1.82,
     "below": 41
    }
@@ -2331,7 +2331,7 @@
     "median": 2801,
     "best": 238721,
     "worst": 367,
-    "total": 1456994,
+    "total": 1457073,
     "er": 1.73,
     "below": 45
    },
@@ -2341,7 +2341,7 @@
     "median": 1547,
     "best": 51327,
     "worst": 404,
-    "total": 227739,
+    "total": 227743,
     "er": 1.78,
     "below": 32
    }
@@ -2363,7 +2363,7 @@
     "median": 2655,
     "best": 73292,
     "worst": 803,
-    "total": 245516,
+    "total": 245518,
     "er": 1.63,
     "below": 11
    },
@@ -2371,10 +2371,10 @@
     "label": "Lain-lain",
     "n": 12,
     "median": 2399,
-    "best": 125050,
+    "best": 125127,
     "worst": 367,
-    "total": 260437,
-    "er": 1.61,
+    "total": 260518,
+    "er": 1.63,
     "below": 10
    },
    {
@@ -2405,7 +2405,7 @@
     "median": 3810,
     "best": 168765,
     "worst": 367,
-    "total": 557885,
+    "total": 557962,
     "er": 1.63,
     "below": 8
    },
@@ -2435,8 +2435,8 @@
     "median": 1553,
     "best": 26960,
     "worst": 488,
-    "total": 64238,
-    "er": 1.26,
+    "total": 64244,
+    "er": 1.27,
     "below": 9
    }
   ],
@@ -2478,8 +2478,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -30%",
-    "body": "6.2K views vs 8.9K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -29%",
+    "body": "6.3K views vs 8.9K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3567,10 +3567,10 @@
   },
   {
    "date": "2027-01-01",
-   "views": 52,
-   "likes": 0,
+   "views": 142,
+   "likes": 1,
    "comments": 0,
-   "shares": 0,
+   "shares": 1,
    "posts": 0
   }
  ],
@@ -4107,8 +4107,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "6.2K",
-   "sub": "-30% vs 7 hari sebelumnya"
+   "value": "6.3K",
+   "sub": "-29% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4132,10 +4132,10 @@
   }
  ],
  "official": {
-  "fetchedAt": "2027-01-01 19:25 MYT",
+  "fetchedAt": "2027-01-01 19:56 MYT",
   "totals": {
-   "views": 6361634,
-   "likes": 106710,
+   "views": 6361652,
+   "likes": 106709,
    "replies": 7225,
    "reposts": 25268,
    "quotes": 968,
@@ -4926,7 +4926,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 125122,
+    "views": 125127,
     "likes": 1727,
     "replies": 142,
     "reposts": 543,
@@ -5276,7 +5276,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114856,
+    "views": 114857,
     "likes": 4509,
     "replies": 57,
     "reposts": 1057,
@@ -5316,7 +5316,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408740,
+    "views": 408741,
     "likes": 4377,
     "replies": 252,
     "reposts": 482,
@@ -5456,7 +5456,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704443,
+    "views": 704447,
     "likes": 17434,
     "replies": 429,
     "reposts": 5901,
@@ -5476,7 +5476,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 609154,
+    "views": 609156,
     "likes": 9485,
     "replies": 327,
     "reposts": 1743,
@@ -5667,7 +5667,7 @@
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc5FMmRjViO",
     "timestamp": "2026-09-05",
     "views": 60575,
-    "likes": 659,
+    "likes": 658,
     "replies": 99,
     "reposts": 90,
     "quotes": 2
@@ -5696,7 +5696,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 179488,
+    "views": 179491,
     "likes": 1434,
     "replies": 455,
     "reposts": 124,
@@ -5806,7 +5806,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436503,
+    "views": 436505,
     "likes": 3593,
     "replies": 1083,
     "reposts": 150,
