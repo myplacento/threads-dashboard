@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2027-01-01 07:47 MYT",
+  "generatedAt": "2027-01-01 08:18 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6429838,
+  "views": 6430410,
   "likes": 110729,
   "comments": 7743,
   "shares": 26659,
@@ -370,7 +370,7 @@
    "content": "Saya urus uri lebih 5,000 keluarga sejak 2017. Benda paling saya takut bukan uri yang tak selamat. Ibu yang bersalin, balik rumah, dan tiada siapa lagi tanya dia ok tak.",
    "date": "2026-10-12",
    "time": "07:02",
-   "views": 96823,
+   "views": 96829,
    "likes": 1229,
    "comments": 41,
    "shares": 458,
@@ -428,7 +428,7 @@
    "date": "2026-10-12",
    "time": "18:03",
    "views": 90929,
-   "likes": 1270,
+   "likes": 1269,
    "comments": 17,
    "shares": 101,
    "er": 1.53,
@@ -447,7 +447,7 @@
    "content": "Mak saya 40 tahun jadi bidan. \"Jangan selalu dukung. Nanti dia clingy, nanti dia manja.\" Ayat ni 1 ibu ikut selama 8 tahun.",
    "date": "2026-11-21",
    "time": "18:02",
-   "views": 73291,
+   "views": 73292,
    "likes": 413,
    "comments": 40,
    "shares": 74,
@@ -761,26 +761,6 @@
    "pillar": "Story"
   },
   {
-   "id": "6abf96376f981776fb0e70a7",
-   "zid": "6ab249c26212bef44954e299",
-   "platformPostId": "18130202758688181",
-   "content": "\"Jangan dukung, nanti manja.\" Ayat ni dah keluar sekali dan pecah 241K pandangan. Hari ni saya jawab: manja bukan sebab dipeluk. 🧵",
-   "date": "2026-10-02",
-   "time": "18:03",
-   "views": 11136,
-   "likes": 151,
-   "comments": 5,
-   "shares": 41,
-   "er": 1.77,
-   "url": "https://www.threads.com/@ustaz.basri/post/Dd_Oa90Dcc3",
-   "topComments": [],
-   "items": 6,
-   "slot": "18:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Petikan rakyat",
-   "pillar": "Myth-busting"
-  },
-  {
    "id": "6ace04da5ece3c4471e8a242",
    "zid": "6ac9f2d9fcdba5dc4f4f4241",
    "platformPostId": "17872538982649551",
@@ -788,10 +768,10 @@
    "date": "2026-10-13",
    "time": "18:02",
    "views": 9416,
-   "likes": 181,
+   "likes": 182,
    "comments": 45,
    "shares": 33,
-   "er": 2.75,
+   "er": 2.76,
    "url": "https://www.threads.com/@ustaz.basri/post/DebjGwWjWcr",
    "topComments": [],
    "items": 5,
@@ -907,7 +887,7 @@
    "content": "Al-Quran surah ke-2, ayat 233, sebut 1 larangan yang jarang dibaca sampai habis. Allah larang ibu disusahkan kerana anaknya. Bukan larang ibu menyusu.",
    "date": "2026-11-09",
    "time": "18:01",
-   "views": 4396,
+   "views": 4397,
    "likes": 43,
    "comments": 5,
    "shares": 9,
@@ -919,26 +899,6 @@
    "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6ac0452fe85f84233c2a90ea",
-   "zid": "6ab249c3ef0deb2121aa3200",
-   "platformPostId": "18113576756108585",
-   "content": "Al-Quran sebut pendengaran DULU, baru penglihatan. Bukan kebetulan. 1,400 tahun, dan sains baru jumpa. 🧵",
-   "date": "2026-10-03",
-   "time": "07:02",
-   "views": 4082,
-   "likes": 23,
-   "comments": 9,
-   "shares": 3,
-   "er": 0.86,
-   "url": "https://www.threads.com/@ustaz.basri/post/DeAnmDwjXyr",
-   "topComments": [],
-   "items": 6,
-   "slot": "07:01",
-   "format": "Bebenang 5-8 mesej",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah x Sains"
   },
   {
    "id": "6ac2eabf6d37b26b9a70dd28",
@@ -1127,11 +1087,11 @@
    "content": "Bayi 6 bulan menangis, dan seseorang kata dia manjakan ibu bapanya. Tapi menangis itu bukan taktik, ia bahasa.",
    "date": "2026-10-31",
    "time": "07:01",
-   "views": 2831,
-   "likes": 52,
+   "views": 2832,
+   "likes": 51,
    "comments": 8,
    "shares": 14,
-   "er": 2.61,
+   "er": 2.58,
    "url": "https://www.threads.com/@ustaz.basri/post/DfItxKwgljW",
    "topComments": [],
    "items": 7,
@@ -1407,7 +1367,7 @@
    "content": "Al-Quran suruh kita bekerja, dan Allah melihat apa yang kita buat. Ayat 9:105. Tetapi ramai ibu bekerja rasa dia tak cukup.",
    "date": "2026-12-10",
    "time": "18:01",
-   "views": 1943,
+   "views": 1945,
    "likes": 21,
    "comments": 2,
    "shares": 0,
@@ -1861,6 +1821,26 @@
    "pillar": "Sunnah/Dalil"
   },
   {
+   "id": "6b193a7734ffdadf9b383e83",
+   "zid": null,
+   "platformPostId": "18108928205636664",
+   "content": "Al-Quran sebut Allah sentiasa dekat dan perkenankan doa orang yang berdoa. Ayat 2:186. Tetapi ada malam kita berdoa dan rasa tiada siapa dengar.",
+   "date": "2026-12-09",
+   "time": "18:01",
+   "views": 1164,
+   "likes": 20,
+   "comments": 2,
+   "shares": 2,
+   "er": 2.06,
+   "url": "https://www.threads.com/@ustaz.basri/post/DguUTrUnT8z",
+   "topComments": [],
+   "items": 1,
+   "slot": "18:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
    "id": "6af055446485be83290903f0",
    "zid": null,
    "platformPostId": "18193254622404133",
@@ -1873,26 +1853,6 @@
    "shares": 0,
    "er": 1.2,
    "url": "https://www.threads.com/@ustaz.basri/post/DfefkqKkT0B",
-   "topComments": [],
-   "items": 1,
-   "slot": "18:01",
-   "format": "Post tunggal",
-   "hookClass": "Dalil / Nabi",
-   "pillar": "Sunnah/Dalil"
-  },
-  {
-   "id": "6b193a7734ffdadf9b383e83",
-   "zid": null,
-   "platformPostId": "18108928205636664",
-   "content": "Al-Quran sebut Allah sentiasa dekat dan perkenankan doa orang yang berdoa. Ayat 2:186. Tetapi ada malam kita berdoa dan rasa tiada siapa dengar.",
-   "date": "2026-12-09",
-   "time": "18:01",
-   "views": 1163,
-   "likes": 20,
-   "comments": 2,
-   "shares": 2,
-   "er": 2.06,
-   "url": "https://www.threads.com/@ustaz.basri/post/DguUTrUnT8z",
    "topComments": [],
    "items": 1,
    "slot": "18:01",
@@ -2107,11 +2067,11 @@
    "content": "Aisyah RA sebut Nabi bagi talbinah kepada orang sakit. Hadis Bukhari 5417. Bubur barli. Nabi tak kata ia ubat.",
    "date": "2026-11-13",
    "time": "18:01",
-   "views": 797,
+   "views": 798,
    "likes": 5,
    "comments": 7,
    "shares": 0,
-   "er": 1.51,
+   "er": 1.5,
    "url": "https://www.threads.com/@ustaz.basri/post/DfrXla-k7eQ",
    "topComments": [],
    "items": 1,
@@ -2299,6 +2259,46 @@
    "format": "Post tunggal",
    "hookClass": "Dalil / Nabi",
    "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6af8f76f0963cf3924a625e4",
+   "zid": null,
+   "platformPostId": "18416137663088032",
+   "content": "Nabi SAW ditanya, siapa paling berhak saya jaga? Baginda jawab, ibumu. Ditanya lagi, ibumu. Ditanya lagi, ibumu. Kali keempat baru ayahmu. Hadis Bukhari 5971.",
+   "date": "2026-11-15",
+   "time": "07:01",
+   "views": 404,
+   "likes": 3,
+   "comments": 2,
+   "shares": 0,
+   "er": 1.24,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfvVs7TkwHF",
+   "topComments": [],
+   "items": 1,
+   "slot": "07:01",
+   "format": "Post tunggal",
+   "hookClass": "Dalil / Nabi",
+   "pillar": "Sunnah/Dalil"
+  },
+  {
+   "id": "6ae46f50986788d08de7e5dd",
+   "zid": "6ae31d847849009b539e01df",
+   "platformPostId": "18110810870352742",
+   "content": "Seorang ibu menangis di dapur. Anak dia 5 tahun bukan panggil ayah. Dia ambil telefon dan nak panggil ambulans.",
+   "date": "2026-10-30",
+   "time": "18:02",
+   "views": 367,
+   "likes": 4,
+   "comments": 6,
+   "shares": 0,
+   "er": 2.72,
+   "url": "https://www.threads.com/@ustaz.basri/post/DfHUjtbDaps",
+   "topComments": [],
+   "items": 7,
+   "slot": "18:01",
+   "format": "Bebenang 5-8 mesej",
+   "hookClass": "Lain-lain",
+   "pillar": "N-Tesis"
   }
  ],
  "analysis": {
@@ -2306,20 +2306,20 @@
    {
     "label": "18:01",
     "n": 50,
-    "median": 2827,
+    "median": 2717,
     "best": 238693,
-    "worst": 488,
-    "total": 1238902,
-    "er": 1.65,
-    "below": 35
+    "worst": 367,
+    "total": 1228139,
+    "er": 1.67,
+    "below": 36
    },
    {
     "label": "07:01",
     "n": 50,
-    "median": 1792,
+    "median": 1687,
     "best": 125050,
-    "worst": 412,
-    "total": 460230,
+    "worst": 404,
+    "total": 456559,
     "er": 1.82,
     "below": 41
    }
@@ -2327,23 +2327,23 @@
   "formats": [
    {
     "label": "Bebenang 5-8 mesej",
-    "n": 63,
-    "median": 2885,
+    "n": 62,
+    "median": 2801,
     "best": 238693,
-    "worst": 523,
-    "total": 1471808,
-    "er": 1.7,
+    "worst": 367,
+    "total": 1456965,
+    "er": 1.73,
     "below": 45
    },
    {
     "label": "Post tunggal",
-    "n": 37,
-    "median": 1617,
+    "n": 38,
+    "median": 1547,
     "best": 51327,
-    "worst": 412,
-    "total": 227324,
-    "er": 1.8,
-    "below": 31
+    "worst": 404,
+    "total": 227733,
+    "er": 1.78,
+    "below": 32
    }
   ],
   "hooks": [
@@ -2353,37 +2353,37 @@
     "median": 4025,
     "best": 168765,
     "worst": 638,
-    "total": 426815,
+    "total": 426821,
     "er": 1.22,
     "below": 8
    },
    {
     "label": "Petikan rakyat",
-    "n": 17,
-    "median": 2978,
-    "best": 73291,
+    "n": 16,
+    "median": 2655,
+    "best": 73292,
     "worst": 803,
-    "total": 256651,
+    "total": 245516,
     "er": 1.63,
     "below": 11
    },
    {
     "label": "Lain-lain",
-    "n": 11,
-    "median": 2561,
+    "n": 12,
+    "median": 2399,
     "best": 125050,
-    "worst": 488,
-    "total": 260069,
-    "er": 1.52,
-    "below": 9
+    "worst": 367,
+    "total": 260437,
+    "er": 1.61,
+    "below": 10
    },
    {
     "label": "Dalil / Nabi",
     "n": 59,
-    "median": 1873,
+    "median": 1861,
     "best": 238693,
-    "worst": 412,
-    "total": 755597,
+    "worst": 404,
+    "total": 751924,
     "er": 1.92,
     "below": 48
    }
@@ -2395,49 +2395,39 @@
     "median": 4887,
     "best": 90929,
     "worst": 638,
-    "total": 239884,
+    "total": 239885,
     "er": 1.17,
     "below": 6
    },
    {
-    "label": "Sunnah x Sains",
-    "n": 1,
-    "median": 4082,
-    "best": 4082,
-    "worst": 4082,
-    "total": 4082,
-    "er": 0.86,
-    "below": 1
-   },
-   {
     "label": "N-Tesis",
-    "n": 12,
-    "median": 3917,
+    "n": 13,
+    "median": 3810,
     "best": 168765,
-    "worst": 866,
-    "total": 557511,
-    "er": 1.54,
-    "below": 7
+    "worst": 367,
+    "total": 557885,
+    "er": 1.63,
+    "below": 8
    },
    {
     "label": "Myth-busting",
-    "n": 3,
-    "median": 2978,
-    "best": 11136,
+    "n": 2,
+    "median": 1978,
+    "best": 2978,
     "worst": 979,
-    "total": 15093,
-    "er": 1.31,
+    "total": 3957,
+    "er": 1.08,
     "below": 2
    },
    {
     "label": "Sunnah/Dalil",
-    "n": 63,
-    "median": 1873,
+    "n": 64,
+    "median": 1867,
     "best": 238693,
-    "worst": 412,
-    "total": 818324,
-    "er": 1.98,
-    "below": 51
+    "worst": 404,
+    "total": 818733,
+    "er": 1.97,
+    "below": 52
    },
    {
     "label": "Human/Lain",
@@ -2479,17 +2469,17 @@
    {
     "level": "warn",
     "title": "Post tunggal lemah",
-    "body": "Median 1.6K (37 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
+    "body": "Median 1.5K (38 post) vs bebenang. Slot 07:01 & 18:01 mesti 5-8 mesej."
    },
    {
     "level": "good",
     "title": "Slot terbaik: 18:01",
-    "body": "Median 2.8K · terbaik 238.7K · 50 post. Letak kandungan paling kuat di sini."
+    "body": "Median 2.7K · terbaik 238.7K · 50 post. Letak kandungan paling kuat di sini."
    },
    {
     "level": "good",
-    "title": "Nadi 7 hari naik +5%",
-    "body": "8.0K views vs 7.6K minggu sebelumnya."
+    "title": "Nadi 7 hari naik +13%",
+    "body": "8.6K views vs 7.6K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3569,7 +3559,7 @@
   },
   {
    "date": "2026-12-31",
-   "views": 594,
+   "views": 1166,
    "likes": 1,
    "comments": 0,
    "shares": 2,
@@ -4109,8 +4099,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▲)",
-   "value": "8.0K",
-   "sub": "+5% vs 7 hari sebelumnya"
+   "value": "8.6K",
+   "sub": "+13% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4134,9 +4124,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2027-01-01 15:48 MYT",
+  "fetchedAt": "2027-01-01 16:19 MYT",
   "totals": {
-   "views": 6361553,
+   "views": 6361563,
    "likes": 106709,
    "replies": 7225,
    "reposts": 25268,
@@ -4928,7 +4918,7 @@
     "id": "17913457563474036",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfLSl5AjbXd",
     "timestamp": "2026-10-31",
-    "views": 125108,
+    "views": 125110,
     "likes": 1727,
     "replies": 142,
     "reposts": 543,
@@ -4938,7 +4928,7 @@
     "id": "17994159783069368",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DfJ5T8YETC7",
     "timestamp": "2026-10-31",
-    "views": 113964,
+    "views": 113966,
     "likes": 1754,
     "replies": 294,
     "reposts": 530,
@@ -5478,7 +5468,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 609131,
+    "views": 609133,
     "likes": 9485,
     "replies": 327,
     "reposts": 1743,
@@ -5698,7 +5688,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 179471,
+    "views": 179473,
     "likes": 1434,
     "replies": 455,
     "reposts": 124,
@@ -5808,7 +5798,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436501,
+    "views": 436503,
     "likes": 3593,
     "replies": 1083,
     "reposts": 150,
