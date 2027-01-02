@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2027-01-02 21:09 MYT",
+  "generatedAt": "2027-01-02 21:41 MYT",
   "account": {
    "username": "ustaz.basri",
    "displayName": "ustaz.basri",
@@ -71,7 +71,7 @@
   }
  },
  "totals": {
-  "views": 6431497,
+  "views": 6431743,
   "likes": 110730,
   "comments": 7743,
   "shares": 26661,
@@ -199,11 +199,11 @@
    "content": "Saya urus uri 9 tahun, lebih 5,000 keluarga. Bila saya tanya ibu menyusu apa dia perlu, jawapannya sama. Tidur, bukan susu.",
    "date": "2026-11-04",
    "time": "18:03",
-   "views": 168773,
-   "likes": 3643,
+   "views": 168782,
+   "likes": 3642,
    "comments": 95,
    "shares": 626,
-   "er": 2.59,
+   "er": 2.58,
    "url": "https://www.threads.com/@ustaz.basri/post/DfUMrDBCKQx",
    "topComments": [
     {
@@ -507,7 +507,7 @@
    "content": "Aisyah RA sebut, untuk anak lelaki 2 kambing, untuk anak perempuan 1 kambing. Hadis Abu Dawud 2836. Ramai tersalah faham maksud beza itu.",
    "date": "2026-11-10",
    "time": "18:01",
-   "views": 48423,
+   "views": 48424,
    "likes": 284,
    "comments": 13,
    "shares": 42,
@@ -567,7 +567,7 @@
    "content": "Nabi SAW sebut hari ke-7 untuk aqiqah. Bukan hari kenduri. Hadis Abu Dawud 2838.",
    "date": "2026-11-27",
    "time": "18:01",
-   "views": 31247,
+   "views": 31248,
    "likes": 259,
    "comments": 23,
    "shares": 40,
@@ -1947,7 +1947,7 @@
    "content": "Nabi SAW kata, Allah menolong hamba selagi hamba itu menolong saudaranya. Hadis Muslim 2699. Tetapi ramai ibu takut minta tolong.",
    "date": "2026-12-11",
    "time": "07:01",
-   "views": 973,
+   "views": 974,
    "likes": 7,
    "comments": 2,
    "shares": 1,
@@ -2227,7 +2227,7 @@
    "content": "Kita sanggup tunggu 2 tahun untuk sesuatu yang kita nak. Tetapi tak sanggup beri kerusi kepada orang tua di rumah sendiri. 🧵",
    "date": "2026-12-05",
    "time": "19:01",
-   "views": 488,
+   "views": 489,
    "likes": 1,
    "comments": 6,
    "shares": 0,
@@ -2309,7 +2309,7 @@
     "median": 2717,
     "best": 238728,
     "worst": 367,
-    "total": 1228255,
+    "total": 1228267,
     "er": 1.67,
     "below": 36
    },
@@ -2319,7 +2319,7 @@
     "median": 1687,
     "best": 125226,
     "worst": 404,
-    "total": 456755,
+    "total": 456756,
     "er": 1.82,
     "below": 41
    }
@@ -2331,7 +2331,7 @@
     "median": 2801,
     "best": 238728,
     "worst": 367,
-    "total": 1457256,
+    "total": 1457266,
     "er": 1.73,
     "below": 45
    },
@@ -2341,7 +2341,7 @@
     "median": 1547,
     "best": 51327,
     "worst": 404,
-    "total": 227754,
+    "total": 227757,
     "er": 1.78,
     "below": 32
    }
@@ -2351,9 +2351,9 @@
     "label": "Kisah diri",
     "n": 13,
     "median": 4025,
-    "best": 168773,
+    "best": 168782,
     "worst": 638,
-    "total": 426836,
+    "total": 426845,
     "er": 1.22,
     "below": 8
    },
@@ -2373,7 +2373,7 @@
     "median": 2399,
     "best": 125226,
     "worst": 367,
-    "total": 260639,
+    "total": 260640,
     "er": 1.63,
     "below": 10
    },
@@ -2383,7 +2383,7 @@
     "median": 1861,
     "best": 238728,
     "worst": 404,
-    "total": 752007,
+    "total": 752010,
     "er": 1.92,
     "below": 48
    }
@@ -2403,9 +2403,9 @@
     "label": "N-Tesis",
     "n": 13,
     "median": 3810,
-    "best": 168773,
+    "best": 168782,
     "worst": 367,
-    "total": 558097,
+    "total": 558106,
     "er": 1.63,
     "below": 8
    },
@@ -2425,7 +2425,7 @@
     "median": 1867,
     "best": 238728,
     "worst": 404,
-    "total": 818820,
+    "total": 818823,
     "er": 1.97,
     "below": 52
    },
@@ -2434,8 +2434,8 @@
     "n": 11,
     "median": 1553,
     "best": 26960,
-    "worst": 488,
-    "total": 64246,
+    "worst": 489,
+    "total": 64247,
     "er": 1.27,
     "below": 9
    }
@@ -2478,8 +2478,8 @@
    },
    {
     "level": "bad",
-    "title": "Nadi 7 hari turun -32%",
-    "body": "6.2K views vs 9.0K minggu sebelumnya."
+    "title": "Nadi 7 hari turun -29%",
+    "body": "6.4K views vs 9.0K minggu sebelumnya."
    }
   ],
   "activeTimes": [
@@ -3575,7 +3575,7 @@
   },
   {
    "date": "2027-01-02",
-   "views": 544,
+   "views": 790,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -4123,8 +4123,8 @@
  "insights": [
   {
    "label": "Views 7 hari terakhir (▼)",
-   "value": "6.2K",
-   "sub": "-32% vs 7 hari sebelumnya"
+   "value": "6.4K",
+   "sub": "-29% vs 7 hari sebelumnya"
   },
   {
    "label": "Post terbaik",
@@ -4148,9 +4148,9 @@
   }
  ],
  "official": {
-  "fetchedAt": "2027-01-03 05:10 MYT",
+  "fetchedAt": "2027-01-03 05:41 MYT",
   "totals": {
-   "views": 6362843,
+   "views": 6362874,
    "likes": 106705,
    "replies": 7223,
    "reposts": 25263,
@@ -4402,7 +4402,7 @@
     "id": "18654262837039939",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DgKRNRwiIFS",
     "timestamp": "2026-11-25",
-    "views": 177714,
+    "views": 177716,
     "likes": 2590,
     "replies": 138,
     "reposts": 628,
@@ -5292,7 +5292,7 @@
     "id": "17862014451695406",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdumBZVDDI4",
     "timestamp": "2026-09-25",
-    "views": 114903,
+    "views": 114904,
     "likes": 4509,
     "replies": 57,
     "reposts": 1058,
@@ -5332,7 +5332,7 @@
     "id": "18098372345635109",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdpcbZsCAER",
     "timestamp": "2026-09-23",
-    "views": 408817,
+    "views": 408819,
     "likes": 4377,
     "replies": 252,
     "reposts": 482,
@@ -5422,7 +5422,7 @@
     "id": "18622105213054414",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdbY4hbDJCB",
     "timestamp": "2026-09-18",
-    "views": 13382,
+    "views": 13383,
     "likes": 137,
     "replies": 11,
     "reposts": 10,
@@ -5472,7 +5472,7 @@
     "id": "17878750002626801",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdXaz7DCL8A",
     "timestamp": "2026-09-16",
-    "views": 704540,
+    "views": 704542,
     "likes": 17433,
     "replies": 429,
     "reposts": 5901,
@@ -5492,7 +5492,7 @@
     "id": "17909230503542405",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DdU2AZgjMnr",
     "timestamp": "2026-09-15",
-    "views": 609586,
+    "views": 609603,
     "likes": 9486,
     "replies": 327,
     "reposts": 1742,
@@ -5712,7 +5712,7 @@
     "id": "18119987224902573",
     "permalink": "https://www.threads.com/@ustaz.basri/post/Dc2gZYRDBKY",
     "timestamp": "2026-09-04",
-    "views": 179665,
+    "views": 179669,
     "likes": 1434,
     "replies": 455,
     "reposts": 124,
@@ -5822,7 +5822,7 @@
     "id": "18188395375395400",
     "permalink": "https://www.threads.com/@ustaz.basri/post/DchZnKiCJ-_",
     "timestamp": "2026-08-26",
-    "views": 436541,
+    "views": 436543,
     "likes": 3593,
     "replies": 1083,
     "reposts": 150,
